@@ -1,0 +1,4 @@
+Descriptor,Train,Test,Features,Boruta_Features
+dragon_3d,2090,154,5089,510
+dragon_md,2151,157,3431,459
+chemopy,2153,153,566,355

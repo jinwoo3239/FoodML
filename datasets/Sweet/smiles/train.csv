@@ -1,0 +1,2206 @@
+ID,Name,SMILES,Target
+Sweet_train_0001,Sucrose,OCC1OC(C(C1O)O)(CO)OC1OC(CO)C(C(C1O)O)O,1
+Sweet_train_0002,"Sucralose / 4,1',6'-Trichloro-galactosucrose",ClCC1OC(C(C1O)O)(CCl)OC1OC(CO)C(C(C1O)O)Cl,1
+Sweet_train_0003,Aspartame/Aspartyl-phenylalanine methylester,COC(=O)C(NC(=O)C(CC(=O)O)N)Cc1ccccc1,1
+Sweet_train_0004,Tagatose,OCC1(O)OCC(C(C1O)O)O,1
+Sweet_train_0005,Isomaltulose/Palatinose,OCC1OC(OCC2OC(C(C2O)O)(O)CO)C(C(C1O)O)O,1
+Sweet_train_0006,Trehalose,OCC1OC(OC2OC(CO)C(C(C2O)O)O)C(C(C1O)O)O,1
+Sweet_train_0007,Acesulfame potassium,O=C1C=C(C)OS(=O)(=O)[N-]1.[K+],1
+Sweet_train_0008,Sodium cyclamate,[O-]S(=O)(=O)NC1CCCCC1.[Na+],1
+Sweet_train_0009,Neohesperidine dihydrochalcone,OCC1OC(Oc2cc(O)c(c(c2)O)C(=O)CCc2ccc(c(c2)O)OC)C(C(C1O)O)OC1OC(C)C(C(C1O)O)O,1
+Sweet_train_0010,Neotame,COC(=O)C(Cc1ccccc1)NC(=O)C(CC(=O)O)NCCC(C)(C)C,1
+Sweet_train_0011,Sodium saccharin,O=C1[N-]S(=O)(=O)c2c1cccc2.[Na+],1
+Sweet_train_0012,Sorbitol,OCC(C(C(C(CO)O)O)O)O,1
+Sweet_train_0013,Xylitol,OCC(C(C(CO)O)O)O,1
+Sweet_train_0014,Stevioside,OCC1OC(OC23CCC4C(C2)(CC3=C)CCC2C4(C)CCCC2(C)C(=O)OC2OC(CO)C(C(C2O)O)O)C(C(C1O)O)OC1OC(CO)C(C(C1O)O)O,1
+Sweet_train_0015,Steviolbioside,OCC1OC(OC23CCC4C(C2)(CC3=C)CCC2C4(C)CCCC2(C)C(=O)O)C(C(C1O)O)OC1OC(CO)C(C(C1O)O)O,1
+Sweet_train_0016,Rebaudioside A,OCC1OC(OC23CCC4C(C2)(CC3=C)CCC2C4(C)CCCC2(C)C(=O)OC2OC(CO)C(C(C2O)O)O)C(C(C1O)OC1OC(CO)C(C(C1O)O)O)OC1OC(CO)C(C(C1O)O)O,1
+Sweet_train_0017,Rebaudioside C,OCC1OC(OC23CCC4C(C2)(CC3=C)CCC2C4(C)CCCC2(C)C(=O)OC2OC(CO)C(C(C2O)O)O)C(C(C1O)OC1OC(CO)C(C(C1O)O)O)OC1OC(C)C(C(C1O)O)O,1
+Sweet_train_0018,Rebaudioside D,OCC1OC(OC23CCC4C(C2)(CC3=C)CCC2C4(C)CCCC2(C)C(=O)OC2OC(CO)C(C(C2OC2OC(CO)C(C(C2O)O)O)O)O)C(C(C1O)OC1OC(CO)C(C(C1O)O)O)OC1OC(CO)C(C(C1O)O)O,1
+Sweet_train_0019,Dulcoside A,OCC1OC(OC23CCC4C(C2)(CC3=C)CCC2C4(C)CCCC2(C)C(=O)OC2OC(CO)C(C(C2O)O)O)C(C(C1O)O)OC1OC(C)C(C(C1O)O)O,1
+Sweet_train_0020,Glycyrrhizin,OC1C(OC2OC(C(=O)O)C(C(C2O)O)O)C(OC(C1O)C(=O)O)OC1CCC2(C(C1(C)C)CCC1(C2C(=O)C=C2C1(C)CCC1(C2CC(C)(CC1)C(=O)O)C)C)C,1
+Sweet_train_0021,Hernandulcin,CC(=CCCC(C1CCC(=CC1=O)C)(O)C)C,1
+Sweet_train_0022,Fructose,OCC1OC(C(C1O)O)(O)CO,1
+Sweet_train_0023,Glucose,OCC1OC(O)C(C(C1O)O)O,1
+Sweet_train_0024,Xylose,OC1COC(C(C1O)O)O,1
+Sweet_train_0025,Maltose,OCC1OC(O)C(C(C1OC1OC(CO)C(C(C1O)O)O)O)O,1
+Sweet_train_0026,Lactulose,OCC1OC(C(C1OC1OC(CO)C(C(C1O)O)O)O)(O)CO,1
+Sweet_train_0027,Lactosucrose,OCC1OC(OC2(CO)OC(C(C2O)O)CO)C(C(C1OC1OC(CO)C(C(C1O)O)O)O)O,1
+Sweet_train_0028,Naringin,OCC1OC(Oc2cc(O)c3c(c2)OC(CC3=O)c2ccc(cc2)O)C(C(C1O)O)OC1OC(C)C(C(C1O)O)O,0
+Sweet_train_0029,Limonin,O=C1OCC23C(C1)OC(C2CC(=O)C1(C3CCC2(C31OC3C(=O)OC2c1cocc1)C)C)(C)C,0
+Sweet_train_0030,Poncirin,OCC1OC(Oc2cc3OC(CC(=O)c3c(c2)O)c2ccc(cc2)OC)C(C(C1O)O)OC1OC(C)C(C(C1O)O)O,0
+Sweet_train_0031,Neoeriocitrin,OCC1OC(Oc2cc(O)c3c(c2)OC(CC3=O)c2ccc(c(c2)O)O)C(C(C1O)O)OC1OC(C)C(C(C1O)O)O,0
+Sweet_train_0032,Quinine,C=CC1CN2CCC1CC2C(c1ccnc2c1cc(OC)cc2)O,0
+Sweet_train_0033,Divinyl glycol,C=COCCOC=C,0
+Sweet_train_0034,Theobromine,Cn1cnc2c1c(=O)[nH]c(=O)n2C,0
+Sweet_train_0035,Picrocrocin,OCC1OC(OC2CC(=C(C(C2)(C)C)C=O)C)C(C(C1O)O)O,0
+Sweet_train_0036,Glycerol,OCC(CO)O,1
+Sweet_train_0037,Saccharin derivative 2,Clc1ccc2c(c1)S(=O)(=O)NC2=O,1
+Sweet_train_0038,Saccharin derivative 3,BrCCN1C(=O)c2c(S1(=O)=O)cccc2,0
+Sweet_train_0039,3-nitro-o-toluidine,O=N(=O)c1cccc(c1C)N,0
+Sweet_train_0040,3-nitro-p-toluidine,Nc1ccc(c(c1)N(=O)=O)C,0
+Sweet_train_0041,2-amino-4-nitro-propoxybenzene,CCCOc1ccc(cc1N)N(=O)=O,1
+Sweet_train_0042,2-nitro-4-amino-propoxybenzene,CCCOc1ccc(cc1N(=O)=O)N,0
+Sweet_train_0043,"2,4-dinitro-propoxybenzene",CCCOc1ccc(cc1N(=O)=O)N(=O)=O,0
+Sweet_train_0044,Dulcin (p-ethoxyphenylurea),CCOc1ccc(cc1)NC(=O)N,1
+Sweet_train_0045,4-Ethoxyphenylthiourea,CCOc1ccc(cc1)NC(=S)N,0
+Sweet_train_0046,o-ethoxyphenylurea,CCOc1ccccc1NC(=O)N,0
+Sweet_train_0047,Dihydroquercetin 3-acetate 4'-(methylether) (3),COc1ccc(cc1O)C1Oc2cc(O)cc(c2C(=O)C1OC(=O)C)O,1
+Sweet_train_0048,Flavan (4),COc1ccc(cc1O)C1CCc2c(O1)cccc2,1
+Sweet_train_0049,"1,3-benzodioxane (6)",COc1ccc(cc1O)C1OCc2c(O1)cccc2,1
+Sweet_train_0050,"1,4-benzodioxane (7)",COc1ccc(cc1O)C1COc2c(O1)cccc2,1
+Sweet_train_0051,Bibenzyl derivative (8),COc1ccc(cc1O)CCc1ccccc1,1
+Sweet_train_0052,"1,4-benzodioxin (9)",COc1ccc(cc1O)C1=COc2c(O1)cccc2,0
+Sweet_train_0053,"3-(3Hydroxy-4-methoxyphenyl)-1,5-dihydro-2,4-benzodioxepine (12)",COc1ccc(cc1O)C1OCc2c(CO1)cccc2,0
+Sweet_train_0054,"2-(3-hydroxy-4-methoxyphenyl)-1,3-benzodioxole (13)",COc1ccc(cc1O)C1Oc2c(O1)cccc2,1
+Sweet_train_0055,Compound 23,COc1ccc(cc1O)c1cc2cccc(c2c(=O)o1)O,0
+Sweet_train_0056,Compound 24,COc1ccc(cc1O)c1cc(=O)c2c(o1)cccc2O,0
+Sweet_train_0057,"2-(3-Hydroxy-4-methoxyphenyl)-4-H-1,3-benzodithiine (10a)",COc1ccc(cc1O)C1SCc2c(S1)cccc2,1
+Sweet_train_0058,"2-(3-Hydroxy-4-methoxyphenyl)-4H-1,3-benzoxathiine (10c)",COc1ccc(cc1O)C1SCc2c(O1)cccc2,1
+Sweet_train_0059,"2-(3-Hydroxy-4-methoxyphenyl)-4H-1,3-benzodithiole (10d)",COc1ccc(cc1O)C1Sc2c(S1)cccc2,1
+Sweet_train_0060,"7,8-Dimethyl-3-(3-hydroxy-4-methoxyphenyl)-1,5-dihydro-2,4-benzodithiepine (10f)",COc1ccc(cc1O)C1SCc2c(CS1)cccc2,0
+Sweet_train_0061,"2-(3-Hydroxy-4-methoxyphenyl)-2,3-dihydro-1,4-benzoxathiine (15a)",COc1ccc(cc1O)C1CSc2c(O1)cccc2,1
+Sweet_train_0062,"2-(3-Hydroxy-4-methoxyphenyl)-2,3-dihydro-1,4-benzodithiine (15b)",COc1ccc(cc1O)C1CSc2c(S1)cccc2,1
+Sweet_train_0063,"2-(3-Hydroxy-4-methoxyphenyl)-2,3-dihydro-1,4-benzoxathiin-6-ol (15d)",COc1ccc(cc1O)C1CSc2c(O1)ccc(c2)O,1
+Sweet_train_0064,"2-(3-Hydroxy-4-methylthiophenyl)-2,3-dihydro-1,4-benzoxathiin-6-ol (15e)",CSc1ccc(cc1O)C1CSc2c(O1)ccc(c2)O,0
+Sweet_train_0065,Sulfone,COc1ccc(cc1O)C1Oc2ccccc2S(=O)(=O)C1,1
+Sweet_train_0066,Haematoxylin,Oc1cc2CC3(C(c2cc1O)c1ccc(c(c1OC3)O)O)O,1
+Sweet_train_0067,"9-Methoxy-7,11b-dihydrobenz[b]indeno[1,2-d]pyran-6a,10-diol (4)",COc1cc2CC3(C(c2cc1O)c1ccccc1OC3)O,1
+Sweet_train_0068,"10-Methoxy-7,11b-dihydrobenz[b]indeno[1,2-d]pyran-6a,9-diol (5)",COc1cc2c(cc1O)CC1(C2c2ccccc2OC1)O,0
+Sweet_train_0069,Compound 20,COc1ccc(cc1OC(=O)Nc1ccccc1)C1OCc2c(S1)cccc2,1
+Sweet_train_0070,Compound 21,COc1ccc(cc1OC(=O)Nc1ccc(cc1)N(=O)=O)C1OCc2c(S1)cccc2,1
+Sweet_train_0071,Compound 25,COc1ccc(c(c1O)NC(=O)c1ccc(cc1)N(=O)=O)C1OCc2c(S1)cccc2,0
+Sweet_train_0072,Compound 26,COc1ccc(c(c1O)C=Cc1ccc(cc1)N(=O)=O)C1OCc2c(S1)cccc2,1
+Sweet_train_0073,Compound 27,COc1ccc(c(c1O)C=CCc1ccc(cc1)N(=O)=O)C1OCc2c(S1)cccc2,0
+Sweet_train_0074,Compound 28,COc1cc(N(=O)=O)c(cc1O)C1OCc2c(S1)cccc2,0
+Sweet_train_0075,Compound 29,ON=C1Cc2ccccc2OC1c1ccc(c(c1)O)OC,0
+Sweet_train_0076,Compound 2,O=C(c1ccccc1C(=O)O)c1ccccc1,0
+Sweet_train_0077,Compound 4,CCOc1ccc(cc1)C(=O)c1ccccc1C(=O)O,1
+Sweet_train_0078,Compound 5,CCCOc1ccc(cc1)C(=O)c1ccccc1C(=O)O,0
+Sweet_train_0079,Compound 6,O=C(c1ccccc1C(=O)O)c1ccc(cc1)Oc1ccccc1,0
+Sweet_train_0080,Compound 8,CSc1ccc(cc1)C(=O)c1ccccc1C(=O)O,0
+Sweet_train_0081,Compound 9,O=C(c1ccccc1C(=O)O)c1ccc(cc1)N(C)C,1
+Sweet_train_0082,Compound 11,O=C(c1ccccc1C(=O)O)c1ccc(cc1)C(=O)O,0
+Sweet_train_0083,Compound 13,O=C(c1ccccc1C(=O)O)c1ccc(cc1)c1ccccc1,0
+Sweet_train_0084,"2-(3,4-Dihydroxybenzoyl)benzoic Acid (14)",O=C(c1ccccc1C(=O)O)c1ccc(c(c1)O)O,1
+Sweet_train_0085,2-(4-Hydroxy-2-methoxybenzoyl)benzoic Acid (19),COc1ccc(c(c1)O)C(=O)c1ccccc1C(=O)O,0
+Sweet_train_0086,Compound 22,COc1ccc(cc1)Sc1ccccc1C(=O)O,0
+Sweet_train_0087,2-(4-Methoxyphenylthio) benzoic Acid S-Oxide (23),COc1ccc(cc1)S(=O)c1ccccc1C(=O)O,1
+Sweet_train_0088,Compound 24,COc1ccc(cc1)C(=O)c1ccccc1,0
+Sweet_train_0089,Compound 25,COc1ccc(cc1)C(=O)c1ccccc1C(=O)OC,0
+Sweet_train_0090,2-Hydroxymethylphenyl-4-methoxyphenylmethanol (26),COc1ccc(cc1)C(c1ccccc1CO)O,0
+Sweet_train_0091,3-(4-Methoxyphenyl)benzo[2]furan-1-one (28),COc1ccc(cc1)C1OC(=O)c2c1cccc2,0
+Sweet_train_0092,Compound 29,COc1ccc(cc1)C(=O)C(=CC(=O)O)C,0
+Sweet_train_0093,"3-Methoxy-1,3,5-estratrien-4-ol (4)",COc1cc2CCC3C(c2cc1O)CCC1(C3CCC1)C,1
+Sweet_train_0094,Substituted pterocarpan (5),COc1cc2OC3C(c2cc1O)COc1c3cccc1,0
+Sweet_train_0095,"Spiro[(4-H-1,3-benzodithian)-2,1'-(5'-methoxy-6'hydroxy-[1H]-2',3'-dihydroindene)] (6)",COc1cc2CCC3(c2cc1O)SCc1c(S3)cccc1,1
+Sweet_train_0096,"Spiro[(4-H-1,3-benzodithian)-2,1'-(5'-hydroxy-6'-methoxy-[1H]-2',3'-dihydroindene)] (7)",COc1cc2c(cc1O)CCC12SCc2c(S1)cccc2,0
+Sweet_train_0097,"2-Phenoxymethyl-2H-7,8-dihydrobenzopyran (9)",COc1cc2CCOC(c2cc1O)COc1ccccc1,0
+Sweet_train_0098,Phyllodulcin,COc1ccc(cc1O)C1OC(=O)c2c(C1)cccc2O,1
+Sweet_train_0099,Compound 4,COc1ccc(cc1O)C1OCc2c(S1)cccc2,1
+Sweet_train_0100,Compound 6,COc1ccc(cc1O)C1COc2c(S1)cccc2,1
+Sweet_train_0101,Compound 9,COc1ccc(cc1O)C1SCC23C(O1)CC(C3(C)C)CC2,1
+Sweet_train_0102,"2-[3-(4-nitrophenoxycarboxy)phenyl]-3,1-benzoxathiane (25)",O=C(Oc1cc(ccc1O)C1OCc2c(S1)cccc2)Oc1ccc(cc1)N(=O)=O,1
+Sweet_train_0103,"2-[3-(4-nitrophenylcarbonylmethoxy)-4-methoxyphenyl]-3,1-benzoxathiane (26)",O=C(c1ccc(cc1)N(=O)=O)COc1cccc(c1)C1OCc2c(S1)cccc2,1
+Sweet_train_0104,"2-[3-(4-nitrophenylcarbamoyloxy-4-methoxy)phenyl]-3,1-benzodioxane (27)",COc1ccc(cc1OC(=O)Nc1ccc(cc1)N(=O)=O)C1OCc2c(O1)cccc2,1
+Sweet_train_0105,3-(3-Hydroxy-4-methoxyphenyl)-1-(3-carboxyphenyl)propan-1-one (33),COc1ccc(cc1O)CCC(=O)c1cccc(c1)C(=O)O,1
+Sweet_train_0106,Compound 34,COc1ccc(cc1O)C1Cc2cc(O)cc(c2C(=O)C1OC(=O)C)O,1
+Sweet_train_0107,2-(3-hydroxy-4-methoxyphenoxymethyl)benzoic acid (40),COc1ccc(cc1O)OCc1ccccc1C(=O)O,1
+Sweet_train_0108,Compound 42,COc1ccc(cc1)C(=O)C=CC(=O)O,1
+Sweet_train_0109,Dihydroquercetin 4'-(methyl ether),COc1ccc(cc1O)C1Oc2cc(O)cc(c2C(=O)C1O)O,1
+Sweet_train_0110,Dihydroquercetin,Oc1cc2OC(c3ccc(c(c3)O)O)C(C(=O)c2c(c1)O)O,0
+Sweet_train_0111,Compound II or Hydrangenol,Oc1ccc(cc1)C1OC(=O)c2c(C1)cccc2O,0
+Sweet_train_0112,Compound III,COc1cc(ccc1OC)C1OC(=O)c2c(C1)cccc2O,0
+Sweet_train_0113,Compound V,COc1ccc(cc1OC(=O)C)C1OC(=O)c2c(C1)cccc2OC(=O)C,1
+Sweet_train_0114,Compound VI,Oc1cc(ccc1O)C1OC(=O)c2c(C1)cccc2O,0
+Sweet_train_0115,Compound VII,COc1ccc(cc1O)C1OC(=O)c2c(C1)cccc2,1
+Sweet_train_0116,Compound IX,Oc1cccc(c1)C1OC(=O)c2c(C1)cccc2,0
+Sweet_train_0117,Compound XI,O=C1OC(Cc2c1cccc2)c1ccc(c(c1)O)O,0
+Sweet_train_0118,Compound XIV,COc1ccc(cc1O)CCCc1ccccc1,1
+Sweet_train_0119,Compound XV,COc1ccc(cc1O)CCCCc1ccccc1,0
+Sweet_train_0120,Compound XVII,COc1ccc(cc1O)CC(c1ccccc1)C(=O)O,0
+Sweet_train_0121,Compound XVIII,COc1ccc(cc1O)CC(c1ccccc1)C,0
+Sweet_train_0122,Compound XIX,OCC(c1ccccc1)Cc1ccc(c(c1)O)OC,0
+Sweet_train_0123,Compound XXI,COc1ccc(cc1O)CNc1ccccc1,1
+Sweet_train_0124,Compound XXII,COc1ccc(cc1O)COc1ccccc1,1
+Sweet_train_0125,Compound XXIII,COc1ccc(cc1O)CSc1ccccc1,1
+Sweet_train_0126,Compound XXV,COc1ccc(cc1O)C(=O)Cc1ccccc1,0
+Sweet_train_0127,Compound XXVI,COc1ccc(cc1O)C(=O)Nc1ccccc1,0
+Sweet_train_0128,Compound XXVII,COc1ccc(cc1O)C(=O)Oc1ccccc1,1
+Sweet_train_0129,Compound XXVIII,COc1ccc(cc1O)C(=O)Sc1ccccc1,0
+Sweet_train_0130,Compound XXIX,COc1ccc(cc1O)COC(=O)c1ccccc1,0
+Sweet_train_0131,Compound XXXI,COc1ccc(cc1O)CC(=O)c1ccccc1O,1
+Sweet_train_0132,Guaiacol,COc1ccccc1O,0
+Sweet_train_0133,Compound XXXII,COc1ccc(cc1O)CCC1CCCCC1,1
+Sweet_train_0134,Compound XXXIII,CCCNCc1ccc(c(c1)O)OC,0
+Sweet_train_0135,Compound XXXIV,COc1ccc(cc1O)CNCC(C)C,0
+Sweet_train_0136,Compound XXXVII,COc1ccc(cc1O)CC1OC(=O)c2c1cccc2,0
+Sweet_train_0137,Compound XXXVIII,COc1ccc(cc1O)CCc1cccc2c1cccc2,0
+Sweet_train_0138,Compound XL,COc1ccc(cc1O)CCc1ccccc1C,1
+Sweet_train_0139,Compound XLI,COc1ccc(cc1O)CCc1ccccc1O,1
+Sweet_train_0140,Compound XLII,COc1ccc(cc1O)CCc1ccccc1OC,1
+Sweet_train_0141,Compound XLIII,COc1ccc(cc1O)CCc1ccccc1CO,1
+Sweet_train_0142,Compound XLIV,COC(=O)c1ccccc1CCc1ccc(c(c1)O)OC,0
+Sweet_train_0143,Compound XLV,COc1ccc(cc1O)CCc1ccccc1C(C)C,0
+Sweet_train_0144,Compound XLVI,COc1ccc(cc1O)CCc1ccccc1C(=O)O,0
+Sweet_train_0145,Compound XLVIII,COc1ccc(cc1O)CCc1cccc(c1)O,0
+Sweet_train_0146,Compound XLIX,COc1cccc(c1)CCc1ccc(c(c1)O)OC,1
+Sweet_train_0147,Compound L,COc1ccc(cc1O)CCc1cccc(c1)CO,0
+Sweet_train_0148,Compound LII,COc1ccc(cc1O)CCc1cccc(c1)C(=O)O,0
+Sweet_train_0149,Compound LIII,COc1ccc(cc1O)CCc1ccc(cc1)C,0
+Sweet_train_0150,Compound LIV,COc1ccc(cc1O)CCc1ccc(cc1)O,1
+Sweet_train_0151,Compound LV,COc1ccc(cc1)CCc1ccc(c(c1)O)OC,0
+Sweet_train_0152,Compound LVII,COC(=O)c1ccc(cc1)CCc1ccc(c(c1)O)OC,0
+Sweet_train_0153,Compound LVIII,COc1ccc(cc1O)CCc1ccc(cc1)C(=O)O,0
+Sweet_train_0154,Compound LX,COc1ccc(cc1O)CCc1ccc(cc1)Cl,0
+Sweet_train_0155,Compound LXI,COc1ccc(cc1O)CCc1ccc(cc1)Br,0
+Sweet_train_0156,Compound LXIII,COc1ccc(cc1O)CCc1ccc(c(c1)OC)O,0
+Sweet_train_0157,Compound LXIV,COc1ccc(cc1O)CCc1ccc(c(c1)OC)OC,0
+Sweet_train_0158,Compound LXVII,CCCCCOc1ccc(cc1O)CCc1ccccc1,0
+Sweet_train_0159,Compound LXVIII,COc1cc(CCc2ccccc2)ccc1O,0
+Sweet_train_0160,Compound LXIX,COc1ccc(cc1N)CCc1ccccc1,0
+Sweet_train_0161,Compound LXX,COc1ccc(cc1OCC(=O)O)CCc1ccccc1,0
+Sweet_train_0162,Compound LXXI,NC(=O)Nc1ccc(cc1)CCc1ccccc1,0
+Sweet_train_0163,Compound LXXII,COC1CCC(CC1O)CCC1CCCCC1,0
+Sweet_train_0164,Compound LXXIII,COCC(CC(CCc1ccccc1)C)O,0
+Sweet_train_0165,Compound LXXV,COCC(CCCc1ccccc1)O,0
+Sweet_train_0166,Compound LXXVI,COCCCC(CCc1ccccc1)CCC,0
+Sweet_train_0167,Compound LXXVII,COc1ccc(cc1O)c1cc2ccccc2c(=O)o1,0
+Sweet_train_0168,Compound LXXIX,COc1ccc(cc1O)C1OC(=O)c2c(S1)cccc2,1
+Sweet_train_0169,Compound LXXXI,COc1ccc(cc1O)C1NC(=O)c2c(C1)cccc2,0
+Sweet_train_0170,Compound LXXXII,COc1ccc(cc1O)C1NC(=O)c2c(N1)cccc2,0
+Sweet_train_0171,Compound LXXXIII,COc1ccc(cc1O)C1NC(=O)c2c(O1)cccc2,0
+Sweet_train_0172,Compound LXXXIV,COc1ccc(cc1O)C1NC(=O)c2c(S1)cccc2,0
+Sweet_train_0173,Compound LXXXV,COc1ccc(cc1O)C1OCc2c(C1)cccc2O,1
+Sweet_train_0174,Compound LXXXVIII,COc1ccc(cc1O)C1CC(=O)c2c(O1)cccc2,0
+Sweet_train_0175,Compound LXXXIX,COc1ccc(cc1O)C1CC(=O)c2c(O1)cccc2O,1
+Sweet_train_0176,Compound XC,CCOc1ccc(cc1O)C1CC(=O)c2c(O1)cccc2O,1
+Sweet_train_0177,Compound XCI,CCCOc1ccc(cc1O)C1CC(=O)c2c(O1)cccc2O,1
+Sweet_train_0178,Compound XCII,COc1cc(ccc1O)C1CC(=O)c2c(O1)cccc2O,0
+Sweet_train_0179,Compound XCIII,Oc1ccc(cc1)C1CC(=O)c2c(O1)cccc2O,0
+Sweet_train_0180,Compound XCV,COc1ccc(cc1O)CCC(=O)c1ccccc1O,1
+Sweet_train_0181,Compound XCVII,CCCOc1ccc(cc1O)CCC(=O)c1ccccc1O,0
+Sweet_train_0182,Compound XCVIII,COc1ccc(cc1O)CCC(=O)c1c(O)cccc1O,0
+Sweet_train_0183,Compound CX,CCOc1ccc(cc1O)CCC(=O)c1c(O)cccc1O,0
+Sweet_train_0184,Compound C,CCCOc1ccc(cc1O)CCC(=O)c1c(O)cccc1O,0
+Sweet_train_0185,Compound CI,COc1cc(CCC(=O)c2c(O)cccc2O)ccc1O,0
+Sweet_train_0186,Compound CII,Oc1ccc(cc1)CCC(=O)c1c(O)cccc1O,0
+Sweet_train_0187,Dimethyl urea,CN(C(=O)N)C,1
+Sweet_train_0188,Urea,NC(=O)N,0
+Sweet_train_0189,Resorcinol,Oc1cccc(c1)O,1
+Sweet_train_0190,Glycol,OCCO,1
+Sweet_train_0191,"1,4-Anhydro-ribitol",OCC1OCC(C1O)O,1
+Sweet_train_0192,"1,4-Anhydro-mannitol",OCC(C1OCC(C1O)O)(O)C,1
+Sweet_train_0193,"1,5-Anhydro-mannitol",OCC1OCC(C(C1O)O)O,1
+Sweet_train_0194,Viboquercitol,OC1CC(O)C(C(C1O)O)O,1
+Sweet_train_0195,Allo-inositol,OC1C(O)C(O)C(C(C1O)O)O,1
+Sweet_train_0196,Dihydroxyacetone,OCC(=O)CO,1
+Sweet_train_0197,Monohydroxyacetone,CC(=O)CO,1
+Sweet_train_0198,Methyl dihydroxyacetone,COCC(=O)CO,1
+Sweet_train_0199,Stachyose,OCC1OC(C(C1O)O)(CO)OC1OC(COC2OC(COC3OC(CO)C(C(C3O)O)O)C(C(C2O)O)O)C(C(C1O)O)O,1
+Sweet_train_0200,6-O-Methyl sucrose,COCC1OC(C(C1O)O)(CO)OC1OC(CO)C(C(C1O)O)O,1
+Sweet_train_0201,"6,6'-di-O-Methyl sucrose",COCC1OC(C(C1O)O)(CO)OC1OC(COC)C(C(C1O)O)O,1
+Sweet_train_0202,"4,6-di-O-Methyl sucrose",COCC1OC(OC2(CO)OC(C(C2O)O)CO)C(C(C1OC)O)O,1
+Sweet_train_0203,"1',6'-di-O-Methyl sucrose",COCC1OC(C(C1O)O)(COC)OC1OC(CO)C(C(C1O)O)O,1
+Sweet_train_0204,Methyl 2-deoxy-α-D-gluco-pyranoside,COC1CC(O)C(C(O1)CO)O,1
+Sweet_train_0205,Methyl 3-deoxy-α-D-gluco-pyranoside,COC1OC(CO)C(CC1O)O,1
+Sweet_train_0206,Methyl 4-deoxy-α-D-gluco-pyranoside,COC1OC(CO)CC(C1O)O,1
+Sweet_train_0207,Methyl 6-deoxy-α-D-gluco-pyranoside,COC1OC(C)C(C(C1O)O)O,1
+Sweet_train_0208,"Methyl-α-D-2,6-dideoxy-gluco-pyranoside",COC1CC(O)C(C(O1)C)O,0
+Sweet_train_0209,"Methyl-α-D-3,6-dideoxy-gluco-pyranoside",COC1OC(C)C(CC1O)O,0
+Sweet_train_0210,"Methyl-α-D-4,6-dideoxy-gluco-pyranoside",COC1OC(C)CC(C1O)O,0
+Sweet_train_0211,6-Chloro-6-deoxy-D-fructofuranose,ClCC1OC(C(C1O)O)(O)CO,1
+Sweet_train_0212,Methyl glucopyranoside,COC1OC(CO)C(C(C1O)O)O,1
+Sweet_train_0213,1'-Chloro-sucrose,OCC1OC(C(C1O)O)(CCl)OC1OC(CO)C(C(C1O)O)O,1
+Sweet_train_0214,"1',6'-Dichloro-sucrose",ClCC1OC(C(C1O)O)(CCl)OC1OC(CO)C(C(C1O)O)O,1
+Sweet_train_0215,"1,6-Di-S-1,6-dithio-D-fructofuranose",CSCC1OC(C(C1O)O)(O)CSC,1
+Sweet_train_0216,Glutamine,OC(=O)CCC(C(=O)N)N,1
+Sweet_train_0217,Glycine,NCC(=O)O,1
+Sweet_train_0218,Histidine,NC(C(=O)O)Cc1c[nH]cn1,1
+Sweet_train_0219,Methionine,CSCCC(C(=O)O)N,1
+Sweet_train_0220,Serine,OCC(C(=O)O)N,1
+Sweet_train_0221,Threonine,CC(C(C(=O)O)N)O,1
+Sweet_train_0222,L-Aspartyl-aminomalonic acid diester 1,COC(=O)C(C(=O)OC1CCCC1)NC(=O)C(CC(=O)O)N,1
+Sweet_train_0223,L-Aspartyl-aminomalonic acid diester 2,COC(=O)C(C(=O)OC1CCCCC1)NC(=O)C(CC(=O)O)N,1
+Sweet_train_0224,L-Aspartyl-aminomalonic acid diester 3,COC(=O)C(C(=O)OC1C2(C)CCC(C1(C)C)C2)NC(=O)C(CC(=O)O)N,1
+Sweet_train_0225,"N-(L-aspartyl)-1,1-diaminoalkane 1",CC(NC(=O)C(C)(C)C)NC(=O)C(CC(=O)O)N,1
+Sweet_train_0226,"N-(L-aspartyl)-1,1-diaminoalkane 2",CC(NC(=O)C(C1CC1)C1CC1)NC(=O)C(CC(=O)O)N,1
+Sweet_train_0227,"N-(L-aspartyl)-1,1-diaminoalkane 5",CC(NC(=O)c1ccccc1)NC(=O)C(CC(=O)O)N,1
+Sweet_train_0228,"N-(L-aspartyl)-1,1-diaminoalkane 6",CC(NC(=O)C1CCCCC1)NC(=O)C(CC(=O)O)N,1
+Sweet_train_0229,"N-(L-aspartyl)-1,1-diaminoalkane 7",CC(NC(=O)C1C(C)CCCC1C)NC(=O)C(CC(=O)O)N,1
+Sweet_train_0230,"N-(L-aspartyl)-1,1-diaminoalkane 8",CC(NC(=O)C1CC2CC1CC2)NC(=O)C(CC(=O)O)N,1
+Sweet_train_0231,Super aspartame,COC(=O)C(NC(=O)C(NC(=O)Nc1ccc(cc1)C#N)CC(=O)O)Cc1ccccc1,1
+Sweet_train_0232,Sucrononic acid,N#Cc1ccc(cc1)N=C(NC1CCCCCCCC1)NCC(=O)O,1
+Sweet_train_0233,Aspartic acid fenchyl ester,COC(=O)C(C(=O)OC1C2(C)CCC(C1(C)C)C2)NC(=O)C(C(=O)O)N,1
+Sweet_train_0234,Glycine analog of cyanosuosan,N#Cc1ccc(cc1)NC(=O)NCC(=O)O,1
+Sweet_train_0235,Glycine analog of suosan,O=C(Nc1ccc(cc1)N(=O)=O)NCC(=O)O,1
+Sweet_train_0236,(R)-3-amino-3-phenylpropionic acid analog of N-(4-cyanophenyl)-N' carboxyethyl urea,O=C(Nc1ccc(cc1)N(=O)=O)NC(c1ccccc1)CC(=O)O,0
+Sweet_train_0237,Nitroaniline (2-amino-4-nitrobenzene),Nc1cccc(c1)N(=O)=O,1
+Sweet_train_0238,Methoxy-nitroaniline,COc1ccc(cc1N)N(=O)=O,1
+Sweet_train_0239,Ethoxy-nitroaniline,CCOc1ccc(cc1N)N(=O)=O,1
+Sweet_train_0240,Butoxy-nitroaniline,CCCCOc1ccc(cc1N)N(=O)=O,1
+Sweet_train_0241,Fluoro-nitroaniline,O=N(=O)c1ccc(c(c1)N)F,1
+Sweet_train_0242,Bromo-nitroaniline,O=N(=O)c1ccc(c(c1)N)Br,1
+Sweet_train_0243,Iodo-nitroaniline,O=N(=O)c1ccc(c(c1)N)I,1
+Sweet_train_0244,Methyl-nitroaniline,O=N(=O)c1ccc(c(c1)N)C,1
+Sweet_train_0245,Allyl oxy-nitroaniline,C=COc1ccc(cc1N)N(=O)=O,1
+Sweet_train_0246,iso Propoxy-nitroaniline,CC(Oc1ccc(cc1N)N(=O)=O)C,1
+Sweet_train_0247,Hydroxy-nitroaniline,O=N(=O)c1ccc(c(c1)N)O,1
+Sweet_train_0248,Saccharine derivative 1,O=C1NS(=O)(=O)c2c1cccc2N(=O)=O,0
+Sweet_train_0249,Saccharine derivative 2,O=C1NS(=O)(=O)c2c1ccc(c2)N(=O)=O,0
+Sweet_train_0250,Saccharine derivative 4,O=C1NS(=O)(=O)c2c1c(ccc2)N(=O)=O,0
+Sweet_train_0251,Saccharine derivative 5,O=C1NS(=O)(=O)c2c1cccc2N,1
+Sweet_train_0252,Saccharine derivative 7,O=C1c2ccccc2S(=O)(=O)N1C,0
+Sweet_train_0253,Saccharine derivative 9,O=N(=O)c1ccc2c(c1)S(=O)(=O)N(C2=O)C,0
+Sweet_train_0254,Saccharine derivative 10,CCN1C(=O)c2c(S1(=O)=O)c(ccc2)N(=O)=O,0
+Sweet_train_0255,Saccharine derivative 11,CCN1C(=O)c2c(S1(=O)=O)cc(cc2)N(=O)=O,0
+Sweet_train_0256,Saccharine derivative 12,CCN1C(=O)c2c(S1(=O)=O)ccc(c2)N(=O)=O,0
+Sweet_train_0257,Saccharine derivative 14,Ic1ccc2c(c1)S(=O)(=O)NC2=O,0
+Sweet_train_0258,Saccharine derivative 15,Nc1ccc2c(c1)S(=O)(=O)NC2=O,1
+Sweet_train_0259,Saccharine derivative 17,COc1ccc2c(c1)S(=O)(=O)NC2=O,0
+Sweet_train_0260,Saccharine derivative 18,CCOc1ccc2c(c1)S(=O)(=O)NC2=O,0
+Sweet_train_0261,Saccharine derivative 20,Clc1ccc2c(c1)C(=O)NS2(=O)=O,0
+Sweet_train_0262,Saccharine derivative 22,COc1ccc2c(c1)C(=O)NS2(=O)=O,0
+Sweet_train_0263,Saccharine derivative 25,O=C1NS(=O)(=O)c2c1c(N)ccc2,1
+Sweet_train_0264,Saccharine derivative 27,COc1cccc2c1S(=O)(=O)NC2=O,0
+Sweet_train_0265,DL-4-(2-Chloro-2-propyl)-1-carboxaldehyde,ON=CC1=CCC(CC1)C(Cl)(C)C,0
+Sweet_train_0266,Furfuraldehyde oxime,ON=Cc1ccco1,1
+Sweet_train_0267,5-Benzyl-2-Furfuraldehyde oxime,ON=Cc1ccc(o1)Cc1ccccc1,1
+Sweet_train_0268,1-Cycloheptene-1-carboxaldehyde oxime,ON=CC1=CCCCCC1,0
+Sweet_train_0269,anti-Cyclohexane carboxaldehyde,ON=CC1CCCCC1,0
+Sweet_train_0270,Dihydroquercetin 3-acetate,CC(=O)OC1C(Oc2c(C1=O)c(O)cc(c2)O)c1ccc(c(c1)O)O,1
+Sweet_train_0271,Hesperitin,COc1ccc(cc1O)C1CC(=O)c2c(O1)cc(cc2O)O,1
+Sweet_train_0272,Neoastilbin,Oc1cc(O)c2c(c1)OC(C(C2=O)OC1OC(C)C(C(C1O)O)O)c1ccc(c(c1)O)O,1
+Sweet_train_0273,ortho-Tolylurea,NC(=O)Nc1ccccc1C,0
+Sweet_train_0274,para-Tolylurea,NC(=O)Nc1ccc(cc1)C,1
+Sweet_train_0275,4-Propoxyphenyl urea,CCCOc1ccc(cc1)NC(=O)N,1
+Sweet_train_0276,Suosan derivative 2,CCCNC(=O)Nc1ccc(cc1)N(=O)=O,0
+Sweet_train_0277,Suosan derivative 3,NC(=O)Nc1ccc(cc1)N(=O)=O,0
+Sweet_train_0278,Suosan derivative 8,O=C(Nc1ccc(cc1)N(=O)=O)NC=CC(=O)O,0
+Sweet_train_0279,Suosan derivative 9,OC(=O)CCOC(=O)Nc1ccc(cc1)N(=O)=O,0
+Sweet_train_0280,Suosan derivative 10,OC(=O)CCCNC(=O)c1ccc(cc1)N(=O)=O,0
+Sweet_train_0281,Suosan derivative 11,OC(=O)CCNC(=S)Nc1ccc(cc1)N(=O)=O,1
+Sweet_train_0282,Suosan derivative 12,O=C(Cc1ccc(cc1)N(=O)=O)NCCC(=O)O,0
+Sweet_train_0283,Suosan derivative 15,OC(=O)CCNNC(=O)c1ccc(cc1)N(=O)=O,0
+Sweet_train_0284,Suosan derivative 16,N#Cc1ccc(cc1)NC(=O)NCCC(=O)O,1
+Sweet_train_0285,Suosan derivative 17,O=C(Nc1ccccc1)NCCC(=O)O,0
+Sweet_train_0286,Suosan derivative 18,OC(=O)CCNC(=O)N,0
+Sweet_train_0287,Pyrrole,c1ccc[nH]1,0
+Sweet_train_0288,Imidazole,c1ncc[nH]1,0
+Sweet_train_0289,Pyrazole,c1ccn[nH]1,0
+Sweet_train_0290,Piperidine,C1CCCNC1,0
+Sweet_train_0291,Piperazine,N1CCNCC1,0
+Sweet_train_0292,Pyridazine,c1ccnnc1,0
+Sweet_train_0293,Pyrazine,n1ccncc1,0
+Sweet_train_0294,Pyrimidine,c1ccncn1,0
+Sweet_train_0295,Strichnine,O=C1CC2OCC=C3C4C2C2N1c1ccccc1C12CCN(C1C4)C3,0
+Sweet_train_0296,Brucine,COc1cc2c(cc1OC)N1C3C42CCN2C4CC4C3C(CC1=O)OCC=C4C2,0
+Sweet_train_0297,Piperine,O=C(N1CCCCC1)C=CC=CC1CCC2C(C1)OCO2,0
+Sweet_train_0298,Diterpene derivative 2,O=CC1C(C)(C)CCC2C1(COC(=O)C)C1C(O)CC3CC1(C(=O)O2)C(=O)C3C,0
+Sweet_train_0299,Diterpene derivative 3,CC(=O)OCC12C(CCC(C2C(=O)O)(C)C)OC(=O)C23C1C(O)CC(C2)C(C3=O)C,0
+Sweet_train_0300,Diterpene derivative 4,COC(=O)C1C(C)(C)CCC2C1(COC(=O)C)C1C(O)CC3CC1(C(=O)O2)C(=O)C3C,0
+Sweet_train_0301,Denatonium chloride,CC[N](Cc1ccc(cc1)Cl)(CC(=O)Nc1c(C)cccc1C)CC,0
+Sweet_train_0302,Denatonium chloride derivative 1,ClC[N](CC(=O)Nc1c(C)cccc1C)(C)C,0
+Sweet_train_0303,Denatonium chloride derivative 3,ICCCC[N](CC(=O)Nc1c(C)cccc1C)(C)C,0
+Sweet_train_0304,Denatonium chloride derivative 4,ClCCCCC[N](CC(=O)Nc1c(C)cccc1C)(C)C,0
+Sweet_train_0305,Denatonium chloride derivative 5,ClCCCCCC[N](CC(=O)Nc1c(C)cccc1C)(C)C,0
+Sweet_train_0306,Denatonium chloride derivative 6,ClCCCCCCCC[N](CC(=O)Nc1c(C)cccc1C)(C)C,0
+Sweet_train_0307,Denatonium chloride derivative 7,ClCCCCCCCCCC[N](CC(=O)Nc1c(C)cccc1C)(C)C,0
+Sweet_train_0308,Denatonium chloride derivative 8,O=C(C[N](Cc1ccc(cc1)Cl)(C)C)Nc1c(C)cccc1C,0
+Sweet_train_0309,Denatonium chloride derivative 9,O=C(C[N](CCc1ccc(cc1)Cl)(C)C)Nc1c(C)cccc1C,0
+Sweet_train_0310,Denatonium chloride derivative 10,O=C(C[N](CCCc1ccc(cc1)Cl)(C)C)Nc1c(C)cccc1C,0
+Sweet_train_0311,Denatonium chloride derivative 11,CC[N](Cc1ccc(cc1)Cl)(CC(=O)Nc1c(C)cccc1C)C,0
+Sweet_train_0312,Methyl-β-D-Fructopyranose,COC1(CO)OCC(C(C1O)O)O,1
+Sweet_train_0313,5-deoxy-D-threo-Hexulose,OCC1(O)OCCC(C1O)O,1
+Sweet_train_0314,Oxathiazinon dioxide derivative 3,CC1=C(C)OS(=O)(=O)NC1=O,1
+Sweet_train_0315,Oxathiazinon dioxide derivative 5,CCC1=C(C)C(=O)NS(=O)(=O)O1,1
+Sweet_train_0316,Oxathiazinon dioxide derivative 6,O=C1NS(=O)(=O)OC=C1C,1
+Sweet_train_0317,3-amino-4-chlorobenzoic acid,OC(=O)c1ccc(c(c1)N)Cl,0
+Sweet_train_0318,2-aminobenzoic acid,OC(=O)c1ccccc1N,1
+Sweet_train_0319,2-nitroaniline,O=N(=O)c1ccccc1N,0
+Sweet_train_0320,N-Carbamoyl derivative 1,OC(=O)CCNC(=O)Nc1ccc(cc1)C(=O)O,0
+Sweet_train_0321,N-Carbamoyl derivative 2,N#CCCNC(=O)Nc1ccc(cc1)N(=O)=O,0
+Sweet_train_0322,Germacrolide,CC1CCCC2(C1C1OC(=O)C(C1CC2)C)C,0
+Sweet_train_0323,"3-anilino-2-phenyl-3H-naphtho-[I, 2-d]imidazol-5-sulfonate (TSN)",OS(=O)(=O)c1cc2n(Nc3ccccc3)c(nc2c2c1cccc2)c1ccccc1,0
+Sweet_train_0324,Perillartine,ON=CC1=CCC(CC1)C(=C)C,1
+Sweet_train_0325,"1',4',6'-3Cl-sucrose",ClCC1O[C@@](C(C1Cl)O)(CCl)OC1OC(CO)C(C(C1O)O)O,1
+Sweet_train_0326,"4'-Br-4,1',6'-3Cl-sucrose",ClCC1O[C@@](C(C1Br)O)(CCl)OC1OC(CO)C(C(C1O)O)Cl,1
+Sweet_train_0327,"4'-F-4,1',6'-3Cl-sucrose",ClCC1O[C@@](C(C1F)O)(CCl)OC1OC(CO)C(C(C1O)O)Cl,1
+Sweet_train_0328,"4,1',4',6'-4Br-sucrose",BrCC1O[C@@](C(C1Br)O)(CBr)OC1OC(CO)C(C(C1O)O)Br,1
+Sweet_train_0329,"4,1',4',6'-4Cl-sucrose",ClCC1O[C@@](C(C1Cl)O)(CCl)OC1OC(CO)C(C(C1O)O)Cl,1
+Sweet_train_0330,"4,1',4'-3Cl-sucrose",OCC1O[C@@](C(C1Cl)O)(CCl)OC1OC(CO)C(C(C1O)O)Cl,1
+Sweet_train_0331,"4,1',6'-3Br-sucrose",BrCC1O[C@@](C(C1O)O)(CBr)OC1OC(CO)C(C(C1O)O)Br,1
+Sweet_train_0332,"4,1',6'-3F-sucrose",FCC1O[C@@](C(C1O)O)(CF)OC1OC(CO)C(C(C1O)O)F,1
+Sweet_train_0333,"4,1',6'-3I-sucrose",ICC1O[C@@](C(C1O)O)(CI)OC1OC(CO)C(C(C1O)O)I,1
+Sweet_train_0334,"4,1'-2Cl-sucrose",OCC1O[C@@](C(C1O)O)(CCl)OC1OC(CO)C(C(C1O)O)Cl,1
+Sweet_train_0335,4-Cl-sucrose,OCC1O[C@@](C(C1O)O)(CO)OC1OC(CO)C(C(C1O)O)Cl,1
+Sweet_train_0336,"4-F-1',4',6'-3Br-sucrose",BrCC1O[C@@](C(C1Br)O)(CBr)OC1OC(CO)C(C(C1O)O)F,1
+Sweet_train_0337,4-O-n-propyl glycosides DHC,CCCOc1ccc(cc1O)CCC(=O)c1c(O)cc(cc1O)OC1OC(CO)C(C(C1O[C@H]1OC(C)C(C(C1O)O)O)O)O,1
+Sweet_train_0338,"4β,10α-dimethyl-1,2,3,4,5,10-hexahydrofluorene-4α,6α-dicarboxylic acid",OC(=O)[C@@]1(C)CCC[C@@]2([C@@H]1[C@](O)(C(=O)O)c1c2cccc1)C,1
+Sweet_train_0339,"6,1',6'-3Cl-sucrose",ClCC1O[C@@](C(C1O)O)(CCl)OC1OC(CCl)C(C(C1O)O)O,1
+Sweet_train_0340,N-Acetyl-D-glucosamine,O=CC(C(C(C(CO)O)O)O)NC(=O)C,1
+Sweet_train_0341,Periandrin I,O=C[C@]12CCC(C([C@@H]1CC[C@]1([C@@H]2CC[C@H]2[C@]1(C)CC[C@]1(C2=C[C@](C)(CC1)C(=O)O)C)C)(C)C)O[C@@H]1OC(C(=O)O)C(C(C1O[C@@H]1OC(C(=O)O)C(C(C1O)O)O)O)O,1
+Sweet_train_0342,Periandrin II,O=C[C@]12CCC(C([C@@H]1CC[C@]1([C@@H]2CC=C2[C@]1(C)CC[C@]1([C@H]2C[C@](C)(CC1)C(=O)O)C)C)(C)C)O[C@@H]1OC(C(=O)O)C(C(C1O[C@@H]1OC(C(=O)O)C(C(C1O)O)O)O)O,1
+Sweet_train_0343,Periandrin III,OC[C@]12CCC(C(C1CC[C@@]1(C2CCC2[C@]1(C)CC[C@@]1(C2=C[C@@](C)(CC1)C(=O)O)C)C)(C)C)OC1OC(C(=O)O)C(C(C1OC1OC(C(=O)O)C(C(C1O)O)O)O)O,1
+Sweet_train_0344,Periandrin IV,OC[C@]12CCC(C(C1CC[C@@]1(C2CC=C2[C@]1(C)CC[C@@]1(C2C[C@@](C)(CC1)C(=O)O)C)C)(C)C)OC1OC(C(=O)O)C(C(C1OC1OC(C(=O)O)C(C(C1O)O)O)O)O,1
+Sweet_train_0345,Abrusoside B,COC(=O)C1O[C@H](OC2CC[C@]34[C@H]([C@@]2(C)C(=O)O)CC[C@H]2[C@]4(C3)CC[C@@]3([C@@]2(C)CC[C@@H]3C([C@H]2CC=C(C(=O)O2)C)C)C)C(C(C1O)O)O[C@H]1OC(CO)C(C(C1O)O)O,1
+Sweet_train_0346,Abrusoside C,OCC1O[C@H](OC2CC[C@]34[C@H]([C@@]2(C)C(=O)O)CC[C@H]2[C@]4(C3)CC[C@@]3([C@@]2(C)CC[C@@H]3C([C@H]2CC=C(C(=O)O2)C)C)C)C(C(C1O)O)O[C@H]1OC(CO)C(C(C1O)O)O,1
+Sweet_train_0347,Acesulfame potassium_CH3CH2_H,CCC1=COS(=O)(=O)NC1=O,1
+Sweet_train_0348,Acesulfame potassium_H_H,O=C1C=COS(=O)(=O)N1,1
+Sweet_train_0349,Albiziasaponin B,OCC1OC(OC2C(OC(C(C2O)O)COC2OCC(C(C2O)O)O)OC2CC[C@]3(C(C2(C)C)CC[C@@]2(C3CC=C3[C@]2(C)CC([C@@]24C3CC(C)(C)C(C2)OC4=O)O)C)C)C(C(C1O)O)O,1
+Sweet_train_0350,Ammonium glycyrrhizinate,OC1C(O[C@@H]2OC(C(=O)O)C(C(C2O)O)O)[C@H](OC(C1O)C(=O)O)OC1CC[C@]2([C@H](C1(C)C)CC[C@@]1([C@@H]2C(=O)C=C2[C@]1(C)CC[C@]1([C@H]2C[C@](C)(CC1)C(=O)O)C)C)C.N,1
+Sweet_train_0351,Asp 1,NC(C(=O)NCCc1ccc(cc1)F)CC(=O)O,1
+Sweet_train_0352,Asp 2,NC(C(=O)NCCC1CCCCC1)CC(=O)O,1
+Sweet_train_0353,Asp 4,CC(Cc1ccc(cc1)C)NC(=O)C(CC(=O)O)N,1
+Sweet_train_0354,Asp 5,CC(NC(=O)C(CC(=O)O)N)COc1ccccc1,1
+Sweet_train_0355,Asp 6,CC(Cc1ccc(cc1)F)NC(=O)C(CC(=O)O)N,1
+Sweet_train_0356,Asp 7,CC(Cc1ccco1)NC(=O)C(CC(=O)O)N,1
+Sweet_train_0357,Asp 8,CC(NC(=O)C(CC(=O)O)N)CC1CCCCC1,1
+Sweet_train_0358,Asp 9,CCCCC(NC(=O)C(CC(=O)O)N)C,1
+Sweet_train_0359,Asp 11,CC(CCC(NC(=O)C(CC(=O)O)N)C)C,1
+Sweet_train_0360,Asp 14,CC(NC(=O)C(CC(=O)O)N)CCOCC,1
+Sweet_train_0361,Asp 15,CCCCCCC(NC(=O)C(CC(=O)O)N)C,1
+Sweet_train_0362,Asp 16,CCC(Cc1ccccc1)NC(=O)C(CC(=O)O)N,1
+Sweet_train_0363,Asp 17,NC(C(=O)NC(Cc1ccccc1)(C)C)CC(=O)O,1
+Sweet_train_0364,Asp 20,COC(=O)C(NC(=O)C(CC(=O)O)N)CC1CCCCC1,1
+Sweet_train_0365,Asp 21,CCCCC(C(=O)OC)NC(=O)C(CC(=O)O)N,1
+Sweet_train_0366,Asp 22,COC(=O)C(NC(=O)C(CC(=O)O)N)CCC(C)C,1
+Sweet_train_0367,Asp 23,CCCCCC(C(=O)OC)NC(=O)C(CC(=O)O)N,1
+Sweet_train_0368,Asp 24,CCCCCCC(C(=O)OC)NC(=O)C(CC(=O)O)N,1
+Sweet_train_0369,Asp 52,COC(=O)C(NC(=O)C(CC(=O)O)N)CCCCNOC(=O)C,1
+Sweet_train_0370,Asp 55,COC(=O)C(NC(=O)C(CC(=O)O)N)CC(C(=O)OC)C,1
+Sweet_train_0371,Asp 56,CCCC(C(C(=O)OC)NC(=O)C(CC(=O)O)N)O,1
+Sweet_train_0372,Asp 58,COC(=O)CCCNC(=O)C(CC(=O)O)N,1
+Sweet_train_0373,Asp 60,COC(=O)C(NC(=O)C(CC(=O)O)N)CSCC,1
+Sweet_train_0374,Asp 61,CCCSCC(C(=O)OC)NC(=O)C(CC(=O)O)N,1
+Sweet_train_0375,Asp 63,COC(=O)C(NC(=O)C(CC(=O)O)N)CSC(C)(C)C,1
+Sweet_train_0376,Asp 64,COC(=O)C(NC(=O)C(CC(=O)O)N)COC(C)(C)C,1
+Sweet_train_0377,Asp 65,COC(=O)C(Cc1ccc(cc1)O)NC(=O)C(CC(=O)O)N,1
+Sweet_train_0378,Asp 67,CC(=O)OCCNC(=O)C(CC(=O)O)N,1
+Sweet_train_0379,Asp 68,CCC(=O)OCCNC(=O)C(CC(=O)O)N,1
+Sweet_train_0380,Asp 69,CCCC(=O)OCCNC(=O)C(CC(=O)O)N,1
+Sweet_train_0381,Asp 70,NC(C(=O)NCCOC(=O)C(C)C)CC(=O)O,1
+Sweet_train_0382,Asp 71,NC(C(=O)NCCOC(=O)C1CC1)CC(=O)O,1
+Sweet_train_0383,Asp 72,NC(C(=O)NCCOC(=O)C1CCC1)CC(=O)O,1
+Sweet_train_0384,Asp 73,CC(CC(=O)OCCNC(=O)C(CC(=O)O)N)C,1
+Sweet_train_0385,Asp 74,CC(NC(=O)C(CC(=O)O)N)COC(=O)C,1
+Sweet_train_0386,Asp 75,CC(NC(=O)C(CC(=O)O)N)COC(=O)CC,1
+Sweet_train_0387,Asp 78,CC(NC(=O)C(CC(=O)O)N)COC(=O)C(C)C,1
+Sweet_train_0388,Asp 79,CC(NC(=O)C(CC(=O)O)N)COC(=O)C(=C)C,1
+Sweet_train_0389,Asp 80,CC(NC(=O)C(CC(=O)O)N)COC(=O)C1CC1,1
+Sweet_train_0390,Asp 82,CC(NC(=O)C(CC(=O)O)N)COC(=O)C(CC)C,1
+Sweet_train_0391,Asp 84,CC(NC(=O)C(CC(=O)O)N)COC(=O)C(C)(C)C,1
+Sweet_train_0392,Asp 86,CC(NC(=O)C(CC(=O)O)N)COC(=O)C1CCC1,1
+Sweet_train_0393,Asp 87,CCC(C(=O)OCC(NC(=O)C(CC(=O)O)N)C)CC,1
+Sweet_train_0394,Asp 89,CC(NC(=O)C(CC(=O)O)N)COC(=O)C1CCCC1,1
+Sweet_train_0395,Asp 91,OCC(NC(=O)C(CC(=O)O)N)COC(=O)CC,1
+Sweet_train_0396,Asp 92,OCC(NC(=O)C(CC(=O)O)N)COC(=O)C1CC1,1
+Sweet_train_0397,Asp 93,OCC(NC(=O)C(CC(=O)O)N)COC(=O)C(C)C,1
+Sweet_train_0398,Asp 94,CCCC(=O)OCC(NC(=O)C(CC(=O)O)N)CO,1
+Sweet_train_0399,Asp 95,OCC(NC(=O)C(CC(=O)O)N)COC(=O)C1CCC1,1
+Sweet_train_0400,Asp 96,OCC(NC(=O)C(CC(=O)O)N)COC(=O)CC(C)C,1
+Sweet_train_0401,Asp 97,OCC(NC(=O)C(CC(=O)O)N)COC(=O)C(CC)C,1
+Sweet_train_0402,Asp 98,OCC(NC(=O)C(CC(=O)O)N)COC(=O)C1CCCC1,1
+Sweet_train_0403,Asp 99,CCC(NC(=O)C(CC(=O)O)N)COC(=O)C,1
+Sweet_train_0404,Asp 100,CCC(NC(=O)C(CC(=O)O)N)COC(=O)CC,1
+Sweet_train_0405,Asp 101,CCC(NC(=O)C(CC(=O)O)N)COC(=O)C(C)C,1
+Sweet_train_0406,Asp 102,CCC(NC(=O)C(CC(=O)O)N)COC(=O)C1CC1,1
+Sweet_train_0407,Asp 103,CCC(NC(=O)C(CC(=O)O)N)COC(=O)C1CCC1,1
+Sweet_train_0408,Asp 104,CC(=O)OCC(C(O)C)NC(=O)C(CC(=O)O)N,1
+Sweet_train_0409,Asp 106,CC(=O)OCC(C(C)C)NC(=O)C(CC(=O)O)N,1
+Sweet_train_0410,Asp 122,COC(=O)C(NC(=O)C(CC(=O)O)N)COC(=O)C,1
+Sweet_train_0411,Asp 123,CCC(=O)OCC(C(=O)OC)NC(=O)C(CC(=O)O)N,1
+Sweet_train_0412,Asp 125,COC(=O)C(NC(=O)C(CC(=O)O)N)COC(=O)C(C)C,1
+Sweet_train_0413,Asp 126,COC(=O)C(NC(=O)C(CC(=O)O)N)COC(=O)C(C)(C)C,1
+Sweet_train_0414,Asp 128,CC(NC(=O)C(CC(=O)O)N)CC(=O)OCC,1
+Sweet_train_0415,Asp 130,CCC(OC(=O)CC(NC(=O)C(CC(=O)O)N)C)C,1
+Sweet_train_0416,Asp 132,CC(NC(=O)C(CC(=O)O)N)CC(=O)OC1CCCCC1,1
+Sweet_train_0417,Asp 134,CCC(OC(=O)CCNC(=O)C(CC(=O)O)N)C,1
+Sweet_train_0418,Asp 135,NC(C(=O)NCCC(=O)OC(C)(C)C)CC(=O)O,1
+Sweet_train_0419,Asp 136,CCC(OC(=O)CCNC(=O)C(CC(=O)O)N)CC,1
+Sweet_train_0420,Asp 137,CCCC(OC(=O)CCNC(=O)C(CC(=O)O)N)C,1
+Sweet_train_0421,Asp 140,CC(C(=O)OC(C)C)CNC(=O)C(CC(=O)O)N,1
+Sweet_train_0422,Asp 142,OC(=O)CC(C(=O)NCC(C(=O)OC1CCCC1)C)N,1
+Sweet_train_0423,Asp 143,CC(C(=O)OC1CCCCC1)CNC(=O)C(CC(=O)O)N,1
+Sweet_train_0424,Asp 153,CC(NC(=O)C(CC(=O)O)N)CC(=O)OC,1
+Sweet_train_0425,Asp 154,COC(=O)CCNC(=O)C(CC(=O)O)N,1
+Sweet_train_0426,Asp 155,NC(C(=O)NCCC(=O)OC(C)C)CC(=O)O,1
+Sweet_train_0427,Asp 156,CCOC(=O)CC(C(=O)OC)NC(=O)C(CC(=O)O)N,1
+Sweet_train_0428,Asp 160,OCC(C(=O)OC)NC(=O)C(CC(=O)O)N,1
+Sweet_train_0429,Asp 161,CCOC(=O)C(NC(=O)C(CC(=O)O)N)CO,1
+Sweet_train_0430,Asp 165,OCC(C(=O)OCC(C)C)NC(=O)C(CC(=O)O)N,1
+Sweet_train_0431,Asp 167,COC(=O)C(C(O)C)NC(=O)C(CC(=O)O)N,1
+Sweet_train_0432,Asp 168,CCOC(=O)C(C(O)C)NC(=O)C(CC(=O)O)N,1
+Sweet_train_0433,Asp 169,CCCOC(=O)C(C(O)C)NC(=O)C(CC(=O)O)N,1
+Sweet_train_0434,Asp 171,CCCCOC(=O)C(C(O)C)NC(=O)C(CC(=O)O)N,1
+Sweet_train_0435,Asp 172,CC(COC(=O)C(C(O)C)NC(=O)C(CC(=O)O)N)C,1
+Sweet_train_0436,Asp 173,CC(C(C(=O)OC1CCCCC1)NC(=O)C(CC(=O)O)N)O,1
+Sweet_train_0437,Asp 182,COC(=O)CNC(=O)C(CC(=O)O)N,1
+Sweet_train_0438,Asp 183,CCCOC(=O)CNC(=O)C(CC(=O)O)N,1
+Sweet_train_0439,Asp 184,NC(C(=O)NCC(=O)OC1CCCCC1)CC(=O)O,1
+Sweet_train_0440,Asp 185,CCCOC(=O)C(NC(=O)C(CC(=O)O)N)CCC,1
+Sweet_train_0441,Asp 186,COC(=O)C(NC(=O)C(CC(=O)O)N)C,1
+Sweet_train_0442,Asp 187,CC(C(=O)OCC)NC(=O)C(CC(=O)O)N,1
+Sweet_train_0443,Asp 188,CCCOC(=O)C(NC(=O)C(CC(=O)O)N)C,1
+Sweet_train_0444,Asp 190,CCCCOC(=O)C(NC(=O)C(CC(=O)O)N)C,1
+Sweet_train_0445,Asp 191,CCCCCOC(=O)C(NC(=O)C(CC(=O)O)N)C,1
+Sweet_train_0446,Asp 192,CCC(C(=O)OC(C)C)NC(=O)C(CC(=O)O)N,1
+Sweet_train_0447,Asp 193,OC(=O)CC(C(=O)NC(C(=O)OC(C)C)C(C)C)N,1
+Sweet_train_0448,Asp 194,CCCC(C(=O)OC(C)C)NC(=O)C(CC(=O)O)N,1
+Sweet_train_0449,Asp 197,COC(=O)C(C(=O)OC(C)(C)C)NC(=O)C(CC(=O)O)N,1
+Sweet_train_0450,Asp 198,CCC(OC(=O)C(C(=O)OC)NC(=O)C(CC(=O)O)N)CC,1
+Sweet_train_0451,Asp 204,COC(=O)C(C(=O)OC1CCCC(C1)C)NC(=O)C(CC(=O)O)N,1
+Sweet_train_0452,Asp 207,COC(=O)C(C(=O)OC1CC(C)CC(C1)(C)C)NC(=O)C(CC(=O)O)N,1
+Sweet_train_0453,Asp 211,CCOC(=O)C(C(=O)OC(C)(C)C)NC(=O)C(CC(=O)O)N,1
+Sweet_train_0454,Asp 212,CCOC(=O)C(C(=O)OC1CCCC1)NC(=O)C(CC(=O)O)N,1
+Sweet_train_0455,Asp 213,CCOC(=O)C(C(=O)OC1CCCCC1)NC(=O)C(CC(=O)O)N,1
+Sweet_train_0456,Asp 214,CCOC(=O)C(C(=O)OC1CCCCC1C)NC(=O)C(CC(=O)O)N,1
+Sweet_train_0457,Asp 215,CCOC(=O)C(C(=O)OC(=O)OC1CC2C([C@@]1(C)CC2)(C)C)NC(=O)C(CC(=O)O)N,1
+Sweet_train_0458,Baiyunoside,OCC1O[C@@H](OC2CC[C@@]3([C@@H](C2(C)C)CCC(=C3CCc2cocc2)C)C)C(C(C1O)O)O[C@@H]1OCC(C(C1O)O)O,1
+Sweet_train_0459,"3-(3-carbamoyl-2,4,6-tribromophehyl)-propionic acid",OC(=O)CCc1c(Br)cc(c(c1Br)C(=O)N)Br,1
+Sweet_train_0460,Bernardame,N#Cc1ccc(cc1)/N=C(\NCc1cccc(c1)C)/NCC(=O)O,1
+Sweet_train_0461,cyclamate,OS(=O)(=O)NC1CCCCC1,1
+Sweet_train_0462,Cyclocarioside A,CC(=O)OCC1OC(C(C1O)O)OC1CC[C@]2(C(C1(C)C)CC[C@@]1(C2CC(OC2OC(C)C(C(C2O)O)O)C2[C@]1(C)CCC2[C@@]1(C)CCC(O1)C(O)(C)C)C)C,1
+Sweet_train_0463,Disodium glycyrrhizinate,[NaH].[NaH].O1[C@@H](OC2CC[C@]3([C@H]4[C@@](CC[C@H]3C2(C)C)(C)[C@@]2(CC[C@@]3([C@@H](C2=CC4=O)C[C@@](CC3)(C(O)=O)C)C)C)C)C(O[C@@H]2OC(C(O)=O)C(O)C(O)C2O)C(O),1
+Sweet_train_0464,Gaudichaudioside A,OC/C=C(/CCC1=C(C=O)CC(C2[C@@]1(C)CCC[C@]2(C)CO)OC1OCC(C(C1O)O)O)\C,1
+Sweet_train_0465,Hesperinin glucoside DHC,OCC1OC(Oc2cc(O)c(c(c2)O)C(=O)CCc2ccc(c(c2)O)OC)C(C(C1O)O)O,1
+Sweet_train_0466,Isovanillic 18,COc1ccc(cc1O)C(Oc1ccccc1)O,1
+Sweet_train_0467,isovanillic 25,COc1ccc2c(c1)O[C@]1(C2c2ccccc2OC1)O,1
+Sweet_train_0468,Leucrose,OCC(C(C(C(=O)CO)O)O)OC1OC(CO)C(C(C1O)O)O,1
+Sweet_train_0469,Lugduname,N#Cc1ccc(cc1)N/C(=N/Cc1cccc2c1OCO2)/NCC(=O)O,1
+Sweet_train_0470,Mogroside II,OCC1OC(OC(C(O)(C)C)CCC([C@H]2CC[C@@]3([C@@]2(C)CC(O)[C@@]2([C@H]3CC=C3[C@@H]2CCC(C3(C)C)O[C@H]2OC(CO)C(C(C2O)O)O)C)C)C)C(C(C1O)O)O,1
+Sweet_train_0471,Mogroside IV,O1C(CO)C(O)C(O)C(O[C@H]2OC(CO)C(O)C(O)C2O)C1OC(C(O)(C)C)CCC(C)[C@@H]1CC[C@@]2([C@@H]3CC=C4[C@@H](CCC(O[C@@H]5OC(COC6OC(CO)C(O)C(O)C6O)C(O)C(O)C5O)C4(C)C)[C@],1
+Sweet_train_0472,Mogroside V,O1C(COC2OC(CO)C(O)C(O)C2O)C(O)C(O)C(O[C@@H]2OC(CO)C(O)C(O)C2O)C1OC(C(O)(C)C)CCC(C)[C@@H]1CC[C@]2([C@@H]3CC=C4[C@H](CCC(O[C@H]5OC(COC6OC(CO)C(O)C(O)C6O)C(O)C(,1
+Sweet_train_0473,Neoeriocitrin DHC,OCC1OC(Oc2cc(O)c(c(c2)O)C(=O)CCc2ccc(c(c2)O)O)C(C(C1O)O)O[C@H]1OC(C)C(C(C1O)O)O,1
+Sweet_train_0474,Osladin,OCC1OC(OC2CC[C@]3(C(C2)C(=O)CC2C3CC[C@@]3(C2CCC3C(C2CCC(C(O2)OC2OC(C)C(C(C2O)O)O)C)C)C)C)C(C(C1O)O)OC1OC(C)C(C(C1O)O)O,1
+Sweet_train_0475,Prunin DHC,OCC1OC(Oc2cc(O)c(c(c2)O)C(=O)CCc2ccc(cc2)O)C(C(C1O)O)O,1
+Sweet_train_0476,Pterocaryoside A,OC(=O)CC[C@]1(C)C(CC[C@@]2([C@@H]1CC(O[C@@H]1OC(C)C(C(C1O)O)O)[C@@H]1[C@@]2(C)CC[C@H]1[C@@](C/C=C/C(O)(C)C)(O)C)C)C(=C)C,1
+Sweet_train_0477,Rebaudioside F,OCC1O[C@H](O[C@]23CC[C@@H]4[C@](C2)(CC3=C)CC[C@@H]2[C@@]4(C)CCC[C]2C(=O)OC2OC(CO)C(C(C2O)O)O)C(C(C1O)O[C@H]1OC(CO)C(C(C1O)O)O)O[C@H]1OCC(C(C1O)O)O,1
+Sweet_train_0478,Ribose,OCC(C(C(C=O)O)O)O,1
+Sweet_train_0479,Rubusoside,OCC1OC(OC(=O)[C@@]2(C)CCC[C@@]3([C@H]2CC[C@@]24[C@H]3CC[C@@](C4)(C(=C)C2)O[C@@H]2OC(CO)C(C(C2O)O)O)C)C(C(C1O)O)O,1
+Sweet_train_0480,Selligueain A,Oc1ccc(cc1)C1Oc2c(C(C1O)c1c(O)cc(c3c1OC(C(C3)O)c1ccc(cc1)O)O)c(O)cc1c2[C@@H]2c3c(O)cc(cc3O[C@@](O1)([C@H]2O)c1ccc(cc1)O)O,1
+Sweet_train_0481,Siamenoside I,O1C(COC2OC(CO)C(O)C(O)C2O)C(O)C(O)C(O[C@H]2OC(CO)C(O)C(O)C2O)C1OC(C(O)(C)C)CCC(C)[C@@H]1CC[C@@]2([C@@H]3CC=C4[C@@H](CCC(O[C@H]5OC(CO)C(O)C(O)C5O)C4(C)C)[C@]3,1
+Sweet_train_0482,Sorbose,OCC(C(C(C(=O)CO)O)O)O,1
+Sweet_train_0483,Telosmoside A,O1[C@@H](OC2C(O[C@H](OC3C(O[C@@H](OC4CC[C@@]5([C@H](C4)CC[C@H]4[C@@H]5CC(OC(=O)C)[C@@]5(C)[C@@](O)(CC[C@]45O)C(OC(=O)C(CC)C)C)C)CC3OC)C)CC2OC)C)C(O)C(OC)C(O),1
+Sweet_train_0484,trans-anethole,C/C=C/c1ccc(cc1)OC,1
+Sweet_train_0485,trans-cinnamaldehyde,O=C/C=C/c1ccccc1,1
+Sweet_train_0486,Xylobiose,OC1COC(C(C1O)O)OC1COC(C(C1O)O)O,1
+Sweet_train_0487,,CN([C@H](CN1c2ccccc2Sc2c1cccc2)C)C,0
+Sweet_train_0488,,COc1ccc(cc1O)[C@@H]1CC(=O)c2c(O1)cc(cc2O)O[C@@H]1O[C@H](CO[C@@H]2O[C@H](C)[C@H]([C@@H]([C@H]2O)O)O)[C@@H]([C@H]([C@@H]1O)O)O,0
+Sweet_train_0489,,CN1CCC[C@H]1c1cccnc1,0
+Sweet_train_0490,,COC1=C[C@@H](C)[C@H]2[C@@](C1=O)(C)[C@H]1C(=O)C(=C([C@H]3[C@@]1([C@@H](C2)OC(=O)C3)C)C)OC,0
+Sweet_train_0491,,COc1c2oc(=O)ccc2cc2c1occ2,0
+Sweet_train_0492,,N[C@H](C(=O)O)Cc1c[nH]cn1,0
+Sweet_train_0493,,OC[C@@H]1O[C@@H](O[C@H]2CC[C@@H]3[C@@]4([C@@]2(O)C(=O)O[C@H]4C[C@@H]2[C@@]3(C)C[C@H](OC2=O)c2ccoc2)C)[C@H]([C@@H]([C@@H]1O)O)O,0
+Sweet_train_0494,,OC[C@H]1O[C@@H](Oc2cc(O)c3c(c2)O[C@H](CC3=O)c2ccc(cc2)O)[C@@H]([C@H]([C@@H]1O)O)O[C@@H]1O[C@@H](C)[C@@H]([C@H]([C@H]1O)O)O,0
+Sweet_train_0495,,CCC1(CC)C(=O)NC(=O)NC1=O,0
+Sweet_train_0496,,OC[C@@H]([C@@H]([C@@H](Cn1c2cc(C)c(cc2nc2c1nc(=O)[nH]c2=O)C)O)O)O,0
+Sweet_train_0497,,CC[C@@H]1CN2CCc3c([C@H]2C[C@@H]1C[C@@H]1NCCc2c1cc(OC)c(c2)OC)cc(c(c3)OC)OC,0
+Sweet_train_0498,,OC[C@H]1O[C@@H](O[C@@H]2CC[C@]3(C(=CC[C@@H]4[C@@H]3CC[C@]3([C@H]4C[C@H]4[C@@H]3[C@H](C)[C@@H]3N4C[C@H](CC3)C)C)C2)C)[C@@H]([C@H]([C@@H]1O[C@@H]1O[C@@H](C)[C@@H]([C@H]([C@H]1O[C@@H]1C[C@@H](C)[C@@H]([C@H]([C@H]1O)O)O)O)O)O)O,0
+Sweet_train_0499,,OCC(=C)C(=O)O[C@H]1CC(=C)[C@H]2[C@@H]([C@@H]3[C@@H]1C(=C)C(=O)O3)C(=C)[C@H](C2)O,0
+Sweet_train_0500,,OC(=O)c1cc(O)c(c(c1)O)O,0
+Sweet_train_0501,,OC[C@]1(O)OC[C@H]([C@H]([C@@H]1O)O)O,0
+Sweet_train_0502,,COc1ccc2c(c1C[C@@H]1OC1(C)C)oc(=O)cc2,0
+Sweet_train_0503,,CC[C@@H](C(=O)C1=C(O)[C@@]([C@H](C1=O)CCC(C)C)(O)[C@@H](CCC(C)C)O)C,0
+Sweet_train_0504,,C[C@H](C(=O)O)N,0
+Sweet_train_0505,,O[C@H]1CCN2[C@@H](C1)[C@H]1C[C@@H](C2)[C@@H]2N(C1)C(=O)CCC2,0
+Sweet_train_0506,,OC[C@H]1O[C@@H](Oc2cc3O[C@@H](CC(=O)c3c(c2)O)c2ccc(cc2)O)[C@@H]([C@H]([C@@H]1O)O)O,0
+Sweet_train_0507,,O=C(O[C@H]1CCN2[C@@H](C1)[C@H]1C[C@@H](C2)[C@@H]2N(C1)C(=O)CCC2)/C=C/c1ccccc1,0
+Sweet_train_0508,,C=Cc1cncc2c1CCOC2=O,0
+Sweet_train_0509,,OC[C@H]1O[C@@H](Oc2ccccc2CO)[C@@H]([C@H]([C@@H]1O)O)O,0
+Sweet_train_0510,,COc1c(N2CCN[C@@H](C2)C)c(F)cc2c1n(cc(c2=O)C(=O)O)C1CC1,0
+Sweet_train_0511,,CC(=O)Nc1ccc(cc1)O,0
+Sweet_train_0512,,OC[C@H]1O[C@@H](Oc2cc3CCC(=O)Oc3cc2O)[C@@H]([C@H]([C@@H]1O)O)O,0
+Sweet_train_0513,,CCCCCCCCCC(=O)OC[C@@H](CO)O,0
+Sweet_train_0514,,Oc1ccc2c(c1)oc(=O)cc2,0
+Sweet_train_0515,,CC/C=C\C/C=C\C/C=C\CCCCCCCC(=O)O,0
+Sweet_train_0516,3-Benzyl-4-heptanone,CCC(C(=O)CCC)Cc1ccccc1,1
+Sweet_train_0517,2-METHYL-2-PENTENAL,C/C(=C\CC)/C=O,1
+Sweet_train_0518,Rhodinyl butyrate,CCCC(=O)OCCC(CCCC(=C)C)C,1
+Sweet_train_0519,BENZYL HEXANOATE,CCCCCC(=O)OCc1ccccc1,1
+Sweet_train_0520,Methyl 3-phenylpropionate,COC(=O)CCc1ccccc1,1
+Sweet_train_0521,GERANIOL,OC/C=C(/CCC=C(C)C)\C,1
+Sweet_train_0522,Allyl octanoate,CCCCCCCC(=O)OCC=C,1
+Sweet_train_0523,pentofuranose,OCC1OC(C(C1O)O)O,1
+Sweet_train_0524,Hexyl cinnamic aldehyde,CCCCCC/C(=C\c1ccccc1)/C=O,1
+Sweet_train_0525,alpha-Methyl cinnamaldehyde,O=C/C(=C\c1ccccc1)/C,1
+Sweet_train_0526,2-ETHOXYNAPHTHALENE,CCOc1ccc2c(c1)cccc2,1
+Sweet_train_0527,nonan-3-yl acetate,CCCCCCC(OC(=O)C)CC,1
+Sweet_train_0528,2-(5-methylfuran-2-yl)butanal,CCC(c1ccc(o1)C)C=O,1
+Sweet_train_0529,"4-Methyl-2-phenyl-2-pentenal, (E)+(Z)",O=C/C(=C/C(C)C)/c1ccccc1,1
+Sweet_train_0530,Octyl 2-methylbutyrate,CCCCCCCCOC(=O)C(CC)C,1
+Sweet_train_0531,ISOAMYL ISOVALERATE,CC(CCOC(=O)CC(C)C)C,1
+Sweet_train_0532,cis-3-Hexenyl acetate,CC/C=C\CCOC(=O)C,1
+Sweet_train_0533,Methyl 2-nonynoate,CCCCCCC#CC(=O)OC,1
+Sweet_train_0534,Methyl butyrate,CCCC(=O)OC,1
+Sweet_train_0535,Neryl butyrate,CCCC(=O)OC/C=C(\CCC=C(C)C)/C,1
+Sweet_train_0536,Octyl isobutyrate,CCCCCCCCOC(=O)C(C)C,1
+Sweet_train_0537,Methyl octanoate,CCCCCCCC(=O)OC,1
+Sweet_train_0538,Tetrahydrofurfuryl butyrate,CCCC(=O)OCC1CCCO1,1
+Sweet_train_0539,4-hydroxybenzaldehyde,O=Cc1ccc(cc1)O,1
+Sweet_train_0540,dimethyl sulfide,CSC,1
+Sweet_train_0541,"(2E,4E)-Octa-2,4-dienal",CCC/C=C/C=C/C=O,1
+Sweet_train_0542,Phenethyl butyrate,CCCC(=O)OCCc1ccccc1,1
+Sweet_train_0543,Furfurylideneacetone,CC(=O)/C=C/c1ccco1,1
+Sweet_train_0544,Butyl ethyl malonate,CCCCOC(=O)CC(=O)OCC,1
+Sweet_train_0545,(Z)-3-hexenyl hexanoate,CCCCCC(=O)OCC/C=C\CC,1
+Sweet_train_0546,METHYL 4-METHOXYBENZOATE,COc1ccc(cc1)C(=O)OC,1
+Sweet_train_0547,HEXYL BUTYRATE,CCCCCCOC(=O)CCC,1
+Sweet_train_0548,2-Methylbutanoic acid,CC(C(=O)O)CC,1
+Sweet_train_0549,"3,4-HEXANEDIONE",CCC(=O)C(=O)CC,1
+Sweet_train_0550,lactic acid,OC(=O)C(O)C,1
+Sweet_train_0551,4-(4-Methoxyphenyl)-2-butanone,COc1ccc(cc1)CCC(=O)C,1
+Sweet_train_0552,Methyl 2-methylpentanoate,CCCC(C(=O)OC)C,1
+Sweet_train_0553,farnesol,OC/C=C(/CC/C=C(/CCC=C(C)C)\C)\C,1
+Sweet_train_0554,(E)-2-(2-Octenyl)cyclopentanone,CCCCC/C=C/CC1CCCC1=O,1
+Sweet_train_0555,trans-2-Hexen-1-Ol,CCC/C=C/CO,1
+Sweet_train_0556,Decanal,CCCCCCCCCC=O,1
+Sweet_train_0557,DL-Proline,OC(=O)C1CCCN1,1
+Sweet_train_0558,Geranylacetone,C/C(=C\CCC(=O)C)/CCC=C(C)C,1
+Sweet_train_0559,"2-Octen-1-ol, acetate",CCCCC/C=C/COC(=O)C,1
+Sweet_train_0560,gamma-Butyrolactone,O=C1CCCO1,1
+Sweet_train_0561,Neryl propionate,CCC(=O)OC/C=C(\CCC=C(C)C)/C,1
+Sweet_train_0562,Linalyl butyrate,CCCC(=O)OC(CCC=C(C)C)(C=C)C,1
+Sweet_train_0563,2-Butanone,CCC(=O)C,1
+Sweet_train_0564,AC1MHG9M,CC(C(=O)[O-])C.CCOc1cc(C=O)ccc1O,1
+Sweet_train_0565,Guaiol acetate,CC(=O)OC([C@@H]1CC[C@@H](C2=C(C1)[C@@H](C)CC2)C)(C)C,1
+Sweet_train_0566,Cinnamyl isovalerate,CC(CC(=O)OC/C=C/c1ccccc1)C,1
+Sweet_train_0567,6-Deoxyhexose,O=CC(C(C(C(O)C)O)O)O,1
+Sweet_train_0568,Cinnamyl formate,O=COC/C=C/c1ccccc1,1
+Sweet_train_0569,Ethyl undecylenate,C=CCCCCCCCCC(=O)OCC,1
+Sweet_train_0570,Geranyl mercaptan,SC/C=C(\CCC=C(C)C)/C,1
+Sweet_train_0571,benzyl alcohol,OCc1ccccc1,1
+Sweet_train_0572,trans-2-Hexenyl isovalerate,CCC/C=C/COC(=O)CC(C)C,1
+Sweet_train_0573,4-Heptanone,CCCC(=O)CCC,1
+Sweet_train_0574,3-Phenylpropanal,O=CCCc1ccccc1,1
+Sweet_train_0575,ethyl acetoacetate,CCOC(=O)CC(=O)C,1
+Sweet_train_0576,Vanitrope,CCOc1ccc(cc1O)/C=C/C,1
+Sweet_train_0577,trans-2-Hexenyl butyrate,CCC/C=C/COC(=O)CCC,1
+Sweet_train_0578,Ethyl trans-2-decenoate,CCCCCCC/C=C/C(=O)OCC,1
+Sweet_train_0579,3-METHYL-2-BUTEN-1-OL,OCC=C(C)C,1
+Sweet_train_0580,"3-Hexenoic acid, methyl ester",CC/C=C/CC(=O)OC,1
+Sweet_train_0581,Terpinen-4-ol,CC1=CCC(CC1)(O)C(C)C,1
+Sweet_train_0582,Phenethyl salicylate,O=C(c1ccccc1O)OCCc1ccccc1,1
+Sweet_train_0583,(1E)-1-phenyloct-1-en-3-yl acetate,CCCCCC(OC(=O)C)/C=C/c1ccccc1,1
+Sweet_train_0584,cis-3-Hexenyl formate,CC/C=C\CCOC=O,1
+Sweet_train_0585,Ethyl 3-(methylthio)propionate,CSCCC(=O)OCC,1
+Sweet_train_0586,delta-Undecalactone,CCCCCCC1CCCC(=O)O1,1
+Sweet_train_0587,HEPTANOIC ACID,CCCCCCC(=O)O,1
+Sweet_train_0588,trans-2-Hexenyl valerate,CCC/C=C/COC(=O)CCCC,1
+Sweet_train_0589,Methylthiomethyl butyrate,CCCC(=O)OCSC,1
+Sweet_train_0590,Isoeugenyl phenylacetate,C/C=C/c1ccc(c(c1)OC)OC(=O)Cc1ccccc1,1
+Sweet_train_0591,ethyl (E)-2-methylpent-3-enoate,CCOC(=O)C(/C=C/C)C,1
+Sweet_train_0592,cis-3-Hexenyl isovalerate,CC/C=C\CCOC(=O)CC(C)C,1
+Sweet_train_0593,"2,4-HEXADIEN-1-OL",C/C=C/C=C/CO,1
+Sweet_train_0594,Ethyl 2-methyl-4-pentenoate,CC(C(=O)OCC)CC=C,1
+Sweet_train_0595,Methyl 2-(methylamino)benzoate,COC(=O)c1ccccc1NC,1
+Sweet_train_0596,Methyl 2-methoxybenzoate,COC(=O)c1ccccc1OC,1
+Sweet_train_0597,"3,4-Dimethyl-1,2-cyclopentanedione",CC1CC(=O)C(=O)C1C,1
+Sweet_train_0598,2-NONANONE,CCCCCCCC(=O)C,1
+Sweet_train_0599,3-METHYLCYCLOHEXANONE,CC1CCCC(=O)C1,1
+Sweet_train_0600,80417-97-6,CC1CCC2=C(C(=O)OC2=C1)C,1
+Sweet_train_0601,ALPHA-IONONE,CC(=O)/C=C/C1C(=CCCC1(C)C)C,1
+Sweet_train_0602,Trithioacetone,CC1(C)SC(C)(C)SC(S1)(C)C,1
+Sweet_train_0603,ETHYL NONANOATE,CCCCCCCCC(=O)OCC,1
+Sweet_train_0604,Hexyl isovalerate,CCCCCCOC(=O)CC(C)C,1
+Sweet_train_0605,NEROLIDOL,C=CC(CC/C=C(/CCC=C(C)C)\C)(O)C,1
+Sweet_train_0606,(+)-cis-alpha-Irone,CC(=O)/C=C/[C@H]1C(=CC[C@H](C1(C)C)C)C,1
+Sweet_train_0607,3025-30-7,CCCCC/C=C\C=C\C(=O)OCC,1
+Sweet_train_0608,Isoeugenol,C/C=C/c1ccc(c(c1)OC)O,1
+Sweet_train_0609,"2,3-PENTANEDIONE",CCC(=O)C(=O)C,1
+Sweet_train_0610,Isojasmone,CC1=C(C/C=C/CC)CCC1=O,1
+Sweet_train_0611,cis-3-Hexenyl lactate,CC/C=C\CCOC(=O)C(O)C,1
+Sweet_train_0612,MYRCENE,C=CC(=C)CCC=C(C)C,1
+Sweet_train_0613,2-Methyl-4-phenyl-2-butanol,CC(CCc1ccccc1)(O)C,1
+Sweet_train_0614,Hexyl 2-furoate,CCCCCCOC(=O)c1ccco1,1
+Sweet_train_0615,Massoia lactone,CCCCCC1CC=CC(=O)O1,1
+Sweet_train_0616,trans-2-Hexenyl propionate,CCC/C=C/COC(=O)CC,1
+Sweet_train_0617,2-Undecanone,CCCCCCCCCC(=O)C,1
+Sweet_train_0618,"Ionone, methyl-",CCC(=O)/C=C/C1C(=CCCC1(C)C)C,1
+Sweet_train_0619,trans-2-Pentenal,CC/C=C/C=O,1
+Sweet_train_0620,Citral,O=C/C=C(/CCC=C(C)C)\C,1
+Sweet_train_0621,BETA-IONONE,CC(=O)/C=C/C1=C(C)CCCC1(C)C,1
+Sweet_train_0622,Allyl heptanoate,CCCCCCC(=O)OCC=C,1
+Sweet_train_0623,2-Isopropyl-4-methylthiazole,Cc1csc(n1)C(C)C,1
+Sweet_train_0624,Isopentyl formate,O=COCCC(C)C,1
+Sweet_train_0625,"2,8-Epithio-p-menthane",CC1CCC2CC1SC2(C)C,1
+Sweet_train_0626,Benzyl tiglate,C/C=C(/C(=O)OCc1ccccc1)\C,1
+Sweet_train_0627,"2,4-Dimethyl-2-pentenoic acid",CC(/C=C(/C(=O)O)\C)C,1
+Sweet_train_0628,AC1O5FOL,CC(CC(=O)OCC/C(=C/CC=C(C)C)/C)C,1
+Sweet_train_0629,DELTA-DECALACTONE,CCCCCC1CCCC(=O)O1,1
+Sweet_train_0630,Linalyl propionate,CCC(=O)OC(CCC=C(C)C)(C=C)C,1
+Sweet_train_0631,alpha-Damascone,C/C=C/C(=O)C1C(=CCCC1(C)C)C,1
+Sweet_train_0632,2-Benzylideneheptanal,CCCCC/C(=C/c1ccccc1)/C=O,1
+Sweet_train_0633,Methoxystyryl isopropyl ketone,COc1ccc(cc1)/C=C\C(=O)C(C)C,1
+Sweet_train_0634,ETHYL LEVULINATE,CCOC(=O)CCC(=O)C,1
+Sweet_train_0635,2-Methylbutyl isovalerate,CCC(COC(=O)CC(C)C)C,1
+Sweet_train_0636,2-Phenoxyethyl isobutyrate,CC(C(=O)OCCOc1ccccc1)C,1
+Sweet_train_0637,"6-Methylhepta-3,5-dien-2-one",CC(=C/C=C/C(=O)C)C,1
+Sweet_train_0638,Geranyl isovalerate,CC(CC(=O)OC/C=C(/CCC=C(C)C)\C)C,1
+Sweet_train_0639,Geranyl phenylacetate,O=C(Cc1ccccc1)OC/C=C(/CCC=C(C)C)\C,1
+Sweet_train_0640,3-Phenylpropan-1-ol,OCCCc1ccccc1,1
+Sweet_train_0641,ALLYL NONANOATE,CCCCCCCCC(=O)OCC=C,1
+Sweet_train_0642,cis-5-Octen-1-ol,OCCCC/C=C\CC,1
+Sweet_train_0643,Cinnamyl propionate,CCC(=O)OC/C=C/c1ccccc1,1
+Sweet_train_0644,Citronellyl acetate,CC(CCC=C(C)C)CCOC(=O)C,1
+Sweet_train_0645,Isopentyl cinnamate,CC(CCOC(=O)/C=C/c1ccccc1)C,1
+Sweet_train_0646,Ethyl (methylthio)acetate,CSCC(=O)OCC,1
+Sweet_train_0647,Citronellic acid,CC(CC(=O)O)CCC=C(C)C,1
+Sweet_train_0648,S-Methyl 2-methylbutanethioate,CCC(C(=O)SC)C,1
+Sweet_train_0649,1-octanol,CCCCCCCCO,1
+Sweet_train_0650,HEPTYL OCTANOATE,CCCCCCCOC(=O)CCCCCCC,1
+Sweet_train_0651,Ethyl 3-hydroxybutyrate,CCOC(=O)CC(O)C,1
+Sweet_train_0652,2-Octen-4-one,CCCCC(=O)/C=C/C,1
+Sweet_train_0653,Ethyl (E)-hept-4-enoate,CC/C=C/CCC(=O)OCC,1
+Sweet_train_0654,acetone,CC(=O)C,1
+Sweet_train_0655,Ethyl 3-phenylglycidate,CCOC(=O)C1OC1c1ccccc1,1
+Sweet_train_0656,4-(4-Hydroxyphenyl)-2-butanone,CC(=O)CCc1ccc(cc1)O,1
+Sweet_train_0657,Ethyl (4-methylphenoxy)acetate,CCOC(=O)COc1ccc(cc1)C,1
+Sweet_train_0658,ETHYL 3-HEXENOATE,CC/C=C/CC(=O)OCC,1
+Sweet_train_0659,ISOPROPYL ACETATE,CC(OC(=O)C)C,1
+Sweet_train_0660,"(3E)-2-hydroxy-4,8-dimethylnona-3,7-dienal",O=CC(/C=C(/CCC=C(C)C)\C)O,1
+Sweet_train_0661,Hexyl octanoate,CCCCCCCC(=O)OCCCCCC,1
+Sweet_train_0662,3-mercapto-1-hexanol,CCCC(CCO)S,1
+Sweet_train_0663,Methyl 2-octynoate,CCCCCC#CC(=O)OC,1
+Sweet_train_0664,S-Allyl thiopropionate,CCC(=O)SCC=C,1
+Sweet_train_0665,Hexyl 2-methylbutanoate,CCCCCCOC(=O)C(CC)C,1
+Sweet_train_0666,Isobutyl benzoate,CC(COC(=O)c1ccccc1)C,1
+Sweet_train_0667,4-Vinylphenol,C=Cc1ccc(cc1)O,1
+Sweet_train_0668,Methyl isovalerate,COC(=O)CC(C)C,1
+Sweet_train_0669,ETHYL HEPTANOATE,CCCCCCC(=O)OCC,1
+Sweet_train_0670,Tetrahydrofurfuryl propionate,CCC(=O)OCC1CCCO1,1
+Sweet_train_0671,Heptyl formate,CCCCCCCOC=O,1
+Sweet_train_0672,ETHYL UNDECANOATE,CCCCCCCCCCC(=O)OCC,1
+Sweet_train_0673,cis-3-Hexenyl butyrate,CC/C=C\CCOC(=O)CCC,1
+Sweet_train_0674,3-Octanone,CCCCCC(=O)CC,1
+Sweet_train_0675,Vanillylacetone,COc1cc(CCC(=O)C)ccc1O,1
+Sweet_train_0676,Hept-3-enyl isobutyrate,CCC/C=C/CCOC(=O)C(C)C,1
+Sweet_train_0677,gamma-Decalactone,CCCCCCC1CCC(=O)O1,1
+Sweet_train_0678,"Crotonic acid, isobutyl ester",C/C=C\C(=O)OCC(C)C,1
+Sweet_train_0679,6-methyl-2-(oxiran-2-yl)hept-5-en-2-ol,CC(=CCCC(C1CO1)(O)C)C,1
+Sweet_train_0680,Bisabolene,CC(=CCC/C(=C\1/CCC(=CC1)C)/C)C,1
+Sweet_train_0681,Citronellyl formate,O=COCCC(CCC=C(C)C)C,1
+Sweet_train_0682,DIETHYL SUCCINATE,CCOC(=O)CCC(=O)OCC,1
+Sweet_train_0683,Safranal,O=CC1=C(C)C=CCC1(C)C,1
+Sweet_train_0684,Methyl 2-methylbutyrate,CCC(C(=O)OC)C,1
+Sweet_train_0685,13679-70-4,Cc1ccc(s1)C=O,1
+Sweet_train_0686,2-Phenylpropionaldehyde dimethyl acetal,COC(C(c1ccccc1)C)OC,1
+Sweet_train_0687,2-Methylbutyraldehyde,CC(C=O)CC,1
+Sweet_train_0688,DELTA-NONALACTONE,CCCCC1CCCC(=O)O1,1
+Sweet_train_0689,Benzalacetone,CC(=O)/C=C/c1ccccc1,1
+Sweet_train_0690,Lactone of cis-jasmone,CC/C=C/CCC1(C)CCC(=O)O1,1
+Sweet_train_0691,GERANYL ACETATE,C/C(=C\COC(=O)C)/CCC=C(C)C,1
+Sweet_train_0692,4-Methyl-2-pentanone,CC(CC(=O)C)C,1
+Sweet_train_0693,beta-Ionol,CC(/C=C/C1=C(C)CCCC1(C)C)O,1
+Sweet_train_0694,Damascenone,C/C=C/C(=O)C1=C(C)C=CCC1(C)C,1
+Sweet_train_0695,cis-3-Hexenyl anthranilate,CC/C=C\CCOC(=O)c1ccccc1N,1
+Sweet_train_0696,3-Mercaptohexyl acetate,CCCC(CCOC(=O)C)S,1
+Sweet_train_0697,ETHYL ISOBUTYRATE,CCOC(=O)C(C)C,1
+Sweet_train_0698,cis-Carvyl acetate,CC(=O)O[C@@H]1C[C@@H](CC=C1C)C(=C)C,1
+Sweet_train_0699,1-Pentanol,CCCCCO,1
+Sweet_train_0700,ETHYL LAURATE,CCCCCCCCCCCC(=O)OCC,1
+Sweet_train_0701,3549-23-3,COC(=O)Cc1ccc(cc1)C(C)(C)C,1
+Sweet_train_0702,ethyl trans-2-octenoate,CCCCC/C=C/C(=O)OCC,1
+Sweet_train_0703,Methyl 2-nonenoate,CCCCCC/C=C\C(=O)OC,1
+Sweet_train_0704,Methyl jasmonate,CC/C=C\C[C@@H]1[C@H](CCC1=O)CC(=O)OC,1
+Sweet_train_0705,"2,3-HEXANEDIONE",CCCC(=O)C(=O)C,1
+Sweet_train_0706,propionic acid,CCC(=O)O,1
+Sweet_train_0707,(+)-alpha-Terpineol,CC1=CC[C@@H](CC1)C(O)(C)C,1
+Sweet_train_0708,1-Octen-3-yl acetate,CCCCCC(OC(=O)C)C=C,1
+Sweet_train_0709,gamma-Dodecalactone,CCCCCCCCC1CCC(=O)O1,1
+Sweet_train_0710,CYCLOHEXANECARBOXYLIC ACID,OC(=O)C1CCCCC1,1
+Sweet_train_0711,4-Methyl-2-pentene-1-al,O=C/C=C\C(C)C,1
+Sweet_train_0712,GERANIC ACID,CC(=CCC/C(=C/C(=O)O)/C)C,1
+Sweet_train_0713,p-Mentha-8-thiol-3-one,CC1CCC(C(=O)C1)C(S)(C)C,1
+Sweet_train_0714,Methyl 2-undecynoate,CCCCCCCCC#CC(=O)OC,1
+Sweet_train_0715,"5-Methylhexane-2,3-dione",CC(CC(=O)C(=O)C)C,1
+Sweet_train_0716,2-TRIDECENAL,CCCCCCCCCC/C=C/C=O,1
+Sweet_train_0717,3-(Methylthio)hexyl acetate,CCCC(CCOC(=O)C)SC,1
+Sweet_train_0718,53398-85-9,CC/C=C\CCOC(=O)C(CC)C,1
+Sweet_train_0719,Benzaldehyde dimethyl acetal,COC(c1ccccc1)OC,1
+Sweet_train_0720,Isopentyl hexanoate,CCCCCC(=O)OCCC(C)C,1
+Sweet_train_0721,Pyruvic acid,OC(=O)C(=O)C,1
+Sweet_train_0722,Benzyl formate,O=COCc1ccccc1,1
+Sweet_train_0723,Isobutyl cinnamate,CC(COC(=O)/C=C/c1ccccc1)C,1
+Sweet_train_0724,BENZYL BENZOATE,O=C(c1ccccc1)OCc1ccccc1,1
+Sweet_train_0725,1-Hexanol,CCCCCCO,1
+Sweet_train_0726,CYCLOHEXYL FORMATE,O=COC1CCCCC1,1
+Sweet_train_0727,BENZYL CINNAMATE,O=C(/C=C/c1ccccc1)OCc1ccccc1,1
+Sweet_train_0728,2-Isopropyl-5-methyl-2-hexenal,O=C/C(=C/CC(C)C)/C(C)C,1
+Sweet_train_0729,2-HEPTANONE,CCCCCC(=O)C,1
+Sweet_train_0730,Ethyl 3-methylpentanoate,CCOC(=O)CC(CC)C,1
+Sweet_train_0731,HYDROGEN ORNITHINE CHLORIDE,NC(C(=O)O)CCCN.[Cl-].[H+],1
+Sweet_train_0732,trans-2-Hexenal,CCC/C=C/C=O,1
+Sweet_train_0733,Isopulegol acetate,C[C@@H]1CC[C@H]([C@@H](C1)OC(=O)C)C(=C)C,1
+Sweet_train_0734,4-Methoxycinnamaldehyde,COc1ccc(cc1)/C=C/C=O,1
+Sweet_train_0735,Methyl cinnamate,COC(=O)/C=C/c1ccccc1,1
+Sweet_train_0736,TETRADECANAL,CCCCCCCCCCCCCC=O,1
+Sweet_train_0737,1-Phenylethyl propionate,CCC(=O)OC(c1ccccc1)C,1
+Sweet_train_0738,2-Pentyl butyrate,CCCC(OC(=O)CCC)C,1
+Sweet_train_0739,AC1OCVZS,C[C@@H](c1ccccc1)COC(=O)C(C)C,1
+Sweet_train_0740,Ethyl 2-methylbutyrate,CCOC(=O)C(CC)C,1
+Sweet_train_0741,formic acid,OC=O,1
+Sweet_train_0742,Cyclohexyl butyrate,CCCC(=O)OC1CCCCC1,1
+Sweet_train_0743,Butyl hexanoate,CCCCCC(=O)OCCCC,1
+Sweet_train_0744,1-Phenyl-2-pentanol,CCCC(Cc1ccccc1)O,1
+Sweet_train_0745,2-ETHYLBUTYRIC ACID,CCC(C(=O)O)CC,1
+Sweet_train_0746,Tiglic aldehyde,C/C=C(/C=O)\C,1
+Sweet_train_0747,Dihydro-alpha-ionone,CC(=O)CCC1C(=CCCC1(C)C)C,1
+Sweet_train_0748,2-NONANOL,CCCCCCCC(O)C,1
+Sweet_train_0749,2-Methylpentanal,CC(C=O)CCC,1
+Sweet_train_0750,(Z)-Hex-2-enyl acetate,CCC/C=C\COC(=O)C,1
+Sweet_train_0751,Furfuryl octanoate,CCCCCCCC(=O)OCc1ccco1,1
+Sweet_train_0752,Isobutyl 2-furanpropionate,CC(COC(=O)CCc1ccco1)C,1
+Sweet_train_0753,Dmpec isobutyrate,CC(C(=O)OC(CCc1ccccc1)(C)C)C,1
+Sweet_train_0754,Decyl butyrate,CCCCCCCCCCOC(=O)CCC,1
+Sweet_train_0755,ETHYL CINNAMATE,CCOC(=O)/C=C/c1ccccc1,1
+Sweet_train_0756,cis-Ethyl crotonate,CCOC(=O)/C=C\C,1
+Sweet_train_0757,Neryl acetate,C/C(=C/COC(=O)C)/CCC=C(C)C,1
+Sweet_train_0758,"2,4-Decadien-1-ol",CCCCC/C=C/C=C/CO,1
+Sweet_train_0759,Menthyl acetate,CC1CCC(C(C1)OC(=O)C)C(C)C,1
+Sweet_train_0760,JASMOLACTONE,CC/C=C/CCC1CCCC(=O)O1,1
+Sweet_train_0761,Cinnamyl butyrate,CCCC(=O)OC/C=C/c1ccccc1,1
+Sweet_train_0762,o-cresol,Cc1ccccc1O,1
+Sweet_train_0763,butyric acid,CCCC(=O)O,1
+Sweet_train_0764,Cinnamyl acetate,CC(=O)OC/C=C/c1ccccc1,1
+Sweet_train_0765,3-Methylvaleric acid,CC(CC)CC(=O)O,1
+Sweet_train_0766,"(E)-3-Hexen-1-ol, pentanoate",CCCCC(=O)OCC/C=C/CC,1
+Sweet_train_0767,cis-3-Hexenyl benzoate,CC/C=C\CCOC(=O)c1ccccc1,1
+Sweet_train_0768,Hexyl formate,CCCCCCOC=O,1
+Sweet_train_0769,104-50-7,CCCCC1CCC(=O)O1,1
+Sweet_train_0770,2-PENTADECANONE,CCCCCCCCCCCCCC(=O)C,1
+Sweet_train_0771,alpha-Ethylfurylacrolein,CC/C(=C\c1ccco1)/C=O,1
+Sweet_train_0772,(Z)-Hex-3-en-1-ol,OCC/C=C\CC,1
+Sweet_train_0773,Leaf acetal,CC/C=C/CCOC(OCC)C,1
+Sweet_train_0774,UNII-TD4E94AD7V,C/C=C/C/C=C/C(=O)C,1
+Sweet_train_0775,3-Methyl-1-butanol,OCCC(C)C,1
+Sweet_train_0776,Octyl acetate,CCCCCCCCOC(=O)C,0
+Sweet_train_0777,alpha-Terpinyl butyrate,CCCC(=O)OC(C1CCC(=CC1)C)(C)C,0
+Sweet_train_0778,(Z)-cinnamyl alcohol,OC/C=C\c1ccccc1,0
+Sweet_train_0779,QUININE SULFATE DIHYDRATE,OS(=O)(=O)O.C=C[C@H]1CN2CCC1C[C@H]2[C@@H](c1ccnc2c1cc(OC)cc2)O.C=C[C@H]1CN2CCC1C[C@H]2[C@@H](c1ccnc2c1cc(OC)cc2)O.O.O,0
+Sweet_train_0780,peanut oxazole,C[C@@H]1[NH+]=C([C@@H](O1)C)C,0
+Sweet_train_0781,D-Alloisoleucine,CC[C@@H]([C@H](C(=O)O)N)C,0
+Sweet_train_0782,Vitaneurin,OCCc1sc[n+](c1C)Cc1cnc(nc1N)C.[Cl-].[Cl-].[H+],0
+Sweet_train_0783,Methylisoeugenol,C/C=C/c1ccc(c(c1)OC)OC,0
+Sweet_train_0784,Polysorbate 80 (glycol),OCCOC(C1OC(CC1OCCO)OCCO)COCCOC(=O)CCCCCCC/C=C/CCCCCCCC,0
+Sweet_train_0785,DL-Leucine,NC(C(=O)O)CC(C)C,0
+Sweet_train_0786,SCHEMBL1532441,C=CC12CCN(CC1)C(C2)C(c1ccnc2c1cc(OC)cc2)O.[Cl-].[H+],0
+Sweet_train_0787,1-HEXANETHIOL,CCCCCCS,0
+Sweet_train_0788,piperine,O=C(N1CCCCC1)/C=C/C=C/c1ccc2c(c1)OCO2,0
+Sweet_train_0789,(-)-menthyl lactate,C[C@@H]1CC[C@H]([C@@H](C1)OC(=O)C(O)C)C(C)C,0
+Sweet_train_0790,Hymenoside F,OC/C=C(/CO[C@@H]1O[C@H](COC(=O)Cc2ccc(c(c2)O)O)[C@H]([C@@H]([C@H]1OC(=O)Cc1ccc(c(c1)O)O)OC(=O)Cc1ccc(cc1)O)O)\C,0
+Sweet_train_0791,Isocoumarin,O=c1occc2c1cccc2,0
+Sweet_train_0792,Kutkin,OC[C@H]1O[C@@H](OC(=O)c2ccc(c(c2)OC)OC(=O)/C=C/c2ccccc2)[C@@H]([C@H]([C@@H]1O)O)O.O.O,0
+Sweet_train_0793,Hymenoside E,OC/C=C(/CO[C@@H]1O[C@H](COC(=O)Cc2ccc(c(c2)O)O)[C@H]([C@@H]([C@H]1OC(=O)Cc1ccc(c(c1)O)O)O)O)\C,0
+Sweet_train_0794,Catalposide,OC[C@H]1O[C@@H](O[C@@H]2OC=C[C@@H]3[C@H]2[C@@]2(CO)O[C@H]2[C@H]3OC(=O)c2ccc(cc2)O)[C@@H]([C@H]([C@@H]1O)O)O,0
+Sweet_train_0795,ACHILLIN,C[C@H]1C(=O)O[C@H]2[C@H]1CCC(=C1[C@@H]2C(=CC1=O)C)C,0
+Sweet_train_0796,BRUCEIN B,COC(=O)[C@@]12OC[C@]34C2[C@@H](OC(=O)C)C(=O)OC4C[C@@H]2[C@]([C@H]3[C@H]([C@@H]1O)O)(C)CC(=O)C(=C2C)O,0
+Sweet_train_0797,Bruceine C,COC(=O)[C@@]12OC[C@]34[C@H]2[C@@H](OC(=O)/C=C(/C(O)(C)C)\C)C(=O)O[C@@H]4C[C@@H]2[C@]([C@H]3[C@H]([C@@H]1O)O)(C)CC(=O)C(=C2C)O,0
+Sweet_train_0798,Hymenoside D,OC/C=C(/CO[C@@H]1O[C@H](CO)[C@H]([C@@H]([C@H]1OC(=O)Cc1ccc(cc1)O)OC(=O)Cc1ccc(c(c1)O)O)O)\C,0
+Sweet_train_0799,BIS(ACETIC ACID); TANNINS,O=C(c1cc(O)c(c(c1)OC(=O)c1cc(O)c(c(c1)O)O)O)OC1C(COC(=O)c2cc(O)c(c(c2)OC(=O)c2cc(O)c(c(c2)O)O)O)OC(C(C1OC(=O)c1cc(O)c(c(c1)OC(=O)c1cc(O)c(c(c1)O)O)O)OC(=O)c1cc(O)c(c(c1)OC(=O)c1cc(O)c(c(c1)O)O)O)OC(=O)c1cc(O)c(c(c1)OC(=O)c1cc(O)c(c(c1)O)O)O.CC(=O)O.CC(=O)O,0
+Sweet_train_0800,digitoxin,O=C1OCC(=C1)[C@H]1CC[C@]2([C@]1(C)CC[C@H]1[C@H]2CC[C@H]2[C@]1(C)CC[C@@H](C2)O[C@H]1C[C@H](O)[C@@H]([C@H](O1)C)O[C@H]1C[C@H](O)[C@@H]([C@H](O1)C)O[C@H]1C[C@H](O)[C@@H]([C@H](O1)C)O)O,0
+Sweet_train_0801,Hymenoside B,OC/C=C(/CO[C@@H]1O[C@H](CO)[C@H]([C@@H]([C@H]1OC(=O)Cc1ccc(c(c1)O)O)OC(=O)Cc1ccc(c(c1)O)O)O)\C,0
+Sweet_train_0802,Centapicrin,C=C[C@H]1[C@@H](OC=C2[C@H]1CCOC2=O)O[C@@H]1O[C@H](COc2cccc(c2)C(=O)O)[C@H]([C@@H]([C@H]1O)OC(=O)C)O,0
+Sweet_train_0803,Stevisalioside A,OCC1OC(OC(=O)C2(C)CCCC3(C2CCC24C3C(O)C(C(=C)C2)C(=O)C4)C)C(C(C1OC1OCC(C(C1O)O)O)OC(=O)C)OC(=O)C,0
+Sweet_train_0804,Tomatine,OC[C@H]1O[C@@H](O[C@H]2CC[C@]3([C@H](C2)CC[C@@H]2[C@@H]3CC[C@]3([C@H]2C[C@H]2[C@@H]3[C@H](C)[C@@]3(O2)CC[C@@H](CN3)C)C)C)[C@@H]([C@H]([C@H]1O[C@@H]1O[C@H](CO)[C@H]([C@@H]([C@H]1O[C@@H]1O[C@H](CO)[C@H]([C@@H]([C@H]1O)O)O)O[C@@H]1OC[C@H]([C@@H]([C@H]1O)O)O)O)O)O,0
+Sweet_train_0805,Hymenoside C,OC/C=C(/CO[C@@H]1O[C@H](CO)[C@H]([C@@H]([C@H]1OC(=O)Cc1ccc(c(c1)O)O)OC(=O)Cc1ccc(cc1)O)O)\C,0
+Sweet_train_0806,Aloenin,OC[C@H]1O[C@@H](Oc2cc(O)cc(c2c2cc(OC)cc(=O)o2)C)[C@@H]([C@H]([C@@H]1O)O)O,0
+Sweet_train_0807,Chaparrinone,O=C1O[C@@H]2C[C@H]3C(=CC(=O)[C@H]([C@@]3([C@@H]3[C@@]42[C@@H](C1)[C@@H](C)[C@H]([C@@]3(OC4)O)O)C)O)C,0
+Sweet_train_0808,Digallic acid,O=C(c1cc(O)c(c(c1)O)O)Oc1cc(cc(c1O)O)C(=O)O,0
+Sweet_train_0809,Hymenoside A,OC/C=C(/CO[C@@H]1O[C@H](CO)[C@H]([C@@H]([C@H]1OC(=O)Cc1ccc(cc1)O)OC(=O)Cc1ccc(cc1)O)O)\C,0
+Sweet_train_0810,Acteoside,OC[C@H]1O[C@@H](OCCc2ccc(c(c2)O)O)[C@@H]([C@H]([C@@H]1OC(=O)/C=C/c1ccc(c(c1)O)O)O[C@@H]1O[C@@H](C)[C@@H]([C@H]([C@H]1O)O)O)O,0
+Sweet_train_0811,Erythrocentaurin,O=Cc1cccc2c1CCOC2=O,0
+Sweet_train_0812,Hydroxyvernolide,OCC(=C)C(=O)O[C@H]1C[C@]23O[C@@H]3CC/C(=C/[C@@H]3[C@@H]1C(=C)C(=O)O3)/CO[C@H]2O,0
+Sweet_train_0813,Mogroside V,OC[C@H]1O[C@@H](O[C@H]2[C@@H](O[C@@H]([C@H]([C@@H]2O)O)CO[C@@H]2O[C@H](CO)[C@H]([C@@H]([C@H]2O)O)O)O[C@@H](C(O)(C)C)CC[C@H]([C@H]2CC[C@@]3([C@]2(C)C[C@@H](O)[C@@]2([C@H]3CC=C3[C@H]2CC[C@@H](C3(C)C)O[C@@H]2O[C@H](CO[C@@H]3O[C@H](CO)[C@H]([C@@H]([C@H]3O)O)O)[C@H]([C@@H]([C@H]2O)O)O)C)C)C)[C@@H]([C@H]([C@@H]1O)O)O,1
+Sweet_train_0814,Osladin,OC[C@H]1O[C@@H](O[C@H]2CC[C@]3([C@H](C2)C(=O)C[C@@H]2[C@@H]3CC[C@]3([C@H]2CCC3[C@@H](C2CC[C@H]([C@H](O2)O[C@@H]2O[C@@H](C)[C@@H]([C@H]([C@H]2O)O)O)C)C)C)C)[C@@H]([C@H]([C@@H]1O)O)O[C@@H]1O[C@@H](C)[C@@H]([C@H]([C@H]1O)O)O,1
+Sweet_train_0815,Polypodoside A,OC[C@H]1O[C@@H](O[C@@H]2CC[C@]3([C@@H](C2)C(=O)C=C2[C@H]3CC[C@]3([C@@H]2CC[C@@H]3[C@@H]([C@H]2CC[C@@H]([C@H](O2)O[C@@H]2O[C@@H](C)[C@@H]([C@H]([C@H]2O)O)O)C)C)C)C)[C@@H]([C@H]([C@@H]1O)O)O[C@@H]1O[C@@H](C)[C@@H]([C@H]([C@H]1O)O)O,1
+Sweet_train_0816,Polypodoside B,OCC1OC(OC2CCC3(C(C2)C(=O)C=C2C3CCC3(C2CCC3C(C2CCC(C(O2)OC2OC(C)C(C(C2O)O)O)C)C)C)C)C(C(C1O)O)O,1
+Sweet_train_0817,Polypodoside C,OCC1OC(OC2CCC3(C(C2)C(=O)C=C2C3CCC3(C2CCC3C(C2CCC(C(O2)OC2OC(C)C(C(C2O)OC)O)C)C)C)C)C(C(C1O)O)O,1
+Sweet_train_0818,Periandrin I,O=CC12CCC(C(C1CCC1(C2CCC2C1(C)CCC1(C2=CC(C)(CC1)C(=O)O)C)C)(C)C)OC1OC(C(=O)O)C(C(C1OC1OC(C(=O)O)C(C(C1O)O)O)O)O,1
+Sweet_train_0819,Periandrin III,OCC12CCC(C(C1CCC1(C2CCC2C1(C)CCC1(C2=CC(C)(CC1)C(=O)O)C)C)(C)C)OC1OC(C(=O)O)C(C(C1OC1OC(C(=O)O)C(C(C1O)O)O)O)O,1
+Sweet_train_0820,Periandrin V,O=CC12CCC(C(C2CCC2(C1CCC1C2(C)CCC2(C1=CC(C)(CC2)C(=O)O)C)C)(C)C)OC1OC(C(=O)O)C(C(C1OC1OCC(C(C1O)O)O)O)O,1
+Sweet_train_0821,Pterocaryoside A,OC(=O)CC[C@@]1(C)[C@@H](CC[C@@]2([C@@H]1C[C@@H](O[C@@H]1O[C@H](C)[C@H]([C@@H]([C@H]1O)O)O)[C@H]1[C@@]2(C)CC[C@@H]1[C@](C/C=C/C(O)(C)C)(O)C)C)C(=C)C,1
+Sweet_train_0822,Pterocaryoside B,OC(=O)CC[C@@]1(C)[C@@H](CC[C@@]2([C@@H]1C[C@@H](O[C@@H]1OC[C@@H]([C@@H]([C@H]1O)O)O)[C@H]1[C@@]2(C)CC[C@@H]1[C@](C/C=C/C(O)(C)C)(O)C)C)C(=C)C,1
+Sweet_train_0823,rebaudioside,OC[C@H]1O[C@@H](O[C@@]23CCC4[C@@](C2)(CC3=C)CCC2C4(C)CCC[C@@]2(C)C(=O)O[C@@H]2O[C@H](CO)[C@H]([C@@H]([C@H]2O)O)O)[C@@H]([C@H]([C@@H]1O)O[C@@H]1O[C@H](CO)[C@H]([C@@H]([C@H]1O)O)O)O[C@@H]1O[C@H](CO)[C@H]([C@@H]([C@H]1O)O)O,1
+Sweet_train_0824,Rubusoside,OC[C@H]1O[C@@H](OC(=O)[C@]2(C)CCC[C@@]3([C@@H]2CC[C@@]24[C@H]3CC[C@](C4)(C(=C)C2)O[C@@H]2O[C@H](CO)[C@H]([C@@H]([C@H]2O)O)O)C)[C@@H]([C@H]([C@@H]1O)O)O,1
+Sweet_train_0825,Scandenoside R6,OC[C@H]1O[C@@H](OC/C(=C\CC[C@H]([C@H]2CC[C@@]3([C@]2(C)C[C@@H](O)[C@@]2([C@H]3CC=C3[C@H]2CC[C@@H](C3(C)C)O[C@@H]2O[C@H](CO)[C@H]([C@@H]([C@H]2O)O)O)C)C)C)/C)[C@@H]([C@H]([C@@H]1O)O)O[C@@H]1O[C@H](CO)[C@H]([C@@H]([C@H]1O)O)O,1
+Sweet_train_0826,Stevioside,OC[C@H]1O[C@@H](O[C@@]23CC[C@@H]4[C@@](C2)(CC3=C)CC[C@H]2[C@@]4(C)CCC[C@@]2(C)C(=O)O[C@@H]2O[C@H](CO)[C@H]([C@@H]([C@H]2O)O)O)[C@@H]([C@H]([C@@H]1O)O)O[C@@H]1O[C@H](CO)[C@H]([C@@H]([C@H]1O)O)O,1
+Sweet_train_0827,Ziziphin,CC(=C[C@@H]1O[C@@]23OC[C@@]4(C2)[C@@H]([C@H]3[C@@](C1)(C)O[C@@H]1O[C@@H](C)[C@@H]([C@H]([C@H]1OC(=O)C)OC(=O)C)O)CC[C@H]1[C@@]4(C)CC[C@@H]2[C@]1(C)CC[C@@H](C2(C)C)O[C@@H]1OC[C@@H]([C@@H]([C@H]1O)O)O[C@@H]1O[C@@H](C)[C@@H]([C@H]([C@H]1O)O)O)C,1
+Sweet_train_0828,Ethyl tiglate,CCOC(=O)/C(=C/C)/C,1
+Sweet_train_0829,Fucoidan,C[C@@H]1O[C@H](C)[C@H]([C@@H]([C@@H]1OS(=O)(=O)O)O)O,1
+Sweet_train_0830,Gamma-undecalactone,CCCCCCCC1CCC(=O)O1,1
+Sweet_train_0831,Cyclocarioside A,CC(=O)OC[C@@H]1O[C@H]([C@@H]([C@H]1O)O)OC1CC[C@]2(C(C1(C)C)CC(C1C2C[C@H](O[C@@H]2O[C@@H](C)[C@@H]([C@@H]([C@H]2O)O)O)C2[C@]1(C)CCC2[C@]1(C)CCC(O1)C(O)(C)C)C)C,1
+Sweet_train_0832,Germacranolide,C/C/1=C/[C@H]2OC(=O)[C@H]([C@@H]2[C@H](/C=C(\[C@H](CC1)O)/C)O)C,0
+Sweet_train_0833,Carnosifloside VI,OC[C@H]1O[C@@H](OC[C@H]2O[C@@H](OC/C(=C/CC[C@H]([C@H]3CC[C@@]4([C@]3(C)C[C@@H](O)[C@@]3([C@H]4CC=C4[C@H]3CC[C@@H](C4(C)C)O[C@@H]3O[C@H](CO)[C@H]([C@@H]([C@H]3O)O)O)C)C)C)/C)[C@@H]([C@H]([C@@H]2O)O)O)[C@@H]([C@H]([C@@H]1O)O)O,1
+Sweet_train_0834,Baiyunoside,OC[C@H]1O[C@@H](O[C@H]2CC[C@]3([C@H](C2(C)C)CCC(=C3CCc2cocc2)C)C)[C@@H]([C@H]([C@@H]1O)O)O[C@@H]1OC[C@H]([C@@H]([C@H]1O)O)O,1
+Sweet_train_0835,Tauremisin,CC1C(=O)OC2C1CCC1(C2C(C)(O)C=CC1=O)C,0
+Sweet_train_0836,Klaineanone,O=C1O[C@@H]2C[C@H]3C(=CC(=O)[C@H]([C@@]3([C@@H]3[C@@]2([C@@H](C1)[C@@H](C)[C@H]([C@@H]3O)O)C)C)O)C,0
+Sweet_train_0837,Premarrubiin,O=C1O[C@H]2[C@H]3[C@]1(C)CCC[C@]3(C)[C@]1([C@@H](C2)C)CC[C@]2(O1)COC=C2,0
+Sweet_train_0838,OLEANOLIC ACID,O[C@H]1CC[C@]2([C@H](C1(C)C)CC[C@@]1([C@@H]2CC=C2[C@@]1(C)CC[C@@]1([C@H]2CC(C)(C)CC1)C(=O)O)C)C,0
+Sweet_train_0839,Phytol,OC/C=C(/CCCC(CCCC(CCCC(C)C)C)C)\C,0
+Sweet_train_0840,Parillin,OC[C@H]1O[C@@H](O[C@H]2[C@H](O[C@H]3CC[C@]4([C@@H](C3)CC[C@@H]3[C@@H]4CC[C@]4([C@H]3C[C@H]3[C@@H]4[C@H](C)[C@]4(O3)CC[C@@H](CO4)C)C)C)O[C@@H]([C@H]([C@@H]2O)O[C@@H]2O[C@@H](C)[C@@H]([C@H]([C@H]2O)O)O)CO[C@@H]2O[C@H](CO)[C@H]([C@@H]([C@H]2O)O)O)[C@@H]([C@H]([C@@H]1O)O)O,0
+Sweet_train_0841,Tenulin,C[C@@H]1C[C@@H]2OC(=O)[C@@]3([C@H]2[C@H]([C@]2([C@H]1C=CC2=O)C)OC3(C)O)C,0
+Sweet_train_0842,VERNODALIN,OCC(=C)C(=O)O[C@H]1C[C@]2(C=C)COC(=O)C(=C)[C@@H]2[C@@H]2[C@@H]1C(=C)C(=O)O2,0
+Sweet_train_0843,Vernodalol,COC(=O)C(=C)[C@@H]1[C@@H](OC(=O)C(=C)CO)C[C@]2([C@@H]([C@H]1O)C(=C)C(=O)OC2)C=C,0
+Sweet_train_0844,VERNOLIDE,CC(=C)C(=O)O[C@H]1C[C@]23O[C@@H]3CC/C(=C/[C@@H]3[C@@H]1C(=C)C(=O)O3)/CO[C@H]2O,0
+Sweet_train_0845,linoleic acid,CCCCC/C=C\C/C=C\CCCCCCCC(=O)O,0
+Sweet_train_0846,Ranunculin,OC[C@H]1O[C@@H](OC[C@@H]2C=CC(=O)O2)[C@@H]([C@H]([C@@H]1O)O)O,0
+Sweet_train_0847,MD bacitracin,O=C(c1ccccc1O)OCOC(=O)c1ccccc1O.NCCCC[C@@H](C(=O)N[C@@H](C(=O)N[C@H](C(=O)N[C@@H](C(=O)N[C@H](C(=O)N[C@@H](C(=O)N[C@H](C(=O)O)CC(=O)N)CC(=O)O)Cc1[nH]cnc1)Cc1ccccc1)[C@H](CC)C)CCCN)NC(=O)[C@H]([C@H](CC)C)NC(=O)[C@H](NC(=O)[C@@H](NC(=O)C1CSC(=N1)C(C(CC)C)N)CC(C)C)CCC(=O)O,0
+Sweet_train_0848,Paradol,CCCCCCCC(=O)CCc1ccc(c(c1)OC)O,1
+Sweet_train_0849,Selligueain A,Oc1ccc(cc1)[C@H]1Oc2c([C@@H]([C@H]1O)c1c(O)cc(c3c1O[C@@H]([C@H](C3)O)c1ccc(cc1)O)O)c(O)cc1c2[C@@H]2c3c(O)cc(cc3O[C@](O1)(C2O)c1ccc(cc1)O)O,1
+Sweet_train_0850,Abrusoside A,OC[C@H]1O[C@@H](O[C@H]2CC[C@]34[C@H]([C@]2(C)C(=O)O)CC[C@@H]2[C@@]4(C3)CC[C@]3([C@@]2(C)CC[C@@H]3[C@@H]([C@@H]2CC=C(C(=O)O2)C)C)C)[C@@H]([C@H]([C@@H]1O)O)O,1
+Sweet_train_0851,,CCNC(=O)c1c(C[N+](=O)[O-])sc(c1C(=O)Nc1ccc(cc1)Cl)c1ccnc(c1)N,1
+Sweet_train_0852,ABRUSOSIDE D,OC[C@H]1O[C@@H](O[C@H]2CC[C@]34[C@H]([C@]2(C)C(=O)O)CC[C@@H]2[C@@]4(C3)CC[C@]3([C@@]2(C)CC[C@@H]3[C@@H]([C@@H]2CC=C(C(=O)O2)C)C)C)[C@@H]([C@H]([C@@H]1O)O)O[C@@H]1O[C@H](C(=O)O)[C@H]([C@@H]([C@H]1O)O)O,1
+Sweet_train_0853,Abrusoside E,OC[C@H]1O[C@@H](O[C@H]2[C@@H](O[C@@H]([C@H]([C@@H]2O)O)C(=O)O)O[C@H]2CC[C@]34[C@H]([C@@]2(C)C(=O)O)CC[C@@H]2[C@@]4(C3)CC[C@]3([C@@]2(C)CC[C@@H]3[C@@H]([C@@H]2CC=C(C(=O)O2)C)C)C)[C@@H]([C@H]([C@@H]1O)O)O,1
+Sweet_train_0854,Apioglycyrrhizin,OC[C@@]1(O)CO[C@H]([C@@H]1O)O[C@H]1[C@H](O[C@@H]([C@H]([C@@H]1O)O)C(=O)O)O[C@H]1CC[C@]2([C@H](C1(C)C)CC[C@@]1([C@@H]2C(=O)C=C2[C@@]1(C)CC[C@@]1([C@H]2C[C@](C)(CC1)C(=O)O)C)C)C,1
+Sweet_train_0855,Araboglycyrrhizin,O=C1C=C2C3CC(C)(CCC3(C)CCC2(C2(C1C1(C)CCC(C(C1CC2)(C)C)OC1OC(C(=O)O)C(C(C1OC1OCC(C(C1O)O)O)O)O)C)C)C(=O)O,1
+Sweet_train_0856,aspartame,COC(=O)[C@@H](NC(=O)[C@H](CC(=O)O)N)Cc1ccccc1,1
+Sweet_train_0857,lactitol,OC[C@H]([C@H]([C@@H]([C@H](CO)O)O)O[C@@H]1O[C@H](CO)[C@@H]([C@@H]([C@H]1O)O)O)O,1
+Sweet_train_0858,,[O-]S(=O)(=O)NC1CCCCC1.[Ca],1
+Sweet_train_0859,Sodium o-benzosulfimide,[O-]C1=NS(=O)(=O)c2c1cccc2.[Na+],1
+Sweet_train_0860,POTASSIUM CYCLAMATE,[O-]S(=O)(=O)NC1CCCCC1.[K+],1
+Sweet_train_0861,SACCHARIN SODIUM,[O-]C1=NS(=O)(=O)c2c1cccc2.O.O.[Na+],1
+Sweet_train_0862,UNII-5101OP7P2I,[O-]C1=NS(=O)(=O)c2c1cccc2.[O-]C1=NS(=O)(=O)c2c1cccc2.O.O.O.O.O.O.O.[Ca+2],1
+Sweet_train_0863,SACCHARIN SODIUM,O=C1NS(=O)(=O)c2c1cccc2.[Na],1
+Sweet_train_0864,ST51037207,OS(=O)(=O)NC1CCCCC1.[Na],1
+Sweet_train_0865,AC1MC0GT,OCC(C(C(C(CO)O)O)O[C@@H]1O[C@H](CO)[C@@H]([C@@H]([C@H]1O)O)O)O,1
+Sweet_train_0866,Cyclohexylsulfamate,[O-]S(=O)(=O)NC1CCCCC1,1
+Sweet_train_0867,Sweeta,[O-]C1=NS(=O)(=O)c2c1cccc2,1
+Sweet_train_0868,AC1L2841,OCC1OC(OCC2OC(O[C@]34CCC5[C@](C3)(CC4=C)CCC3[C@]5(C)CCC[C@@]3(C)C(=O)OC3OC(CO)C(C(C3O)O)O)C(C(C2O)O)O)C(C(C1O)O)O,1
+Sweet_train_0869,6381-91-5,O=C1[N-]S(=O)(=O)c2c1cccc2.O=C1[N-]S(=O)(=O)c2c1cccc2.O.[Ca+2],1
+Sweet_train_0870,maltitol,OC[C@H]([C@H]([C@@H]([C@H](CO)O)O)O[C@H]1O[C@H](CO)[C@H]([C@@H]([C@H]1O)O)O)O,1
+Sweet_train_0871,Sucromat Pulver,O=C1[N-]S(=O)(=O)c2c1cccc2.O.O.[Na+],1
+Sweet_train_0872,Calcium saccharin,[O-]C1=NS(=O)(=O)c2c1cccc2.[O-]C1=NS(=O)(=O)c2c1cccc2.[Ca+2],1
+Sweet_train_0873,"D,L-Aspartame",COC(=O)[C@@H](NC(=O)[C@@H](CC(=O)O)N)Cc1ccccc1,1
+Sweet_train_0874,UNII-83860AQE03,COC(=O)[C@H](NC(=O)[C@H](CC(=O)O)N)Cc1ccccc1,1
+Sweet_train_0875,VA10334,COC(=O)[C@@H](NC(=O)[C@H](CC(=O)[O-])[NH3+])Cc1ccccc1,1
+Sweet_train_0876,Lactulitol,OC[C@H]([C@H]([C@@H]([C@@H](CO)O)O)O[C@@H]1O[C@H](CO)[C@@H]([C@@H]([C@H]1O)O)O)O,1
+Sweet_train_0877,AC1OGIWH,OC[C@H]([C@@H]([C@@H]([C@@H](CO)O)O)O[C@@H]1O[C@H](CO)[C@@H]([C@@H]([C@H]1O)O)O)O,1
+Sweet_train_0878,AC1OGIWN,OC[C@@H]([C@@H]([C@@H]([C@@H](CO)O)O)O[C@@H]1O[C@H](CO)[C@@H]([C@@H]([C@H]1O)O)O)O,1
+Sweet_train_0879,AC1OGIWT,OC[C@@H]([C@H]([C@@H]([C@@H](CO)O)O)O[C@@H]1O[C@H](CO)[C@@H]([C@@H]([C@H]1O)O)O)O,1
+Sweet_train_0880,ZINC5226277,OC[C@H]([C@@H]([C@@H]([C@H](CO)O)O)O[C@H]1O[C@H](CO)[C@H]([C@@H]([C@H]1O)O)O)O,1
+Sweet_train_0881,CALCIUM CYCLAMATE,[O-]S(=O)(=O)NC1CCCCC1.[O-]S(=O)(=O)NC1CCCCC1.[Ca+2],1
+Sweet_train_0882,"WURCS=1.0/2,1/[12112h|1,5][h1221h]1+1,2+4",OC[C@@H]([C@H]([C@H]([C@@H](CO)O)O)O[C@@H]1O[C@H](CO)[C@@H]([C@@H]([C@H]1O)O)O)O,1
+Sweet_train_0883,,OC[C@@H](C([C@@H]([C@H](CO)O)O)O[C@@H]1O[C@H](CO)[C@@H]([C@@H]([C@H]1O)O)O)O,1
+Sweet_train_0884,D-Glucose-3 13C,OC[C@H]1O[C@H](O)[C@@H]([13C@H]([C@@H]1O)O)O,1
+Sweet_train_0885,,OC[C@H]1OC(O)[C@@H]([C@H]([C@]1([2H])O)[18OH])O,1
+Sweet_train_0886,,OC[C@H]1O[C@H](O)[C@@H]([13C@H]([13C@@H]1O)O)O,1
+Sweet_train_0887,L-gulopyranose,OC[C@@H]1OC(O)[C@H]([C@H]([C@@H]1O)O)O,1
+Sweet_train_0888,,OC[C@H]1O[13C@@H](O)[C@@H]([C@H]([C@@H]1O)O)O,1
+Sweet_train_0889,L-Altropyranose,OC[C@@H]1OC(O)[C@@H]([C@H]([C@H]1O)O)O,1
+Sweet_train_0890,,O[14CH2][14C@H]1O[14C@H](O)[14C@@H]([14C@H]([14C@@H]1O)O)O,1
+Sweet_train_0891,,O[13CH2][C@H]1O[C@H](O)[C@@H]([C@H]([C@@H]1O[C@@H]1O[C@H](CO)[C@@H]([C@@H]([C@H]1O)O)O)O)O,1
+Sweet_train_0892,SCHEMBL7534549,OC[C@H]1O[C@H](O)[C@@H]([C@H]([C@@H]1O[C@@H]1O[C@H]([13CH2]O)[C@@H]([C@@H]([C@H]1O)O)O)O)O,1
+Sweet_train_0893,,OC[C@H]1O[13C@H](O)[C@@H]([C@H]([C@H]1O)O)O,1
+Sweet_train_0894,,OC[C@H]1O[C@@H](O)[C@@H]([C@H]([C@@H]1O[C@H]1O[C@H](CO)[C@H]([C@@H](C1O)O)O)O)O,1
+Sweet_train_0895,,OC[C@H]1O[C@H](O)[C@@H]([C@H]([13C@@H]1O)O)O,1
+Sweet_train_0896,4-O-beta-D-mannopyranosyl-D-glucopyranose,OC[C@H]1OC(O)[C@@H]([C@H]([C@@H]1O[C@@H]1O[C@H](CO)[C@H]([C@@H]([C@@H]1O)O)O)O)O,1
+Sweet_train_0897,alpha-D-Lactose monohydrate,OC[C@H]1O[C@H](O)[C@@H]([C@H]([C@@H]1O[C@@H]1O[C@H](CO)[C@@H]([C@@H]([C@H]1O)O)O)O)O.O,1
+Sweet_train_0898,50-99-7,OC[C@H]([C@H]([C@@H]([C@H](C=O)O)O)O)O,1
+Sweet_train_0899,D-Galactose-1-13C,OC[C@H]1O[13CH](O)[C@@H]([C@H]([C@H]1O)O)O,1
+Sweet_train_0900,L-Glucose,OC[C@@H]([C@@H]([C@H]([C@@H](C=O)O)O)O)O,1
+Sweet_train_0901,D-Glucose-13C6,O[13CH2][13C@H]1O[13CH](O)[13C@@H]([13C@H]([13C@@H]1O)O)O,1
+Sweet_train_0902,maltose,OC[C@H]1O[C@H](O)[C@H]([C@H]([C@@H]1O[C@H]1O[C@H](CO)[C@H]([C@@H]([C@H]1O)O)O)O)O,1
+Sweet_train_0903,,O[11CH2][C@@H]([C@H]([C@@H]([C@@H](CO)O)O)O)O,1
+Sweet_train_0904,L-talopyranose,OC[C@@H]1OC(O)[C@@H]([C@@H]([C@@H]1O)O)O,1
+Sweet_train_0905,L-Idopyranose,OC[C@@H]1OC(O)[C@@H]([C@H]([C@@H]1O)O)O,1
+Sweet_train_0906,,O[13CH2][C@H]1O[C@@H](O)[C@@H]([C@H]([C@H]1O)O)O,1
+Sweet_train_0907,(1-3H)-D-Glucopyranose,OC[C@H]1OC([3H])(O)[C@@H]([C@H]([C@@H]1O)O)O,1
+Sweet_train_0908,,O[14CH2][14C@H]1O[14CH](O)[14C@@H]([14C@H]([14C@@H]1O)O)O,1
+Sweet_train_0909,D-[4-13C]Glucose,OC[C@H]1OC(O)[C@@H]([C@H]([13C@@H]1O)O)O,1
+Sweet_train_0910,,OCC([C@@H]([C@@H]([C@@H](CO)O)O)O)O,1
+Sweet_train_0911,,[15OH]C[C@H]1OC(O)[C@@H]([C@H]([C@@H]1O)O)O,1
+Sweet_train_0912,,O[14CH2][14C@H]([14C@H]([14C@@H]([14C@H]([14CH2]O)O)O)O)O,1
+Sweet_train_0913,261728-61-4,OC[C@H]1O[13CH](O)[13C@@H]([C@H]([C@@H]1O)O)O,1
+Sweet_train_0914,,O[13CH2][13C@H]1O[13CH](O)[13C@@H]([C@H]([C@@H]1O)O)O,1
+Sweet_train_0915,201417-06-3,O[13CH2][13C@H]1OC(O)[C@@H]([C@H]([C@@H]1O)O)O,1
+Sweet_train_0916,Beta-L-(-)-Allose,OC[C@@H]1O[C@H](O)[C@H]([C@H]([C@H]1O)O)O,1
+Sweet_train_0917,,OC[C@H]1O[11C@H](O)[C@@H]([C@H]([C@@H]1O)O)O,1
+Sweet_train_0918,ZINC3830982,OC[C@@H]1O[C@H](O)[C@@H]([C@@H]([C@@H]1O[C@@H]1O[C@H](CO)[C@@H]([C@@H]([C@@H]1O)O)O)O)O,1
+Sweet_train_0919,ZINC3830983,OC[C@@H]1O[C@H](O)[C@@H]([C@@H]([C@@H]1O[C@@H]1O[C@@H](CO)[C@@H]([C@@H]([C@@H]1O)O)O)O)O,1
+Sweet_train_0920,ZINC3830984,OC[C@@H]1O[C@H](O)[C@@H]([C@@H]([C@@H]1O[C@@H]1O[C@H](CO)[C@H]([C@@H]([C@@H]1O)O)O)O)O,1
+Sweet_train_0921,ZINC3830985,OC[C@@H]1O[C@H](O)[C@@H]([C@@H]([C@@H]1O[C@@H]1O[C@@H](CO)[C@H]([C@@H]([C@@H]1O)O)O)O)O,1
+Sweet_train_0922,ZINC4261771,OC[C@@H]1O[C@@H](O)[C@@H]([C@@H]([C@@H]1O[C@@H]1O[C@H](CO)[C@H]([C@H]([C@H]1O)O)O)O)O,1
+Sweet_train_0923,ZINC4261772,OC[C@@H]1O[C@@H](O)[C@@H]([C@@H]([C@@H]1O[C@@H]1O[C@@H](CO)[C@H]([C@H]([C@H]1O)O)O)O)O,1
+Sweet_train_0924,ZINC5222455,OC[C@@H]1O[C@H](O)[C@H]([C@@H]([C@H]1O[C@H]1O[C@H](CO)[C@H]([C@@H]([C@H]1O)O)O)O)O,1
+Sweet_train_0925,ZINC5222464,OC[C@@H]1O[C@@H](O)[C@H]([C@@H]([C@H]1O[C@H]1O[C@H](CO)[C@H]([C@@H]([C@H]1O)O)O)O)O,1
+Sweet_train_0926,,OC[C@@H]1O[C@H](O)[C@@H]([C@H]([C@@H]1O[C@@H]1O[C@H](CO)[C@@H]([C@@H]([C@H]1O)O)O)O)O,1
+Sweet_train_0927,,OC[C@@H]1O[C@H](O)[C@@H]([C@H]([C@@H]1O[C@@H]1O[C@@H](CO)[C@@H]([C@@H]([C@H]1O)O)O)O)O,1
+Sweet_train_0928,,OC[C@H]1O[C@H](O)[C@@H]([C@H]([C@@H]1O[C@@H]1O[C@@H](CO)[C@@H]([C@@H]([C@H]1O)O)O)O)O,1
+Sweet_train_0929,,OC[C@H]1O[C@@H](O)[C@@H]([C@H]([C@@H]1O[C@@H]1O[C@@H](CO)[C@H]([C@@H]([C@H]1O)O)O)O)O,1
+Sweet_train_0930,,OC[C@@H]1O[C@H](O)[C@@H]([C@H]([C@@H]1O[C@H]1O[C@H](CO)[C@H]([C@@H]([C@H]1O)O)O)O)O,1
+Sweet_train_0931,,OC[C@@H]1O[C@H](O)[C@@H]([C@H]([C@@H]1O[C@H]1O[C@@H](CO)[C@H]([C@@H]([C@H]1O)O)O)O)O,1
+Sweet_train_0932,,OC[C@H]1O[C@H](O)[C@@H]([C@H]([C@@H]1O[C@H]1O[C@@H](CO)[C@H]([C@@H]([C@H]1O)O)O)O)O,1
+Sweet_train_0933,"D-[1,2-13C2]glucose",OC[C@H]1O[13C@H](O)[13C@@H]([C@H]([C@@H]1O)O)O,1
+Sweet_train_0934,SCHEMBL16349810,OCC1O[C@H](O)[C@H]([C@H](C1O)O)O,1
+Sweet_train_0935,SCHEMBL13657753,OC[C@@H]1O[C@@H](O)C(C([C@@H]1O[C@@H]1OC(CO)[C@H]([C@@H](C1O)O)O)O)O,1
+Sweet_train_0936,L-galactopyranose,OC[C@@H]1OC(O)[C@H]([C@@H]([C@@H]1O)O)O,1
+Sweet_train_0937,L-Mannitol,OC[C@@H]([C@@H]([C@H]([C@H](CO)O)O)O)O,1
+Sweet_train_0938,beta-L-mannopyranose,OC[C@@H]1O[C@H](O)[C@@H]([C@@H]([C@H]1O)O)O,1
+Sweet_train_0939,L-Talitol,OC[C@@H]([C@H]([C@H]([C@H](CO)O)O)O)O,1
+Sweet_train_0940,AC1L57Q2,OCC([C@H]([C@@H]([C@@H](CO)O)O)O)O,1
+Sweet_train_0941,Maltose monohydrate,OC[C@H]1OC(O)[C@@H]([C@H]([C@@H]1O[C@H]1O[C@H](CO)[C@H]([C@@H]([C@H]1O)O)O)O)O.O,1
+Sweet_train_0942,Aldohexose,OCC(C(C(C(C=O)O)O)O)O,1
+Sweet_train_0943,LS-187885,OCC1OC(O)C(C(C1O)O)O.O.O.[Na+].[Cl-].[Cl-].[Cl-].[Cl-].[K+].[Ca+2],1
+Sweet_train_0944,LS-188065,OCC1OC(O)C(C(C1O)O)O.[Cl-].[K+],1
+Sweet_train_0945,LS-188068,OCC1OC(O)C(C(C1O)O)O.[Na+].[Cl-].[Cl-].[K+],1
+Sweet_train_0946,DEXTROSE 10% AND SODIUM CHLORIDE 0.11% IN PLASTIC CONTAINER,OCC1OC(O)C(C(C1O)O)O.[Na+].[Cl-],1
+Sweet_train_0947,CHEBI:134464,OC[C@H]1O[C@@]([C@H]([C@@H]1O)O)(CO)O[C@H]1O[C@H](CC)[C@H]([C@@H]([C@H]1O)O)O,1
+Sweet_train_0948,L-glucopyranose,OC[C@@H]1OC(O)[C@H]([C@@H]([C@H]1O)O)O,1
+Sweet_train_0949,alpha-D-allopyranose,OC[C@H]1O[C@H](O)[C@@H]([C@@H]([C@@H]1O)O)O,1
+Sweet_train_0950,D-Gal-(1->4)-beta-D-Glc,OC[C@H]1O[C@@H](O)[C@@H]([C@H]([C@@H]1OC1O[C@H](CO)[C@@H]([C@@H]([C@H]1O)O)O)O)O,1
+Sweet_train_0951,cellobiose,OC[C@H]1OC(O)[C@@H]([C@H]([C@@H]1O[C@@H]1O[C@H](CO)[C@H]([C@@H]([C@H]1O)O)O)O)O,1
+Sweet_train_0952,maltose,OC[C@H]1OC(O)[C@@H]([C@H]([C@@H]1O[C@H]1O[C@H](CO)[C@H]([C@@H]([C@H]1O)O)O)O)O,1
+Sweet_train_0953,beta-D-galactose,OC[C@H]1O[C@@H](O)[C@@H]([C@H]([C@H]1O)O)O,1
+Sweet_train_0954,alpha-D-galactose,OC[C@H]1O[C@H](O)[C@@H]([C@H]([C@H]1O)O)O,1
+Sweet_train_0955,D-Allose,OC[C@H]1OC(O)[C@@H]([C@@H]([C@@H]1O)O)O,1
+Sweet_train_0956,alpha-L-galactose,OC[C@@H]1O[C@@H](O)[C@H]([C@@H]([C@@H]1O)O)O,1
+Sweet_train_0957,beta-D-Mannose,OC[C@H]1O[C@@H](O)[C@H]([C@H]([C@@H]1O)O)O,1
+Sweet_train_0958,D-Glucosyl-D-mannose,OC[C@H]1O[C@@H](O)[C@H]([C@H]([C@@H]1O[C@@H]1O[C@H](CO)[C@H]([C@@H]([C@H]1O)O)O)O)O,1
+Sweet_train_0959,lactose,OC[C@H]1OC(O)[C@@H]([C@H]([C@@H]1O[C@@H]1O[C@H](CO)[C@@H]([C@@H]([C@H]1O)O)O)O)O,1
+Sweet_train_0960,alpha-Cellobiose,OC[C@H]1O[C@H](O)[C@@H]([C@H]([C@@H]1O[C@@H]1O[C@H](CO)[C@H]([C@@H]([C@H]1O)O)O)O)O,1
+Sweet_train_0961,D-Altrose,OC[C@H]1OC(O)[C@H]([C@@H]([C@@H]1O)O)O,1
+Sweet_train_0962,D-Gulose,OC[C@H]1OC(O)[C@@H]([C@@H]([C@H]1O)O)O,1
+Sweet_train_0963,D-Idose,OC[C@H]1OC(O)[C@H]([C@@H]([C@H]1O)O)O,1
+Sweet_train_0964,D-Talopyranose,OC[C@H]1OC(O)[C@H]([C@H]([C@H]1O)O)O,1
+Sweet_train_0965,alpha-L-gulose,OC[C@@H]1O[C@@H](O)[C@H]([C@H]([C@@H]1O)O)O,1
+Sweet_train_0966,Mannobiose,OC[C@H]1O[C@@H](O)[C@H]([C@H]([C@@H]1O[C@@H]1O[C@H](CO)[C@H]([C@@H]([C@@H]1O)O)O)O)O,1
+Sweet_train_0967,beta-D-allose,OC[C@H]1O[C@@H](O)[C@@H]([C@@H]([C@@H]1O)O)O,1
+Sweet_train_0968,beta-D-altropyranose,OC[C@H]1O[C@@H](O)[C@H]([C@@H]([C@@H]1O)O)O,1
+Sweet_train_0969,Galactobiose,OC[C@H]1O[C@@H](O)[C@@H]([C@H]([C@H]1O[C@@H]1O[C@H](CO)[C@@H]([C@@H]([C@H]1O)O)O)O)O,1
+Sweet_train_0970,AC1L9PGM,O[11CH2][11C@H]1O[11CH](O)[11C@@H]([11C@H]([11C@@H]1O)O)O,1
+Sweet_train_0971,AC1L9PGN,O[11CH2]C1OC(O)C(C(C1O)O)O,1
+Sweet_train_0972,AC1L9PGO,OCC1O[11CH](O)C(C(C1O)O)O,1
+Sweet_train_0973,Glucose syrup,OC[C@H]1OC(O)[C@@H]([C@H]([C@@H]1O)O)O.O,1
+Sweet_train_0974,Galalphal-4Galbeta,OC[C@H]1O[C@@H](O)[C@@H]([C@H]([C@H]1O[C@H]1O[C@H](CO)[C@@H]([C@@H]([C@H]1O)O)O)O)O,1
+Sweet_train_0975,alpha-mannobiose,OC[C@H]1O[C@H](O)[C@H]([C@H]([C@@H]1O[C@@H]1O[C@H](CO)[C@H]([C@@H]([C@@H]1O)O)O)O)O,1
+Sweet_train_0976,beta-d-talopyranose,OC[C@H]1O[C@@H](O)[C@H]([C@H]([C@H]1O)O)O,1
+Sweet_train_0977,L-Iditol,OC[C@@H]([C@H]([C@@H]([C@H](CO)O)O)O)O,1
+Sweet_train_0978,Mannitol-2-14C,OC[14C@H]([C@H]([C@@H]([C@@H](CO)O)O)O)O,1
+Sweet_train_0979,D-Glucose,OC[C@H]1OC(O)[C@@H]([C@H]([C@@H]1O)O)O,1
+Sweet_train_0980,beta-D-gulopyranose,OC[C@H]1O[C@@H](O)[C@@H]([C@@H]([C@H]1O)O)O,1
+Sweet_train_0981,beta-D-Lactose,OC[C@H]1O[C@@H](O)[C@@H]([C@H]([C@@H]1O[C@@H]1O[C@H](CO)[C@@H]([C@@H]([C@H]1O)O)O)O)O,1
+Sweet_train_0982,L-mannopyranose,OC[C@@H]1OC(O)[C@@H]([C@@H]([C@H]1O)O)O,1
+Sweet_train_0983,beta-L-idopyranose,OC[C@@H]1O[C@H](O)[C@@H]([C@H]([C@@H]1O)O)O,1
+Sweet_train_0984,AC1LD39Z,OC[C@@H]1O[C@]([C@@H]([C@H]1O)O)(CO)O[C@@H]1O[C@H](CO)[C@@H]([C@H]([C@H]1O)O)O,1
+Sweet_train_0985,AC1LD3A2,OC[C@H]1O[C@H](O)[C@@H]([C@@H]([C@H]1O[C@H]1O[C@H](CO)[C@H]([C@H]([C@H]1O)O)O)O)O,1
+Sweet_train_0986,AC1LD3A5,OC[C@@H]1O[C@@H](O)[C@H]([C@H]([C@@H]1O[C@@H]1O[C@@H](CO)[C@H]([C@@H]([C@@H]1O)O)O)O)O,1
+Sweet_train_0987,AC1LD3A8,OC[C@@H]1O[C@H](O)[C@H]([C@H]([C@@H]1O[C@@H]1O[C@@H](CO)[C@H]([C@@H]([C@@H]1O)O)O)O)O,1
+Sweet_train_0988,AC1LD3E6,OC[C@H]1O[C@]([C@@H]([C@H]1O)O)(CO)O[C@H]1O[C@H](CO)[C@@H]([C@@H]([C@H]1O)O)O,1
+Sweet_train_0989,beta-D-glucose,OC[C@H]1O[C@@H](O)[C@@H]([C@H]([C@@H]1O)O)O,1
+Sweet_train_0990,alpha-L-allopyranose,OC[C@@H]1O[C@@H](O)[C@H]([C@H]([C@H]1O)O)O,1
+Sweet_train_0991,AC1LCVYD,OC[C@H]1O[C@@H](O)[C@H](C([C@@H]1O)O)O,1
+Sweet_train_0992,UNII-4L3WC4P6GF,OC[C@H]1O[C@H](O)[C@@H]([C@H]([C@@H]1O)O)O.O,1
+Sweet_train_0993,xylitol,OC[C@H](C([C@H](CO)O)O)O,1
+Sweet_train_0994,alpha-L-glucopyranose,OC[C@@H]1O[C@@H](O)[C@H]([C@@H]([C@H]1O)O)O,1
+Sweet_train_0995,beta-L-galactopyranose,OC[C@@H]1O[C@H](O)[C@H]([C@@H]([C@@H]1O)O)O,1
+Sweet_train_0996,alpha-L-mannopyranose,OC[C@@H]1O[C@@H](O)[C@@H]([C@@H]([C@H]1O)O)O,1
+Sweet_train_0997,beta-L-altrose,OC[C@@H]1O[C@H](O)[C@@H]([C@H]([C@H]1O)O)O,1
+Sweet_train_0998,"(2R,3R,4S,5R,6S)-6-(hydroxymethyl)oxane-2,3,4,5-tetrol",OC[C@@H]1O[C@@H](O)[C@@H]([C@H]([C@H]1O)O)O,1
+Sweet_train_0999,beta-L-gulose,OC[C@@H]1O[C@H](O)[C@H]([C@H]([C@@H]1O)O)O,1
+Sweet_train_1000,alpha-L-idopyranose,OC[C@@H]1O[C@@H](O)[C@@H]([C@H]([C@@H]1O)O)O,1
+Sweet_train_1001,beta-L-glucopyranose,OC[C@@H]1O[C@H](O)[C@H]([C@@H]([C@H]1O)O)O,1
+Sweet_train_1002,beta-D-idopyranose,OC[C@H]1O[C@@H](O)[C@H]([C@@H]([C@H]1O)O)O,1
+Sweet_train_1003,beta-l-talopyranose,OC[C@@H]1O[C@H](O)[C@@H]([C@@H]([C@@H]1O)O)O,1
+Sweet_train_1004,alpha-D-gulopyranose,OC[C@H]1O[C@H](O)[C@@H]([C@@H]([C@H]1O)O)O,1
+Sweet_train_1005,Alpha-D-Altropyranose,OC[C@H]1O[C@H](O)[C@H]([C@@H]([C@@H]1O)O)O,1
+Sweet_train_1006,alpha-D-idopyranose,OC[C@H]1O[C@H](O)[C@H]([C@@H]([C@H]1O)O)O,1
+Sweet_train_1007,AC1OFWFX,OC[C@@H]1O[C@@H](O)[C@@H]([C@H]([C@@H]1O[C@@H]1O[C@H](CO)[C@H]([C@@H]([C@H]1O)O)O)O)O,1
+Sweet_train_1008,AC1OFWG0,OC[C@@H]1O[C@@H](O)[C@@H]([C@H]([C@@H]1O[C@@H]1O[C@@H](CO)[C@H]([C@@H]([C@H]1O)O)O)O)O,1
+Sweet_train_1009,AC1OFWLF,OC[C@@H]1O[C@@H](O)[C@@H]([C@@H]([C@@H]1O)O)O,1
+Sweet_train_1010,Mannosucrose,OC[C@H]1O[C@@]([C@H]([C@@H]1O)O)(CO)O[C@H]1O[C@H](CO)[C@H]([C@@H]([C@@H]1O)O)O,1
+Sweet_train_1011,,OC[C@H]1O[C@@]([C@H]([C@@H]1O)O)(CO)O[C@H]1O[C@@H](CO)[C@H]([C@@H]([C@@H]1O)O)O,1
+Sweet_train_1012,,OC[C@@H]1O[C@@H](O)[C@@H]([C@@H]([C@@H]1O[C@@H]1O[C@H](CO)[C@H]([C@@H]([C@H]1O)O)O)O)O,1
+Sweet_train_1013,,OC[C@@H]1O[C@@H](O)[C@@H]([C@@H]([C@@H]1O[C@@H]1O[C@@H](CO)[C@H]([C@@H]([C@H]1O)O)O)O)O,1
+Sweet_train_1014,ALPHA-D-(+)-TALOSE,OC[C@H]1O[C@H](O)[C@H]([C@H]([C@H]1O)O)O,1
+Sweet_train_1015,L-Sorbitol,OC[C@H]([C@@H]([C@H]([C@H](CO)O)O)O)O,1
+Sweet_train_1016,D-Iditol,OC[C@H]([C@@H]([C@H]([C@@H](CO)O)O)O)O,1
+Sweet_train_1017,beta-D-Galp-(1->4)-alpha-D-Galp,OC[C@H]1O[C@H](O)[C@@H]([C@H]([C@H]1O[C@@H]1O[C@H](CO)[C@@H]([C@@H]([C@H]1O)O)O)O)O,1
+Sweet_train_1018,Gal(beta1-4)Gal,OC[C@H]1OC(O)[C@@H]([C@H]([C@H]1O[C@@H]1O[C@H](CO)[C@@H]([C@@H]([C@H]1O)O)O)O)O,1
+Sweet_train_1019,cellobiose,OC[C@H]1O[C@H](O)[C@@H]([C@H](C1O[C@@H]1O[C@H](CO)[C@H]([C@@H]([C@H]1O)O)O)O)O,1
+Sweet_train_1020,,OC[C@H]1O[13C@@H](O)[C@@H]([C@H]([C@H]1O)O)O,1
+Sweet_train_1021,,OC[C@H]1O[C@@H](O)[C@@H]([13C@H]([C@@H]1O)O)O,1
+Sweet_train_1022,,OC[C@H]1O[C@H](O)[C@H]([C@H](C1O[C@@H]1O[C@H](CO)[C@H]([C@@H]([C@@H]1O)O)O)O)O,1
+Sweet_train_1023,,O[13CH2][C@H]1O[13CH](O)[C@@H]([C@H]([C@@H]1O)O)O,1
+Sweet_train_1024,,O[13CH2][C@H]([C@H]([C@@H]([C@H](CO)O)O)O)O,1
+Sweet_train_1025,4-O-(A-D-Galactopyranosyl)-D-galactose,OC[C@H]1O[C@H](O)[C@@H]([C@H]([C@H]1O[C@H]1O[C@H](CO)[C@@H]([C@@H]([C@H]1O)O)O)O)O,1
+Sweet_train_1026,"(2R,3S,4S,5S)-2,3,4,5,6-pentahydroxyhexanal-13C",O[13CH2][C@H]1O[13C@H](O)[C@@H]([C@H]([C@@H]1O)O)O,1
+Sweet_train_1027,,O[14CH2][C@H]([C@H]([C@@H]([C@H](CO)O)O)O)O,1
+Sweet_train_1028,SCHEMBL4176008,OC[C@H]1OC(O)[C@@H]([C@H]([C@@H]1O[C@H]1O[C@H](CO)[C@@H]([C@@H]([C@H]1O)O)O)O)O,1
+Sweet_train_1029,5-Nitro-2-propoxyaniline,CCCOc1ccc(cc1N)[N+](=O)[O-],1
+Sweet_train_1030,Triphenylformazan,c1ccc(cc1)N/N=C(/c1ccccc1)\N=Nc1ccccc1,1
+Sweet_train_1031,Osladin,OC[C@H]1O[C@@H](O[C@@H]2CC[C@]3([C@@H](C2)C(=O)C[C@H]2[C@H]3CC[C@]3([C@@H]2CCC3[C@@H]([C@H]2CC[C@@H]([C@H](O2)O[C@@H]2O[C@@H](C)[C@@H]([C@H]([C@H]2O)O)O)C)C)C)C)[C@@H]([C@H]([C@@H]1O)O)O[C@@H]1O[C@@H](C)[C@@H]([C@H]([C@H]1O)O)O,1
+Sweet_train_1032,87-81-0,OC[C@H]([C@@H]([C@@H](C(=O)CO)O)O)O,1
+Sweet_train_1033,,O=C1C=C(C)OS(=O)(=O)N1.COC(=O)[C@H](NC(=O)[C@@H](CC(=O)O)N)Cc1ccccc1,1
+Sweet_train_1034,CHEMBL430341,OC[C@H]1O[C@@H](O[C@@]23CC[C@@H]4[C@@](C2)(CC3=C)CC[C@H]2[C@@]4(C)CCC[C@@]2(C)C(=O)O[C@@H]2O[C@H](CO)[C@H]([C@@H]([C@H]2O)O)O)[C@@H]([C@H]([C@@H]1O)O)O[C@@H]1O[C@H](CO)[C@H]([C@@H]([C@H]1O)O[C@@H]1O[C@H](CO)[C@H]([C@@H]([C@H]1O)O)O)O,1
+Sweet_train_1035,adenosine 5'-monophosphate,O[C@@H]1[C@H](O)[C@H](O[C@H]1n1cnc2c1ncnc2N)COP(=O)(O)O,1
+Sweet_train_1036,Oxime V,COCC1=CCC(=CC1)/C=N/O,1
+Sweet_train_1037,Lead diacetate,[O-]C(=O)C.[O-]C(=O)C.[Pb+2],1
+Sweet_train_1038,EINECS 232-684-3,OC[C@H]1O[C@]([C@H]([C@@H]1O)O)(OC[C@@]1(OC[C@@]2(OC[C@@]3(OC[C@@]4(OC[C@@]5(OC[C@@]6(OC[C@@]7(OC[C@@]8(OC[C@@]9(OC[C@@]%10(OC[C@@]%11(OC[C@@]%12(OC[C@@]%13(OC[C@@]%14(OC[C@@]%15(OC[C@@]%16(OC[C@@]%17(OC[C@@]%18(O[C@H]%19O[C@H](CO)[C@H]([C@@H]([C@H]%19O)O)O)O[C@@H]([C@H]([C@@H]%18O)O)CO)O[C@@H]([C@H]([C@@H]%17O)O)CO)O[C@@H]([C@H]([C@@H]%16O)O)CO)O[C@@H]([C@H]([C@@H]%15O)O)CO)O[C@@H]([C@H]([C@@H]%14O)O)CO)O[C@@H]([C@H]([C@@H]%13O)O)CO)O[C@@H]([C@H]([C@@H]%12O)O)CO)O[C@@H]([C@H]([C@@H]%11O)O)CO)O[C@@H]([C@H]([C@@H]%10O)O)CO)O[C@@H]([C@H]([C@@H]9O)O)CO)O[C@@H]([C@H]([C@@H]8O)O)CO)O[C@@H]([C@H]([C@@H]7O)O)CO)O[C@@H]([C@H]([C@@H]6O)O)CO)O[C@@H]([C@H]([C@@H]5O)O)CO)O[C@@H]([C@H]([C@@H]4O)O)CO)O[C@@H]([C@H]([C@@H]3O)O)CO)O[C@@H]([C@H]([C@@H]2O)O)CO)O[C@@H]([C@H]([C@@H]1O)O)CO)CO[C@]1(CO[C@]2(CO[C@]3(CO[C@]4(CO[C@]5(CO[C@]6(CO[C@]7(CO[C@]8(CO[C@]9(CO[C@]%10(CO[C@]%11(CO[C@]%12(CO[C@]%13(CO[C@]%14(CO[C@]%15(CO[C@]%16(CO[C@]%17(CO[C@]%18(CO)O[C@@H]([C@H]([C@@H]%18O)O)CO)O[C@@H]([C@H]([C@@H]%17O)O)CO)O[C@@H]([C@H]([C@@H]%16O)O)CO)O[C@@H]([C@H]([C@@H]%15O)O)CO)O[C@@H]([C@H]([C@@H]%14O)O)CO)O[C@@H]([C@H]([C@@H]%13O)O)CO)O[C@@H]([C@H]([C@@H]%12O)O)CO)O[C@@H]([C@H]([C@@H]%11O)O)CO)O[C@@H]([C@H]([C@@H]%10O)O)CO)O[C@@H]([C@H]([C@@H]9O)O)CO)O[C@@H]([C@H]([C@@H]8O)O)CO)O[C@@H]([C@H]([C@@H]7O)O)CO)O[C@@H]([C@H]([C@@H]6O)O)CO)O[C@@H]([C@H]([C@@H]5O)O)CO)O[C@@H]([C@H]([C@@H]4O)O)CO)O[C@@H]([C@H]([C@@H]3O)O)CO)O[C@@H]([C@H]([C@@H]2O)O)CO)O[C@@H]([C@H]([C@@H]1O)O)CO,1
+Sweet_train_1039,2-UNDECANOL,CCCCCCCCCC(O)C,1
+Sweet_train_1040,"ethyl (2S,3S)-3-phenyloxirane-2-carboxylate",CCOC(=O)[C@H]1O[C@H]1c1ccccc1,1
+Sweet_train_1041,L-alanine,C[C@@H](C(=O)O)N,1
+Sweet_train_1042,"2,2,3-Trimethylcyclopentaneethanol",OCCC1CCC(C1(C)C)C,1
+Sweet_train_1043,2-Acetylnaphthalene,CC(=O)c1ccc2c(c1)cccc2,1
+Sweet_train_1044,AC1OE1YD,C[C@H]1CC(=O)C(=O)[C@H]1C,1
+Sweet_train_1045,Citronellyl anthranilate,CC(CCC=C(C)C)CCOC(=O)c1ccccc1N,1
+Sweet_train_1046,dihydrocoumarin,O=C1CCc2c(O1)cccc2,1
+Sweet_train_1047,(+)-Fenchone,O=C1[C@@]2(C)CC[C@@H](C1(C)C)C2,1
+Sweet_train_1048,Fagomine,OC[C@H]1NCC[C@H]([C@@H]1O)O,1
+Sweet_train_1049,L-asparagine,NC(=O)C[C@@H](C(=O)O)N,1
+Sweet_train_1050,methional diethyl acetal,CSCCC(OCC)OCC,1
+Sweet_train_1051,ETHYL OCTANOATE,CCCCCCCC(=O)OCC,1
+Sweet_train_1052,(E)-2-Decenoic acid,CCCCCCC/C=C/C(=O)O,1
+Sweet_train_1053,Crotonic Acid Isobutyl Ester,C/C=C/C(=O)OCC(C)C,1
+Sweet_train_1054,Hexyl 2-butenoate,CCCCCCOC(=O)/C=C/C,1
+Sweet_train_1055,2-Methylpent-2-enal,CC(=CCC)C=O,1
+Sweet_train_1056,SCHEMBL2524292,CCC(=O)NCC(COc1cccc2c1C(=NS(=O)(=O)N2)N)(C)C,1
+Sweet_train_1057,14576-08-0,COC(C1CCC(=CC1)C)(C)C,1
+Sweet_train_1058,"2,6-DIMETHYLPHENOL",Cc1cccc(c1O)C,1
+Sweet_train_1059,"1,3-Dimethylbutyl acetate",CC(CC(OC(=O)C)C)C,1
+Sweet_train_1060,Diacetyl trimer,CC(=O)C1(C)CC2(C(O1)(C)OC(O2)(C)C(=O)C)O,1
+Sweet_train_1061,3184-13-2,N[C@H](C(=O)O)CCCN.Cl,1
+Sweet_train_1062,Ethyl 3-phenylprop-2-enoate,CCOC(=O)C=Cc1ccccc1,1
+Sweet_train_1063,5-Hydroxy-8-undecenoic acid delta-lactone,CC/C=C\CCC1CCCC(=O)O1,1
+Sweet_train_1064,"3-Acetyl-2,5-dimethylthiophene",Cc1sc(c(c1)C(=O)C)C,1
+Sweet_train_1065,Linalyl cinnamate,C=CC(OC(=O)/C=C/c1ccccc1)(CCC=C(C)C)C,1
+Sweet_train_1066,Allyl cyclohexylacetate,C=CCOC(=O)CC1CCCCC1,1
+Sweet_train_1067,eugenol,C=CCc1ccc(c(c1)OC)O,1
+Sweet_train_1068,36267-74-0,Cc1ncc2c(n1)COC2,1
+Sweet_train_1069,Isoeugenyl acetate,CC=Cc1ccc(c(c1)OC)OC(=O)C,1
+Sweet_train_1070,Phenethyl tiglate,C/C=C(/C(=O)OCCc1ccccc1)\C,1
+Sweet_train_1071,"3,4-DIMETHYLPHENOL",Oc1ccc(c(c1)C)C,1
+Sweet_train_1072,Ethyl trans-3-hexenoate,CCC=CCC(=O)OCC,1
+Sweet_train_1073,Hexyl benzoate,CCCCCCOC(=O)c1ccccc1,1
+Sweet_train_1074,2-Pyrazinylmethanol,OCc1cnccn1,1
+Sweet_train_1075,"2-Hexen-1-ol, (2Z)-",CCCC=CCO,1
+Sweet_train_1076,Isobutyl acetoacetate,CC(COC(=O)CC(=O)C)C,1
+Sweet_train_1077,Menthyl isovalerate,CC1CCC(C(C1)OC(=O)CC(C)C)C(C)C,1
+Sweet_train_1078,2-ACETYLPYRROLE,CC(=O)c1ccc[nH]1,1
+Sweet_train_1079,L-threonine,C[C@H]([C@@H](C(=O)O)N)O,1
+Sweet_train_1080,methyl hex-2-enoate,CCCC=CC(=O)OC,1
+Sweet_train_1081,Methyl 3-nonenoate,CCCCC/C=C/CC(=O)OC,1
+Sweet_train_1082,Ferrouslactate trihydrate,OC(=O)C(O)C.OC(=O)C(O)C.[Fe],1
+Sweet_train_1083,3-(4-methoxyphenyl)prop-2-enal,COc1ccc(cc1)C=CC=O,1
+Sweet_train_1084,1-(2-hydroxy-4-isobutoxyphenyl)-3-(2-pyridyl)propan-1-one,CC(COc1ccc(c(c1)O)C(=O)CCc1ccccn1)C,1
+Sweet_train_1085,"hepta-2,4-dienal",CCC=CC=CC=O,1
+Sweet_train_1086,2-Hexyl-4-acetoxytetrahydrofuran,CCCCCCC1OCC(C1)OC(=O)C,1
+Sweet_train_1087,trans-2-Hexenyl acetate,CCC/C=C/COC(=O)C,1
+Sweet_train_1088,AMMONIUM ISOVALERATE,CC(CC(=O)O)C.N,1
+Sweet_train_1089,Amyl cinnamate,CCCCCOC(=O)/C=C\c1ccccc1,1
+Sweet_train_1090,cis-3-Hexenyl salicylate,CC/C=C\CCOC(=O)c1ccccc1O,1
+Sweet_train_1091,trans-2-Octenal,CCCCC/C=C/C=O,1
+Sweet_train_1092,"2,4,6-Triisobutyl-1,3,5-trioxane",CC(CC1OC(CC(C)C)OC(O1)CC(C)C)C,1
+Sweet_train_1093,1-(Methylthio)-2-butanone,CSCC(=O)CC,1
+Sweet_train_1094,"1,3-DITHIOLANE",C1SCCS1,1
+Sweet_train_1095,phenylpyruvic acid,O=C(C(=O)O)Cc1ccccc1,1
+Sweet_train_1096,Isobutyl angelate,C/C=C(\C(=O)OCC(C)C)/C,1
+Sweet_train_1097,1-(2-hydroxy-4-methoxyphenyl)-3-(pyridin-2-yl)propan-1-one,COc1ccc(c(c1)O)C(=O)CCc1ccccn1,1
+Sweet_train_1098,cis-rose oxide,C[C@@H]1CCO[C@@H](C1)C=C(C)C,1
+Sweet_train_1099,103-56-0,CCC(=O)OCC=Cc1ccccc1,1
+Sweet_train_1100,2-Acetylbenzothiophene,CC(=O)c1cc2c(s1)cccc2,1
+Sweet_train_1101,Cuminyl acetaldehyde,O=CCCc1ccc(cc1)C(C)C,1
+Sweet_train_1102,ISOVALERIC ACID,CC(CC(=O)O)C,1
+Sweet_train_1103,Epsilon-decalactone,CCCCC1CCCCC(=O)O1,1
+Sweet_train_1104,7774-79-0,CC(=O)CCc1ccc(cc1)C,1
+Sweet_train_1105,Isoamyl 4-(2-furan)butyrate,CC(CCOC(=O)CCCc1ccco1)C,1
+Sweet_train_1106,2-Phenylethyl propionate,CCC(=O)OCCc1ccccc1,1
+Sweet_train_1107,"4-Methyl-2-(1-methyl-1-butenyl)-1,3-dioxolane",CCC=C(C1OCC(O1)C)C,1
+Sweet_train_1108,Isoeugenol phenylacetate,C/C=C\c1ccc(c(c1)OC)OC(=O)Cc1ccccc1,1
+Sweet_train_1109,4-Oxoisophorone,O=C1C=C(C)C(=O)C(C1)(C)C,1
+Sweet_train_1110,trans-2-Hexenoic acid,CCC/C=C/C(=O)O,1
+Sweet_train_1111,Isobutyl valerate,CCCCC(=O)OCC(C)C,1
+Sweet_train_1112,Linalyl octanoate,CCCCCCCC(=O)OC(CCC=C(C)C)(C=C)C,1
+Sweet_train_1113,94-86-0,CCOc1ccc(cc1O)C=CC,1
+Sweet_train_1114,103-61-7,CCCC(=O)OCC=Cc1ccccc1,1
+Sweet_train_1115,Methyl sorbate,C/C=C/C=C/C(=O)OC,1
+Sweet_train_1116,6-O-alpha-D-Glucopyranosyl-D-fructose,OCC(=O)[C@H]([C@@H]([C@@H](CO[C@H]1O[C@H](CO)[C@H]([C@@H]([C@H]1O)O)O)O)O)O,1
+Sweet_train_1117,3-Methylbutyl cinnamate,CC(CCOC(=O)C=Cc1ccccc1)C,1
+Sweet_train_1118,cis-4-Hepten-1-ol,OCCC/C=C\CC,1
+Sweet_train_1119,"6-Methyl-3,5-heptadienone-2",CC(=CC=CC(=O)C)C,1
+Sweet_train_1120,Methyl propanesulfinate,CCCS(=O)OC,1
+Sweet_train_1121,Dehydrodivanillin,COc1cc(C=O)cc(c1O)c1cc(C=O)cc(c1O)OC,1
+Sweet_train_1122,Propyl phenylacetate,CCCOC(=O)Cc1ccccc1,1
+Sweet_train_1123,2-Ethylhexan-1-ol,CCCCC(CO)CC,1
+Sweet_train_1124,4-Penten-1-yl acetate,C=CCCCOC(=O)C,1
+Sweet_train_1125,2-methylpropyl but-2-enoate,CC=CC(=O)OCC(C)C,1
+Sweet_train_1126,Vanillin isobutyrate,COc1cc(C=O)ccc1OC(=O)C(C)C,1
+Sweet_train_1127,Methyl 3-acetoxyhexanoate,CCCC(CC(=O)OC)OC(=O)C,1
+Sweet_train_1128,"1,3-Dioxolane, 2-[(1Z)-2-phenylethenyl]-",C1COC(O1)/C=C\c1ccccc1,1
+Sweet_train_1129,"2,3-HEPTANEDIONE",CCCCC(=O)C(=O)C,1
+Sweet_train_1130,3-methylthiopropanol,CSCCCO,1
+Sweet_train_1131,"Phenol, 2-methoxy-4-(1-methylethenyl)-",COc1cc(ccc1O)C(=C)C,1
+Sweet_train_1132,4-Methyl-1-phenylpentan-2-one,CC(CC(=O)Cc1ccccc1)C,1
+Sweet_train_1133,Hexyl lactate,CCCCCCOC(=O)C(O)C,1
+Sweet_train_1134,Benzyl phenylacetate,O=C(Cc1ccccc1)OCc1ccccc1,1
+Sweet_train_1135,AC1L2AGZ,CCC(=O)OC1CC2(C(C1CC2)(C)C)C,1
+Sweet_train_1136,"2-ETHYL-3,5-DIMETHYLPYRAZINE",CCc1ncc(nc1C)C,1
+Sweet_train_1137,1-Phenyl-2-propanol,CC(Cc1ccccc1)O,1
+Sweet_train_1138,Methyl 3-hydroxyhexanoate,CCCC(CC(=O)OC)O,1
+Sweet_train_1139,"2,6-DIMETHYLNAPHTHALENE",Cc1ccc2c(c1)ccc(c2)C,1
+Sweet_train_1140,"7,3'-Dihydroxy-4'-methoxyflavan",COc1ccc(cc1O)C1CCc2c(O1)cc(cc2)O,1
+Sweet_train_1141,"2-Methoxy-4-(4-methyl-1,3-dioxolan-2-yl)phenol",COc1cc(ccc1O)C1OCC(O1)C,1
+Sweet_train_1142,"4-amino-5,6-dimethylthieno[2,3-d]pyrimidin-2(1H)-one",O=c1[nH]c(N)c2c(n1)sc(c2C)C,1
+Sweet_train_1143,levodopa,OC(=O)[C@H](Cc1ccc(c(c1)O)O)N,1
+Sweet_train_1144,41496-43-9,O=CC(Cc1ccc(cc1)C)C,1
+Sweet_train_1145,Citronellyl phenylacetate,CC(CCC=C(C)C)CCOC(=O)Cc1ccccc1,1
+Sweet_train_1146,AC1OE1YM,CC(=O)OC1=C(C)O[C@H](C1=O)C,1
+Sweet_train_1147,1033366-59-4,O=c1[nH]c(N)c2c(n1)sc(c2C)C.Cl,1
+Sweet_train_1148,"3,7-Dimethyloctane-1,7-diol",OCCC(CCCC(O)(C)C)C,1
+Sweet_train_1149,Ethyl melilotate,CCOC(=O)CCc1ccccc1O,1
+Sweet_train_1150,Lepidine,Cc1ccnc2c1cccc2,1
+Sweet_train_1151,(-)-Carvone,CC(=C)[C@@H]1CC=C(C(=O)C1)C,1
+Sweet_train_1152,2-Benzylideneoctanal,CCCCCCC(=Cc1ccccc1)C=O,1
+Sweet_train_1153,Amyl formate,CCCCCOC=O,1
+Sweet_train_1154,1-phenylhexan-2-ol,CCCCC(Cc1ccccc1)O,1
+Sweet_train_1155,1617-23-8,CCOC(=O)C(C=CC)C,1
+Sweet_train_1156,Oct-2-en-1-ol,CCCCCC=CCO,1
+Sweet_train_1157,DIETHYLENE GLYCOL,OCCOCCO,1
+Sweet_train_1158,.alpha.-Damascone,C=CCC(=O)C1C(=CCCC1(C)C)C,1
+Sweet_train_1159,Octahydrocoumarin,O=C1CCC2C(O1)CCCC2,1
+Sweet_train_1160,(Z)-1-Methoxyhex-3-ene,COCC/C=C\CC,1
+Sweet_train_1161,3615-41-6,O=C[C@@H]([C@@H]([C@H]([C@@H](O)C)O)O)O,1
+Sweet_train_1162,4-Methyl-2-phenyl-2-pentenal,O=C/C(=C\C(C)C)/c1ccccc1,1
+Sweet_train_1163,CARVYL ACETATE,CC(=O)OC1CC(CC=C1C)C(=C)C,1
+Sweet_train_1164,(2Z)-2-ethylidenehexanal,CCCC/C(=C/C)/C=O,1
+Sweet_train_1165,27538-09-6,CCC1=C(O)C(=O)C(O1)C,1
+Sweet_train_1166,Furfural acetone,CC(=O)C=Cc1ccco1,1
+Sweet_train_1167,"3-Buten-2-ol, 4-phenyl-, (3Z)-",CC(/C=C\c1ccccc1)O,1
+Sweet_train_1168,211241-68-8,CC(C=CC1C(=CCCC1(C)C)C)O,1
+Sweet_train_1169,AC1NURGS,C[C@H](C(=O)NC(=O)[C@H](CC(=O)O)N)NC1C(C)(C)SC1(C)C.C[C@H](C(=O)NC(=O)[C@H](CC(=O)O)N)NC1C(C)(C)SC1(C)C.O.O.O.O.O,1
+Sweet_train_1170,2-Acetylfuran,CC(=O)c1ccco1,1
+Sweet_train_1171,ALPHA-METHYLCINNAMALDEHYDE,O=CC(=Cc1ccccc1)C,1
+Sweet_train_1172,"4,7-dimethylocta-1,6-dien-3-yl 3-methylbutanoate",C=CC(C(CC=C(C)C)C)OC(=O)CC(C)C,1
+Sweet_train_1173,Methyl 3-nonenoate,CCCCCC=CCC(=O)OC,1
+Sweet_train_1174,ISOPROPYL OCTANOATE,CCCCCCCC(=O)OC(C)C,1
+Sweet_train_1175,2-Methylallyl butyrate,CCCC(=O)OCC(=C)C,1
+Sweet_train_1176,Isopropyl phenylacetate,CC(OC(=O)Cc1ccccc1)C,1
+Sweet_train_1177,Butyl propionate,CCCCOC(=O)CC,1
+Sweet_train_1178,trans-2-Octen-1-Ol,CCCCC/C=C/CO,1
+Sweet_train_1179,L-proline,OC(=O)[C@@H]1CCCN1,1
+Sweet_train_1180,decyl methanesulfinate,CCCCCCCCCCOS(=O)C,1
+Sweet_train_1181,1504-74-1,O=CC=Cc1ccccc1OC,1
+Sweet_train_1182,2-Acetyl-3-methylthiophene,CC(=O)c1sccc1C,1
+Sweet_train_1183,Phenethyl 2-methylbutyrate,CCC(C(=O)OCCc1ccccc1)C,1
+Sweet_train_1184,34451-19-9,CCCCOC(=O)[C@@H](O)C,1
+Sweet_train_1185,Amyl acetate,CCCCCOC(=O)C,1
+Sweet_train_1186,Linaloyl oxide,C=CC1(C)CCCC(O1)(C)C,1
+Sweet_train_1187,"3-Acetyl-2,4-dimethylpyrrole",CC(=O)c1c(C)c[nH]c1C,1
+Sweet_train_1188,104-27-8,CCC(=O)/C=C/c1ccc(cc1)OC,1
+Sweet_train_1189,3-phenylprop-2-en-1-yl acetate,CC(=O)OCC=Cc1ccccc1,1
+Sweet_train_1190,PERILLYL ALCOHOL,OCC1=CCC(CC1)C(=C)C,1
+Sweet_train_1191,ALPHA-METHYLCINNAMALDEHYDE,O=C/C(=C/c1ccccc1)/C,1
+Sweet_train_1192,Allyl decanoate,CCCCCCCCCC(=O)OCC=C,1
+Sweet_train_1193,"3-Octanol, 3,6-dimethyl-",CCC(CCC(CC)(O)C)C,1
+Sweet_train_1194,2-Acetyl-5-methylthiophene,Cc1ccc(s1)C(=O)C,1
+Sweet_train_1195,Zapoterin,O=C1C=C[C@]2([C@H](C(O1)(C)C)CC(=O)[C@@]1([C@@H]2[C@@H](O)C[C@@]2([C@]31O[C@@H]3C(=O)O[C@H]2c1ccoc1)C)C)C,0
+Sweet_train_1196,Picrasin C,CO[C@H]1[C@H](C)[C@@H]2CC(=O)O[C@H]3[C@@]2([C@H]([C@@H]1OC(=O)C)[C@]1(C)[C@@H](C3)[C@H](C)C[C@@H](C1=O)O)C,0
+Sweet_train_1197,Obacunone,O=C1C=C[C@]2([C@H](C(O1)(C)C)CC(=O)[C@@]1([C@@H]2CC[C@@]2([C@]31O[C@@H]3C(=O)O[C@H]2c1ccoc1)C)C)C,0
+Sweet_train_1198,Nigakihemiacetal A,COC1=C[C@@H](C)[C@H]2[C@@](C1=O)(C)[C@H]1[C@H](O)[C@@H](OC)[C@@]([C@H]3[C@@]1([C@@H](C2)O[C@@H](C3)O)C)(C)O,0
+Sweet_train_1199,Neoquassin,COC1=C[C@@H](C)[C@H]2[C@@](C1=O)(C)[C@H]1C(=O)C(=C([C@H]3[C@@]1([C@@H](C2)O[C@@H](C3)O)C)C)OC,0
+Sweet_train_1200,Ichangin,O=C1OC[C@]2([C@H](C1)O)[C@@H](CC(=O)[C@@]1([C@@H]2CC[C@@]2([C@]31O[C@@H]3C(=O)O[C@H]2c1cocc1)C)C)C(O)(C)C,0
+Sweet_train_1201,Glaucarubinone,CC[C@@](C(=O)O[C@H]1C(=O)O[C@H]2[C@]34[C@@H]1[C@@H](C)[C@@H](O)[C@@]([C@@H]4[C@@]1([C@@H](C2)C(=CC(=O)[C@H]1O)C)C)(OC3)O)(O)C,0
+Sweet_train_1202,Glaucarubin,CC[C@@](C(=O)O[C@H]1C(=O)O[C@H]2[C@]34[C@@H]1[C@@H](C)[C@@H](O)[C@@]([C@@H]4[C@@]1([C@@H](C2)C(=C[C@@H]([C@H]1O)O)C)C)(OC3)O)(O)C,0
+Sweet_train_1203,Eurycomalactone,O=C1C=C(C)[C@H]2[C@@]([C@@H]1O)(C)[C@H]1[C@@H](O)[C@@H]3OC(=O)[C@H]([C@@]1(C(=O)C2)C)[C@H]3C,0
+Sweet_train_1204,Chaparrolide,O=C1O[C@@H]2C[C@H]3[C@H](C)C[C@@H]([C@H]([C@@]3([C@@H]3[C@@]2([C@@H](C1)[C@@H](C)[C@@H](C3=O)O)C)C)O)O,0
+Sweet_train_1205,Ailanthone,O=C1O[C@@H]2C[C@H]3C(=CC(=O)[C@H]([C@@]3([C@@H]3[C@@]42[C@@H](C1)C(=C)[C@H]([C@@]3(OC4)O)O)C)O)C,0
+Sweet_train_1206,Cucurbitacin S,O=C1C[C@H](O[C@H]2[C@H]([C@@H]1C)[C@@]1(C)CC(=O)[C@@]3([C@H]([C@@]1(C2)C)CC=C1[C@H]3C=C(O)C(=O)C1(C)C)C)C(O)(C)C,0
+Sweet_train_1207,Cucurbitacin L,OC1=C[C@@H]2C(=CC[C@@H]3[C@@]2(C)C(=O)C[C@]2([C@@]3(C)C[C@H]([C@@H]2[C@](C(=O)CCC(O)(C)C)(O)C)O)C)C(C1=O)(C)C,0
+Sweet_train_1208,Cucurbitacin H,O[C@H]1C[C@@H]2C(=CC[C@@H]3[C@@]2(C)C(=O)C[C@]2([C@@]3(C)C[C@H]([C@@H]2[C@](C(=O)C[C@@H](C(O)(C)C)O)(O)C)O)C)C(C1=O)(C)C,0
+Sweet_train_1209,Cucurbitacin F,O[C@H]1C[C@@H]2C(=CC[C@@H]3[C@@]2(C)C(=O)C[C@]2([C@@]3(C)C[C@H]([C@@H]2[C@](C(=O)/C=C/C(O)(C)C)(O)C)O)C)C([C@@H]1O)(C)C,0
+Sweet_train_1210,Cucurbitacin C,OC[C@]12C(=O)C[C@]3([C@@]([C@@H]2CC=C2[C@H]1CC[C@@H](C2(C)C)O)(C)C[C@H]([C@@H]3[C@](C(=O)/C=C/C(OC(=O)C)(C)C)(O)C)O)C,0
+Sweet_train_1211,Cucurbitacin A,OC[C@]12C(=O)C[C@]3([C@@]([C@@H]2CC=C2[C@H]1C[C@H](O)C(=O)C2(C)C)(C)C[C@H]([C@@H]3[C@](C(=O)/C=C/C(OC(=O)C)(C)C)(O)C)O)C,0
+Sweet_train_1212,Scillaren A,OC[C@H]1O[C@@H](O[C@H]2[C@H](C)O[C@H]([C@@H]([C@@H]2O)O)O[C@H]2CC[C@]3(C(=C2)CC[C@@H]2[C@@H]3CC[C@]3([C@]2(O)CC[C@@H]3c2ccc(=O)oc2)C)C)[C@@H]([C@H]([C@@H]1O)O)O,0
+Sweet_train_1213,Officinalisnin 1,OC[C@H]1O[C@@H](O[C@H]2CC[C@]3([C@@H](C2)CC[C@@H]2[C@@H]3CC[C@]3([C@H]2C[C@H]2[C@@H]3[C@H](C)[C@@](O2)(O)CC[C@H](CO[C@@H]2O[C@H](CO)[C@H]([C@@H]([C@H]2O)O)O)C)C)C)[C@@H]([C@H]([C@@H]1O)O)O[C@@H]1O[C@H](CO)[C@H]([C@@H]([C@H]1O)O)O,0
+Sweet_train_1214,Helianthoside A,O[C@H]1[C@@H](O[C@@H]([C@H]([C@@H]1O)O[C@@H]1O[C@@H](C)[C@@H]([C@H]([C@H]1O)O[C@@H]1O[C@@H](C)[C@@H]([C@H]([C@H]1O)O)O)O)CO[C@@H]1OC[C@H]([C@@H]([C@H]1O)O)O)O[C@H]1CC[C@]2([C@H](C1(C)C)CC[C@@]1([C@@H]2CC=C2[C@@]1(C)C[C@H]([C@@]1([C@H]2CC(C)(C)CC1)C(=O)[O-])O)C)C,0
+Sweet_train_1215,Palmarin,O=C1O[C@H](C[C@@]2([C@@H]1CC[C@@]1([C@H]2[C@@H]2OC(=O)[C@@]1(O)[C@@H]1[C@H]2O1)C)C)c1cocc1,0
+Sweet_train_1216,Mascaroside,OC[C@H]1O[C@@H](OC[C@]2(O)[C@@H]3C[C@@H]([C@@H]4[C@]([C@H]2O)(C3)CC[C@H]2[C@@]4(C)CC(=O)c3c2cco3)O)[C@@H]([C@H]([C@@H]1O)O)O,0
+Sweet_train_1217,Marrubiin,C[C@@H]1C[C@H]2OC(=O)[C@@]3([C@H]2[C@]([C@@]1(O)CCc1cocc1)(C)CCC3)C,0
+Sweet_train_1218,Ginkgolide A,O=C1O[C@@H]2[C@@]([C@@H]1C)(O)[C@@]13[C@]4(C2)[C@H](OC3=O)C[C@H]([C@@]24[C@H](O1)OC(=O)[C@@H]2O)C(C)(C)C,0
+Sweet_train_1219,Enmein,O[C@@H]1OC[C@]23[C@H]1C(C)(C)[C@H](C[C@@H]2OC(=O)[C@]12[C@H]3CC[C@H](C1)C(=C)C2=O)O,0
+Sweet_train_1220,Columbin,O=C1O[C@@H](C[C@@]2([C@H]1CC[C@@]1([C@H]2[C@@H]2C=C[C@@]1(O)C(=O)O2)C)C)c1cocc1,0
+Sweet_train_1221,Chasmanthin,O=C1O[C@H](C[C@@]2([C@H]1CC[C@@]1([C@H]2[C@@H]2OC(=O)[C@@]1(O)[C@@H]1[C@H]2O1)C)C)c1cocc1,0
+Sweet_train_1222,Caryoptin,CC(=O)OC[C@@]12[C@@H](OC(=O)C)C[C@H]([C@]([C@H]1CC[C@H]([C@@]12CO1)OC(=O)C)(C)[C@H]1O[C@H]2[C@@H](C1)C=CO2)C,0
+Sweet_train_1223,6-Acetylpicropolin,CC(=O)OC[C@@]12[C@@H](OC(=O)C)C(=O)[C@H]([C@@]3([C@H]1CCC[C@@]12CO1)C[C@H](OC3=O)c1cocc1)C,0
+Sweet_train_1224,Lactupicrin,OCC1=CC(=O)C2=C(C)C[C@@H]([C@@H]3[C@@H]([C@@H]12)OC(=O)C3=C)OC(=O)Cc1ccc(cc1)O,0
+Sweet_train_1225,Lactucin,OCC1=CC(=O)C2=C(C)C[C@@H]([C@@H]3[C@@H]([C@@H]12)OC(=O)C3=C)O,0
+Sweet_train_1226,8-Deoxylactucin,OCC1=CC(=O)C2=C(C)CC[C@@H]3[C@@H]([C@@H]12)OC(=O)C3=C,0
+Sweet_train_1227,Cnicin,OC/C/1=C\[C@H]2OC(=O)C(=C)[C@@H]2[C@H](C/C(=C/CC1)/C)OC(=O)C(=C)[C@@H](CO)O,0
+Sweet_train_1228,Lagonin,OC[C@H]1O[C@@H](O[C@@H]2OC=C([C@@H]3[C@H]2[C@@H](C)[C@H](C3)O)C(=O)OC)[C@@H]([C@H]([C@@H]1O)O)O,0
+Sweet_train_1229,Gentiopicrin,C=C[C@H]1[C@@H](OC=C2C1=CCOC2=O)O[C@@H]1O[C@H](CO)[C@H]([C@@H]([C@H]1O)O)O,0
+Sweet_train_1230,Amarogentin,C=C[C@H]1[C@@H](OC=C2[C@H]1CCOC2=O)O[C@@H]1O[C@H](COC(=O)C)[C@H]([C@@H]([C@H]1OC(=O)c1c(OC(=O)C)cc(cc1c1cccc(c1)OC(=O)C)OC(=O)C)OC(=O)C)OC(=O)C,0
+Sweet_train_1231,Rhododendrin,OC[C@H]1O[C@@H](O[C@@H](CCc2ccc(cc2)O)C)[C@@H]([C@H]([C@@H]1O)O)O,0
+Sweet_train_1232,Tricyclodehydroisohumulone,CC(CC(=O)C1=C([O-])[C@]23[C@](C1=O)(O)C(=O)C[C@@H]3C([C@H](C2)C(=C)C)(C)C)C,0
+Sweet_train_1233,Lupulone,CC(=CC[C@H]1C(=O)[C@H](C(=O)CC(C)C)C(=O)C(C1=O)(CC=C(C)C)CC=C(C)C)C,0
+Sweet_train_1234,Phyllanthin,COC[C@H]([C@H](Cc1ccc(c(c1)OC)OC)COC)Cc1ccc(c(c1)OC)OC,0
+Sweet_train_1235,Poncirin,OC[C@H]1O[C@@H](Oc2cc3O[C@@H](CC(=O)c3c(c2)O)c2ccc(cc2)OC)[C@@H]([C@H]([C@@H]1O)O)O[C@@H]1O[C@@H](C)[C@@H]([C@H]([C@H]1O)O)O,0
+Sweet_train_1236,Phloridzin,OC[C@H]1O[C@@H](Oc2cc(O)cc(c2C(=O)CCc2ccc(cc2)O)O)[C@@H]([C@H]([C@@H]1O)O)O,0
+Sweet_train_1237,Neohesperidin,OC[C@H]1O[C@@H](Oc2cc3O[C@@H](CC(=O)c3c(c2)O)c2ccc(c(c2)O)OC)[C@@H]([C@H]([C@@H]1O)O)O[C@@H]1O[C@@H](C)[C@@H]([C@H]([C@H]1O)O)O,0
+Sweet_train_1238,Neoeriocitrin,OC[C@H]1O[C@@H](Oc2cc(O)c3c(c2)O[C@@H](CC3=O)c2ccc(c(c2)O)O)[C@@H]([C@H]([C@@H]1O)O)O[C@@H]1O[C@@H](C)[C@@H]([C@H]([C@H]1O)O)O,0
+Sweet_train_1239,Naringin,OC[C@H]1O[C@@H](Oc2cc(O)c3c(c2)O[C@@H](CC3=O)c2ccc(cc2)O)[C@@H]([C@H]([C@@H]1O)O)O[C@@H]1O[C@@H](C)[C@@H]([C@H]([C@H]1O)O)O,0
+Sweet_train_1240,Quinine,C=C[C@H]1C[N@@H+]2CC[C@H]1C[C@H]2[C@@H](c1ccnc2c1cc(OC)cc2)O,0
+Sweet_train_1241,Cusparine,COc1cc(CCc2ccc3c(c2)OCO3)[nH+]c2c1cccc2,0
+Sweet_train_1242,Progoitrin,C=C[C@@H](C/C(=N/OS(=O)(=O)[O-])/S[C@@H]1O[C@H](CO)[C@H]([C@@H]([C@H]1O)O)O)O,0
+Sweet_train_1243,Sarmentosin,OC[C@H]1O[C@@H](OC/C=C(\C#N)/CO)[C@@H]([C@H]([C@@H]1O)O)O,0
+Sweet_train_1244,Amygdalin,OC[C@H]1O[C@@H](OC[C@H]2O[C@@H](O[C@H](c3ccccc3)C#N)[C@@H]([C@H]([C@@H]2O)O)O)[C@@H]([C@H]([C@@H]1O)O)O,0
+Sweet_train_1245,Gentiobiose,OC[C@H]1O[C@@H](OC[C@H]2O[C@@H](O)[C@@H]([C@H]([C@@H]2O)O)O)[C@@H]([C@H]([C@@H]1O)O)O,0
+Sweet_train_1246,stevioside,OC[C@@H]1O[C@@H](O[C@]23CC[C@H]4[C@](C2)(CC3=C)CC[C@H]2[C@]4(C)CCC[C@@]2(C)C(=O)O[C@@H]2O[C@@H](CO)[C@H]([C@@H]([C@@H]2O)O)O)[C@H]([C@H]([C@@H]1O)O)O[C@@H]1O[C@@H](CO)[C@H]([C@@H]([C@@H]1O)O)O,0
+Sweet_train_1247,Lidocaine HCl,CC[NH+](CC(=O)Nc1c(C)cccc1C)CC,0
+Sweet_train_1248,Donepezil,COc1cc2c(cc1OC)C[C@@H](C2=O)C[C@@H]1CC[N@H+](CC1)Cc1ccccc1,0
+Sweet_train_1249,DIAZEPAM,Clc1ccc2c(c1)C(=NCC(=O)N2C)c1ccccc1,0
+Sweet_train_1250,S praziquantel,O=C(N1CC(=O)N2[C@H](C1)c1ccccc1CC2)C1CCCCC1,0
+Sweet_train_1251,PGG,O=C(c1cc(O)c(c(c1)O)O)O[C@@H]1O[C@@H](COC(=O)c2cc(O)c(c(c2)O)O)[C@@H]([C@@H]([C@@H]1OC(=O)c1cc(O)c(c(c1)O)O)OC(=O)c1cc(O)c(c(c1)O)O)OC(=O)c1cc(O)c(c(c1)O)O,0
+Sweet_train_1252,procyanidin B3,Oc1cc(O)c2c(c1)O[C@H]([C@H]([C@@H]2c1c(O)cc(c2c1O[C@H]([C@H](C2)O)c1ccc(c(c1)O)O)O)O)c1ccc(c(c1)O)O,0
+Sweet_train_1253,procyanidin  C2,Oc1cc(O)c2c(c1)O[C@H]([C@H]([C@@H]2c1c(O)cc(c2c1O[C@@H](c1ccc(c(c1)O)O)[C@H]([C@H]2c1c(O)cc(c2c1O[C@H]([C@H](C2)O)c1ccc(c(c1)O)O)O)O)[O-])O)c1ccc(c(c1)O)O,0
+Sweet_train_1254,Trp-Pro,[O-]C(=O)[C@@H]1CCCN1C(=O)[C@H](Cc1c[nH]c2c1cccc2)[NH3+],0
+Sweet_train_1255,Trp-Pro,[O-]C(=O)[C@@H]1CCCN1C(=O)[C@H](Cc1c[nH]c2c1cccc2)N,0
+Sweet_train_1256,Trp-Trp-Trp,O=C([C@H](Cc1c[nH]c2c1cccc2)NC(=O)[C@H](Cc1c[nH]c2c1cccc2)[NH3+])N[C@H](C(=O)[O-])Cc1c[nH]c2c1cccc2,0
+Sweet_train_1257,trans-pseudoisoeugenol 2-methyl butyrate,C/C=C/c1cc(OC)ccc1OC(=O)[C@H](CC)C,0
+Sweet_train_1258,Calcium lactate,[O-]C(=O)[C@@H](O)C,0
+Sweet_train_1259,caffeic acid ethyl ester,CCOC(=O)/C=C/c1ccc(c(c1)O[Si](C)(C)C)O[Si](C)(C)C,0
+Sweet_train_1260,procyanidin B1,Oc1cc(O)c2c(c1)O[C@H]([C@H]([C@@H]2c1c(O)cc(c2c1O[C@H]([C@H](C2)OC(=O)c1cc(O)c(c(c1)O)O)c1ccc(c(c1)O)O)O)O)c1ccc(c(c1)O)O,0
+Sweet_train_1261,gallic acid ethyl ester,CCOC(=O)c1cc(O)c(c(c1)O)O,0
+Sweet_train_1262,p-coumaric acid ethyl ester,CCOC(=O)/C=C/c1ccc(cc1)O,0
+Sweet_train_1263,vanillic acid ethyl ester,CCOC(=O)c1ccc(c(c1)OC)O,0
+Sweet_train_1264,ferulic acid ethyl ester,CCOC(=O)/C=C/c1ccc(c(c1)OC)O,0
+Sweet_train_1265,protocatechuic acid ethyl ester,CCOC(=O)c1ccc(c(c1)O)O,0
+Sweet_train_1266,syringic acid ethyl ester,CCOC(=O)c1cc(OC)c(c(c1)OC)O,0
+Sweet_train_1267,,[NH3+][C@H](C(=O)[O-])C[C@H](C(=O)[O-])Cc1ccc(cc1)Cl,0
+Sweet_train_1268,,[O-]C(=O)[C@H](C[C@@H](C(=O)[O-])[NH3+])Cc1c[nH]c2c1cccc2,0
+Sweet_train_1269,,[O-]C(=O)[C@@H](C[C@@H](C(=O)[O-])[NH3+])Cc1c[nH]c2c1cccc2,0
+Sweet_train_1270,,[O-]C(=O)[C@H](Cc1c[nH]c2c1cccc2)NC(=O)c1ccc(cc1)[N+](=O)[O-],0
+Sweet_train_1271,,[O-]C(=O)[C@@H](Cc1c[nH]c2c1cccc2)NC(=O)c1ccc(cc1)[N+](=O)[O-],0
+Sweet_train_1272,,N#Cc1ccc(cc1)C(=O)N[C@@H](C(=O)[O-])Cc1c[nH]c2c1cccc2,0
+Sweet_train_1273,,COc1cc2cc(Oc3ccc4c(c3)oc(=O)cc4)c(=O)oc2cc1OC,0
+Sweet_train_1274,,COc1cc2c(cc1OC)nc1c(c2OC)cco1,0
+Sweet_train_1275,,COc1cc2[nH+]c3occc3c(c2cc1OC)OC,0
+Sweet_train_1276,,COc1c(O)c2C(=O)[C@@H](COc2c(c1OC)O)Cc1ccc(cc1)O,0
+Sweet_train_1277,,COc1c(O)cc2c(c1O)C(=O)[C@@H](CO2)Cc1ccc(cc1)O,0
+Sweet_train_1278,,COc1cc(O)c2c(c1O)OC[C@H](C2=O)Cc1ccc(cc1)O,0
+Sweet_train_1279,,COc1cc(O)c2c(c1O)OC[C@H](C2=O)Cc1ccc(c(c1)O)O,0
+Sweet_train_1280,,COc1c2OC[C@H](C(=O)c2c(c(c1OC)O)O)Cc1ccc(c(c1)O)O,0
+Sweet_train_1281,,O=C(Nc1ccccc1C(=O)[O-])/C=C/c1ccc(cc1)O,0
+Sweet_train_1282,,COc1cc(/C=C/C(=O)Nc2ccccc2C(=O)[O-])ccc1OC,0
+Sweet_train_1283,,O=C(Nc1ccccc1C(=O)[O-])/C=C/c1cccc(c1)O,0
+Sweet_train_1284,,O=C(Nc1cccc(c1)C(=O)[O-])/C=C/c1cccc(c1)O,0
+Sweet_train_1285,Tacrine Hydrochloride,Nc1c2CCCCc2nc2c1cccc2.Cl,0
+Sweet_train_1286,Phenprobamate,NC(=O)OCCCc1ccccc1,0
+Sweet_train_1287,Cucurbitacin B,CC(=O)OC(C=CC(=O)[C@@](C1[C@H](O)C[C@@]2([C@]1(C)CC(=O)[C@@]1([C@H]2CC=C2[C@H]1C[C@H](O)C(=O)C2(C)C)C)C)(O)C)(C)C,0
+Sweet_train_1288,,O=C1c2ccc(cc2S(=O)(=O)N1C)S(=O)(=O)N,0
+Sweet_train_1289,Magnesium Chlorate Hexahydrate,[O-][Cl](=O)=O.[O-][Cl](=O)=O.[Mg+2],0
+Sweet_train_1290,Oxeladin,CCN(CCOCCOC(=O)C(c1ccccc1)(CC)CC)CC,0
+Sweet_train_1291,Methyprylon,CCC1(CC)C(=O)NCC(C1=O)C,0
+Sweet_train_1292,Chonemorphine,NC1CCC2(C(C1)CCC1C2CCC2(C1CCC2C(N(C)C)C)C)C,0
+Sweet_train_1293,Picrotoxinin,CC(=C)[C@@H]1[C@H]2OC(=O)[C@@H]1[C@]1([C@]3([C@@H]2OC(=O)[C@]23[C@@H](C1)O2)C)O,0
+Sweet_train_1294,Carnosol,O=C1O[C@H]2C[C@@H]3[C@]1(CCCC3(C)C)c1c2cc(c(c1O)O)C(C)C,0
+Sweet_train_1295,Lupinine,OC[C@@H]1CCCN2[C@@H]1CCCC2,0
+Sweet_train_1296,Methylthiouracil,Cc1cc(=O)[nH]c(=S)[nH]1,0
+Sweet_train_1297,Dehydrocholic Acid,OC(=O)CCC(C1CCC2C1(C)C(=O)CC1C2C(=O)CC2C1(C)CCC(=O)C2)C,0
+Sweet_train_1298,Pyronaridine Tetraphosphate,OP(=O)(O)O.OP(=O)(O)O.OP(=O)(O)O.OP(=O)(O)O.COc1ccc2c([nH]1)c(N=C1C=C(CN3CCCC3)C(=O)C(=C1)CN1CCCC1)c1c([nH]2)cc(cc1)Cl,0
+Sweet_train_1299,Isometheptene Mucate,OC(C(C(=O)O)O)C(C(C(=O)O)O)O.CNC(CCC=C(C)C)C,0
+Sweet_train_1300,Butabarbital Sodium salt,CCC(C1(CC)C(=O)NC(=NC1=O)[O-])C.[Na+],0
+Sweet_train_1301,Hydroxychloroquine sulfate,OS(=O)(=O)O.OCCN(CCCC(Nc1ccnc2c1ccc(c2)Cl)C)CC,0
+Sweet_train_1302,Clobutinol,CC(C(Cc1ccc(cc1)Cl)(O)C)CN(C)C.Cl,0
+Sweet_train_1303,Carisoprodol,CCCC(COC(=O)N)(COC(=O)NC(C)C)C,0
+Sweet_train_1304,Nerol,OCC=C(CCC=C(C)C)C,0
+Sweet_train_1305,Propyl 2-furanacrylate,CCCOC(=O)C=Cc1ccco1,0
+Sweet_train_1306,Andrographolide,OC[C@]1(C)[C@H](O)CC[C@@]2([C@@H]1CCC(=C)[C@H]2CC=C1[C@H](O)COC1=O)C,0
+Sweet_train_1307,EINECS 227-420-9,O=C(OC1CCN2C(C1)C1CC(C2)C2N(C1)C(=O)CCC2)C=Cc1ccccc1,0
+Sweet_train_1308,Cascarillin,O=C[C@]1(C[C@H](c2cocc2)O)[C@H](C)[C@H](OC(=O)C)C[C@@]2([C@@H]1CC[C@H]([C@]2(C)O)O)C,0
+Sweet_train_1309,Methantheline Bromide,CC[N+](CCOC(=O)C1c2ccccc2Oc2c1cccc2)(CC)C.[Br-],0
+Sweet_train_1310,Geranyl formate,O=COCC=C(CCC=C(C)C)C,0
+Sweet_train_1311,Hydrogen Peroxide,OO,0
+Sweet_train_1312,Acetosulfam,O=C1C=C(C)OS(=O)(=O)N1,0
+Sweet_train_1313,Linamarin,OCC1OC(OC(C#N)(C)C)C(C(C1O)O)O,0
+Sweet_train_1314,"L-trp, L-tryptophan",OC(=O)[C@H](Cc1c[nH]c2c1cccc2)N,0
+Sweet_train_1315,Antazoline Hydrochloride,c1ccc(cc1)CN(c1ccccc1)CC1=NCCN1.Cl,0
+Sweet_train_1316,Tetraethylammonium Hydroxide,CC[N+](CC)(CC)CC.[OH-],0
+Sweet_train_1317,Benzilic Acid,OC(=O)C(c1ccccc1)(c1ccccc1)O,0
+Sweet_train_1318,Chrysoeriol,COc1cc(ccc1O)c1cc(=O)c2c(o1)cc(cc2O)O,0
+Sweet_train_1319,Fenproporex Hydrochloride,CC(Cc1ccccc1)NCCC#N.Cl,0
+Sweet_train_1320,Pirenzapin,CN1CCN(CC1)CC(=O)n1c2ccccc2c(=O)[nH]c2c1nccc2,0
+Sweet_train_1321,Homidium Bromide,CC[n+]1c(c2ccccc2)c2cc(N)ccc2c2c1cc(N)cc2.[Br-],0
+Sweet_train_1322,Hexobarbital Sodium salt,O=C1NC(=O)C(C(=O)N1C)(C)C1=CCCCC1.[Na],0
+Sweet_train_1323,Sinensetin,COc1ccc(cc1OC)c1cc(=O)c2c(o1)cc(c(c2OC)OC)OC,0
+Sweet_train_1324,Thioacetanilide,CC(=S)Nc1ccccc1,0
+Sweet_train_1325,,CC(OC1=NS(=O)(=O)c2c1cccc2)C,0
+Sweet_train_1326,Lafutidine,O=C(CS(=O)Cc1ccco1)NCC=CCOc1nccc(c1)CN1CCCCC1,0
+Sweet_train_1327,Amarogentin,OC[C@H]1O[C@@H](O[C@@H]2OC=C3[C@H]([C@H]2C=C)CCOC3=O)[C@@H]([C@H]([C@@H]1O)O)OC(=O)c1c(O)cc(cc1c1cccc(c1)O)O,0
+Sweet_train_1328,Fluorotoluene,Cc1ccc(cc1)F,0
+Sweet_train_1329,"Cefpodoxime 1-(Isopropoxycarbonyloxy)ethyl ester, cefpodoxime proxetil",COCC1=C(C(=O)OC(OC(=O)OC(C)C)C)N2C(SC1)C(C2=O)NC(=O)C(=NOC)c1csc(n1)N,0
+Sweet_train_1330,Butein,Oc1ccc(c(c1)O)C(=O)C=Cc1ccc(c(c1)O)O,0
+Sweet_train_1331,Dimethyl Sulfoxide,CS(=O)C,0
+Sweet_train_1332,Potassium Guaiacolsulfonate,OCOc1ccccc1S(=O)(=O)[O-].[K+],0
+Sweet_train_1333,Ciprofloxacin,Fc1cc2c(cc1N1CCNCC1)n(cc(c2=O)C(=O)O)C1CC1,0
+Sweet_train_1334,Phenacetin,CCOc1ccc(cc1)NC(=O)C,0
+Sweet_train_1335,Khellin,COc1c2c(=O)cc(oc2c(c2c1cco2)OC)C,0
+Sweet_train_1336,Arbutin,OC[C@H]1O[C@@H](Oc2ccc(cc2)O)[C@@H]([C@H]([C@@H]1O)O)O,0
+Sweet_train_1337,Niflumic acid,OC(=O)c1cccnc1Nc1cccc(c1)C(F)(F)F,0
+Sweet_train_1338,Diphenidol,OC(c1ccccc1)(c1ccccc1)CCCN1CCCCC1,0
+Sweet_train_1339,Adhumulone,CCC(C(=O)C1=C(O)C(C(=O)C(C1=O)CC=C(C)C)(O)CC=C(C)C)C,0
+Sweet_train_1340,Quinine,C=C[C@H]1CN2CCC1C[C@H]2[C@@H](c1ccnc2c1cc(OC)cc2)O,0
+Sweet_train_1341,Antazoline Phosphate,c1ccc(cc1)CN(c1ccccc1)CC1=NCCN1.OP(=O)(O)O,0
+Sweet_train_1342,Deferiprone,Cn1ccc(=O)c(c1C)O,0
+Sweet_train_1343,"Epigallocatechin gallate,egcg",Oc1cc(O)c2c(c1)O[C@@H]([C@@H](C2)OC(=O)c1cc(O)c(c(c1)O)O)c1cc(O)c(c(c1)O)O,0
+Sweet_train_1344,Strontium Bromide,[Br-].[Br-].[Sr+2],0
+Sweet_train_1345,Clindamycin,CCC[C@H]1CN([C@@H](C1)C(=O)NC([C@H]1O[C@H](SC)[C@@H]([C@H]([C@H]1O)O)O)C(Cl)C)C,0
+Sweet_train_1346,Polysorbate 80,OCCOC(C1OCC(C1OCCO)OCCO)COCCOC(=O)CCCCCCCC=CCCCCCCCC,0
+Sweet_train_1347,(+)-taxifolin,Oc1cc2OC(c3ccc(c(c3)O)O)[C@H](C(=O)c2c(c1)O)O,0
+Sweet_train_1348,Sodium Phenolsulfonate Dihydrate,Oc1ccccc1S(=O)(=O)[O-].[Na+],0
+Sweet_train_1349,Dimethocaine Hydrochloride,CCN(CC(COC(=O)c1ccc(cc1)N)(C)C)CC.Cl,0
+Sweet_train_1350,Isorhamnetin,COc1cc(ccc1O)c1oc2cc(O)cc(c2c(=O)c1O)O,0
+Sweet_train_1351,Flavanone,O=C1CC(Oc2c1cccc2)c1ccccc1,0
+Sweet_train_1352,Quinovic Acid,CC1CCC2(C(C1C)C1=CCC3C(C1(CC2)C(=O)O)(C)CCC1C3(C)CCC(C1(C)C)O)C(=O)O,0
+Sweet_train_1353,Benzamide,NC(=O)c1ccccc1,0
+Sweet_train_1354,Cyclobarbital,CCC1(C2=CCCCC2)C(=O)NC(=O)NC1=O,0
+Sweet_train_1355,Cromolyn,OC(COc1cccc2c1c(=O)cc(o2)C(=O)O)COc1ccc2c(c1)c(=O)cc(o2)C(=O)O,0
+Sweet_train_1356,Tinoridine Hydrochloride,CCOC(=O)c1c(N)sc2c1CCN(C2)Cc1ccccc1.Cl,0
+Sweet_train_1357,Cetraric Acid,CCOCc1c2OC(=O)c3c(Oc2c(c(c1O)C(=O)O)C)c(C=O)c(cc3C)O,0
+Sweet_train_1358,Dimemorfan Phosphate,OP(=O)(O)O.Cc1ccc2c(c1)C13CCCCC3C(C2)N(CC1)C,0
+Sweet_train_1359,Cinnamyl formate,O=COCC=Cc1ccccc1,0
+Sweet_train_1360,Diethylbromoacetamide,CCC(C(=O)N)(CC)Br,0
+Sweet_train_1361,Suxibuzone,CCCCC1(COC(=O)CCC(=O)O)C(=O)N(N(C1=O)c1ccccc1)c1ccccc1,0
+Sweet_train_1362,Chlorhexadol,CC(CC(O)(C)C)OC(C(Cl)(Cl)Cl)O,0
+Sweet_train_1363,Phthalylsulfathiazole,O=C(c1ccccc1C(=O)O)Nc1ccc(cc1)S(=O)(=O)Nc1nccs1,0
+Sweet_train_1364,Azacyclonol Hydrochloride,OC(c1ccccc1)(c1ccccc1)C1CCNCC1.Cl,0
+Sweet_train_1365,,CC(N1C(=O)c2c(S1(=O)=O)cc(cc2)[N+](=O)[O-])C,0
+Sweet_train_1366,Propoxyphene,CCC(=O)OC(c1ccccc1)(C(CN(C)C)C)Cc1ccccc1.Cl,0
+Sweet_train_1367,Glyciteing,COc1cc2c(cc1O)occ(c2=O)c1ccc(cc1)O,0
+Sweet_train_1368,Silibinind,OC[C@H]1Oc2ccc(cc2O[C@@H]1c1ccc(c(c1)OC)O)[C@H]1Oc2cc(O)cc(c2C(=O)[C@@H]1O)O,0
+Sweet_train_1369,Promethazine,CN(C(CN1c2ccccc2Sc2c1cccc2)C)C,0
+Sweet_train_1370,Catechin,Oc1cc2O[C@H](c3ccc(c(c3)O)O)[C@H](Cc2c(c1)O)O,0
+Sweet_train_1371,Trp-phe,N[C@H](C(=O)N[C@H](C(=O)O)Cc1ccccc1)Cc1c[nH]c2c1cccc2,0
+Sweet_train_1372,7-hydroxyisoflavoneg,Oc1ccc2c(c1)occ(c2=O)c1ccccc1,0
+Sweet_train_1373,Lappaconitine,CCN1CC2(CCC(C34C1C(CC23)C1(O)CC(C2CC4C1(O)C2OC)OC)OC)OC(=O)c1ccccc1NC(=O)C,0
+Sweet_train_1374,Oxyacanthine,COc1cc2CCN(C3c2cc1OCc1c2c(CCN(C2Cc2ccc(Oc4cc(C3)ccc4O)cc2)C)cc(c1O)OC)C,0
+Sweet_train_1375,"6,7'-dimethoxyflavone",COc1cc2oc(cc(=O)c2cc1OC)c1ccccc1,0
+Sweet_train_1376,Bupropion Hydrochloride,Clc1cccc(c1)C(=O)C(NC(C)(C)C)C.Cl,0
+Sweet_train_1377,Garryine,C=C1C2CCC3C(C1O)(C2)CCC1C23CCCC1(C)C1N(C2)CCO1,0
+Sweet_train_1378,Adlupulone,CC[C@@H](C(=O)C1=C(O)C(C(=O)C(=C1O)CC=C(C)C)(CC=C(C)C)CC=C(C)C)C,0
+Sweet_train_1379,Dioxypyramidon,CN(C(=O)C(=O)N(N(C(=O)C)C)c1ccccc1)C,0
+Sweet_train_1380,Isopropyl Alcohol,CC(O)C,0
+Sweet_train_1381,Phenallymal,C=CCC1(C(=O)NC(=O)NC1=O)c1ccccc1,0
+Sweet_train_1382,Allobarbital,C=CCC1(CC=C)C(=O)NC(=O)NC1=O,0
+Sweet_train_1383,Domiphen Bromide,CCCCCCCCCCCC[N+](CCOc1ccccc1)(C)C.[Br-],0
+Sweet_train_1384,Chlorpheniramine,CN(CCC(c1ccccn1)c1ccc(cc1)Cl)C,0
+Sweet_train_1385,Ofloxacin,CN1CCN(CC1)c1c(F)cc2c3c1OCC(n3cc(c2=O)C(=O)O)C,0
+Sweet_train_1386,Absinthin,C[C@@H]1C(=O)O[C@H]2[C@H]1CC[C@]([C@H]1C2=C(C)[C@H]2[C@@H]1[C@H]1[C@@H]3[C@]2(C(=C1)C)[C@H]1OC(=O)[C@H]([C@@H]1CC[C@]3(C)O)C)(C)O,0
+Sweet_train_1387,Ethylbenzhydramine Hydrochloride,CCN(CCOC(c1ccccc1)c1ccccc1)CC.[Cl-],0
+Sweet_train_1388,Dexamethasone,OCC(=O)[C@@]1(O)[C@H](C)C[C@@H]2[C@]1(C)C[C@H](O)[C@]1([C@H]2CCC2=CC(=O)C=C[C@]12C)F,0
+Sweet_train_1389,Aminophylline,Cn1c(=O)n(C)c2c(c1=O)[nH]cn2.Cn1c(=O)n(C)c2c(c1=O)[nH]cn2.NCCN,0
+Sweet_train_1390,Tangeretin,COc1ccc(cc1)c1cc(=O)c2c(o1)c(OC)c(c(c2OC)OC)OC,0
+Sweet_train_1391,Cyclopentamine Hydrochloride,CNC(CC1CCCC1)C.Cl,0
+Sweet_train_1392,Nealbarbital,CCC(C1(CC=C)C(=O)NC(=O)NC1=O)(C)C,0
+Sweet_train_1393,Emetine,CCC1CN2CCc3c(C2CC1CC1NCCc2c1cc(OC)c(c2)OC)cc(c(c3)OC)OC,0
+Sweet_train_1394,Cyclopentobarbital,C=CCC1(C(=O)NC(=O)NC1=O)C1CCC=C1,0
+Sweet_train_1395,Benzethonium Chloride,CC(CC(c1ccc(cc1)OCCOCC[N+](Cc1ccccc1)(C)C)(C)C)(C)C.[Cl-],0
+Sweet_train_1396,Chlorbenzoxamine Dihydrochloride,Cc1ccccc1CN1CCN(CC1)CCOC(c1ccccc1Cl)c1ccccc1.Cl.Cl,0
+Sweet_train_1397,13-hydroxylupanine,OC1CCN2C(C1)C1CC(C2)C2N(C1)C(=O)CCC2,0
+Sweet_train_1398,Rhododendrin,OCC1OC(OC(CCc2ccc(cc2)O)C)C(C(C1O)O)O,0
+Sweet_train_1399,"Diphenylthiourea, sulfocarbanilide, sym-Diphenylthiourea, thiocarbanilide",S=C(Nc1ccccc1)Nc1ccccc1,0
+Sweet_train_1400,Gatifloxacin,COc1c(N2CCNC(C2)C)c(F)cc2c1n(cc(c2=O)C(=O)O)C1CC1,0
+Sweet_train_1401,Humulon,CC(=CCC1C(=O)C(=C(C(C1=O)(O)CC=C(C)C)O)C(=O)CC(C)C)C,0
+Sweet_train_1402,Pancuronium Bromide,CC(=O)OC1CC2CCC3C(C2(CC1[N+]1(C)CCCCC1)C)CCC1(C3CC(C1OC(=O)C)[N+]1(C)CCCCC1)C.[Br-].[Br-],0
+Sweet_train_1403,Imipramine N-Oxide Hydrochloride,CN(CCC[N+]1([O-])c2ccccc2CCc2c1cccc2)C.Cl,0
+Sweet_train_1404,Methoxyphenamine Hydrochloride,CCC(c1ccccc1OC)NC.Cl,0
+Sweet_train_1405,Cnicin,OCC1=C[C@H]2OC(=O)C(=C)[C@@H]2[C@H](CC(=CCC1)C)OC(=O)C(=C)[C@H](CO)O,0
+Sweet_train_1406,Picoline,Cc1ccccn1,0
+Sweet_train_1407,Lycopodine,CC1CC23C4(C1)N(CCCC4C(=O)CC3)CCC2,0
+Sweet_train_1408,Amphetamine Phosphate,OP(=O)(O)O.CC(Cc1ccccc1)N,0
+Sweet_train_1409,Theophylline Sodium acetate,Cn1c(=O)n(C)c2c(c1=O)[nH]cn2.[O-]C(=O)C.[Na+],0
+Sweet_train_1410,Tridihexethyl Iodide,CC[N+](CCC(c1ccccc1)(C1CCCCC1)O)(CC)CC.[I-],0
+Sweet_train_1411,Fenchyl alcohol,OC1C2(C)CCC(C1(C)C)C2,0
+Sweet_train_1412,Denatonium benzoate,[O-]C(=O)c1ccccc1.CC[N+](Cc1ccccc1)(CC(=O)Nc1c(C)cccc1C)CC,0
+Sweet_train_1413,Famotidine,NC(=Nc1scc(n1)CSCCC(=NS(=O)(=O)N)N)N,0
+Sweet_train_1414,7- nitrosaccharin,O=C1NS(=O)(=O)c2c1cccc2[N+](=O)[O-],0
+Sweet_train_1415,Leu-trp,CC(CC(C(=O)NC(C(=O)O)Cc1c[nH]c2c1cccc2)N)C,0
+Sweet_train_1416,Quercetin,Oc1cc(O)c2c(c1)oc(c(c2=O)O)c1ccc(c(c1)O)O,0
+Sweet_train_1417,Enoxacin,CCn1cc(C(=O)O)c(=O)c2c1nc(N1CCNCC1)c(c2)F,0
+Sweet_train_1418,Picrotin,O=C1O[C@@H]2[C@H]([C@H]1[C@]1(O)C[C@@H]3[C@]4([C@@]1([C@@H]2OC4=O)C)O3)C(O)(C)C,0
+Sweet_train_1419,Pentoxifylline,CC(=O)CCCCn1c(=O)c2n(C)cnc2n(c1=O)C,0
+Sweet_train_1420,2-Thiouracil,O=c1cc[nH]c(=S)[nH]1,0
+Sweet_train_1421,Ginkgolide C,O=C1OC2C(C1C)(O)C13C4(C2O)C(OC3=O)C(C(C24C(O1)OC(=O)C2O)C(C)(C)C)O,0
+Sweet_train_1422,Rhodinyl isovalerate,CC(CCOC(=O)CC(C)C)CCCC(=C)C,0
+Sweet_train_1423,Helenalin,C=C1C(=O)OC2C1C(O)C1(C)C(=O)C=CC1C(C2)C,0
+Sweet_train_1424,Meprobamate,CCCC(COC(=O)N)(COC(=O)N)C,0
+Sweet_train_1425,Propoxyphene,OS(=O)(=O)c1ccc2c(c1)cccc2.CCC(=O)OC(c1ccccc1)(C(CN(C)C)C)Cc1ccccc1.O,0
+Sweet_train_1426,Cinchophen,OC(=O)c1cc(nc2c1cccc2)c1ccccc1,0
+Sweet_train_1427,"Phe-trp, Phe-trp phenylalanyltryptophan",N[C@H](C(=O)N[C@H](C(=O)O)Cc1c[nH]c2c1cccc2)Cc1ccccc1,0
+Sweet_train_1428,Haloperidol,Fc1ccc(cc1)C(=O)CCCN1CCC(CC1)(O)c1ccc(cc1)Cl,0
+Sweet_train_1429,Cycrimine Hydrochloride,OC(c1ccccc1)(C1CCCC1)CCN1CCCCC1.Cl,0
+Sweet_train_1430,Daidzin,OC[C@H]1OC(Oc2ccc3c(c2)occ(c3=O)c2ccc(cc2)O)[C@@H]([C@H]([C@@H]1O)O)O,0
+Sweet_train_1431,"5,4'-dihydroxyflavone",Oc1ccc(cc1)c1cc(=O)c2c(o1)cccc2O,0
+Sweet_train_1432,Pentamethonium Bromide,C[N+](CCCCC[N+](C)(C)C)(C)C.[Br-].[Br-],0
+Sweet_train_1433,Amobarbital Sodium salt,CCC1(CCC(C)C)C(=O)NC(=NC1=O)[O-].[Na+],0
+Sweet_train_1434,Chloroprocaine,CC[NH+](CCOC(=O)c1ccc(cc1Cl)N)CC.[Cl-],0
+Sweet_train_1435,Dextroamphetamine Sulfate,OS(=O)(=O)O.C[C@@H](Cc1ccccc1)N.C[C@@H](Cc1ccccc1)N,0
+Sweet_train_1436,Brucine,COc1cc2c(cc1OC)N1C3[C@@]42CCN2[C@H]4C[C@@H]4[C@H]3C(CC1=O)OCC=C4C2,0
+Sweet_train_1437,Antipyrine,O=c1cc(n(n1c1ccccc1)C)C,0
+Sweet_train_1438,Cis-isoloadhumulone,CC[C@@H](C(=O)C1=C(O)[C@@]([C@@H](C1=O)CC=C(C)C)(O)C(=O)CC=C(C)C)C,0
+Sweet_train_1439,Eugenyl methyl ether,C=CCc1ccc(c(c1)OC)OC,0
+Sweet_train_1440,Gossypetind,Oc1cc(ccc1O)c1oc2c(O)c(O)cc(c2c(=O)c1O)O,0
+Sweet_train_1441,Sodium Benzoate,[O-]C(=O)c1ccccc1.[Na+],0
+Sweet_train_1442,Aprobarbital Sodium salt,C=CCC1(C(C)C)C(=O)NC(=O)NC1=O.[Na],0
+Sweet_train_1443,Dapsone,Nc1ccc(cc1)S(=O)(=O)c1ccc(cc1)N,0
+Sweet_train_1444,Chenodiol,O[C@@H]1CC[C@]2([C@@H](C1)C[C@H]([C@@H]1[C@@H]2CC[C@]2([C@H]1CC[C@@H]2[C@@H](CCC(=O)O)C)C)O)C,0
+Sweet_train_1445,Chlormerodrin,COC(C[Hg]Cl)CNC(=O)N,0
+Sweet_train_1446,"7,3,4-trihydroxyisoflavone",Oc1ccc2c(c1)occ(c2=O)c1ccc(c(c1)O)O,0
+Sweet_train_1447,"Cucurbitacin E, Cucurbitacins",CC(=O)OC(C=CC(=O)C(C1C(O)CC2(C1(C)CC(=O)C1(C2CC=C2C1C=C(O)C(=O)C2(C)C)C)C)(O)C)(C)C,0
+Sweet_train_1448,Inaperisone Hydrochloride,CCc1ccc(cc1)C(=O)C(CN1CCCC1)C.Cl,0
+Sweet_train_1449,Parthenolide,CC1=CCC[C@@]2(C)O[C@H]2[C@@H]2[C@@H](CC1)C(=C)C(=O)O2,0
+Sweet_train_1450,"Pifarnine, Pifazin",CC(=CCN1CCN(CC1)Cc1ccc2c(c1)OCO2)CCC=C(CCC=C(C)C)C,0
+Sweet_train_1451,Aloin,OCc1cc(O)c2c(c1)[C@H]([C@@H]1O[C@H](CO)[C@H]([C@@H]([C@H]1O)O)O)c1c(C2=O)c(O)ccc1,0
+Sweet_train_1452,Resveratrol,Oc1ccc(cc1)C=Cc1cc(O)cc(c1)O,0
+Sweet_train_1453,"7,4-'dihydroxyflavone",Oc1ccc(cc1)c1cc(=O)c2c(o1)cc(cc2)O,0
+Sweet_train_1454,Metralindole Hydrochloride,COc1ccc2c(c1)c1CCN=C3c1n2CCN3C.Cl,0
+Sweet_train_1455,Improsulfan Tosylate,CS(=O)(=O)OCCCNCCCOS(=O)(=O)C.Cc1ccc(cc1)S(=O)(=O)O,0
+Sweet_train_1456,"1,5-Pentanediol",OCCCCCO,0
+Sweet_train_1457,Isoxanthohumol,COc1cc(O)c(c2c1C(=O)CC(O2)c1ccc(cc1)O)CC=C(C)C,0
+Sweet_train_1458,Quinidine,OS(=O)(=O)O.C=CC1CN2CCC1CC2C(c1ccnc2c1cc(OC)cc2)O.C=CC1CN2CCC1CC2C(c1ccnc2c1cc(OC)cc2)O,0
+Sweet_train_1459,Diclofenac,OC(=O)Cc1ccccc1Nc1c(Cl)cccc1Cl,0
+Sweet_train_1460,"Pro-arg, Prolylarginine",OC(=O)[C@@H](NC(=O)[C@@H]1CCCN1)CCCN=C(N)N,0
+Sweet_train_1461,1-methy-2-quinolinone,Cn1c(=O)ccc2c1cccc2,0
+Sweet_train_1462,Neostigmine Bromide,O=C(N(C)C)Oc1cccc(c1)[N+](C)(C)C.[Br-],0
+Sweet_train_1463,Polysorbate 60,COCCOC(C1OCC(C1OCCOC)OCCOC)COCCOC(=O)CCCCCCCCCCCCCCCCC,0
+Sweet_train_1464,Carbinoxamine Maleate,OC(=O)C=CC(=O)O.CN(CCOC(c1ccccn1)c1ccc(cc1)Cl)C,0
+Sweet_train_1465,Trans-isocohumulone,CC(=CCC(=O)[C@@]1(O)C(=C(C(=O)[C@H]1CC=C(C)C)C(=O)C(C)C)O)C,0
+Sweet_train_1466,Cyanidin chloridec,Oc1cc(O)c2c(c1)[o+]c(c(c2)O)c1ccc(c(c1)O)O,0
+Sweet_train_1467,Trans-isohumulone,CC(CC(=O)C1=C(O)[C@]([C@@H](C1=O)CC=C(C)C)(O)C(=O)CC=C(C)C)C,0
+Sweet_train_1468,Genistein,Oc1ccc(cc1)c1coc2c(c1=O)c(O)cc(c2)O,0
+Sweet_train_1469,Glutaronitrile,N#CCCCC#N,0
+Sweet_train_1470,Propylthiouracil,CCCc1cc(=O)[nH]c(=S)[nH]1,0
+Sweet_train_1471,Ammonium Picrate,[O-][N+](=O)c1cc([N+](=O)[O-])c(c(c1)[N+](=O)[O-])[O-].[NH4+],0
+Sweet_train_1472,Lithium Bromide,[Li+].[Br-],0
+Sweet_train_1473,ANTU,NC(=S)Nc1cccc2c1cccc2,0
+Sweet_train_1474,Omeprazole,COc1ccc2c(c1)[nH]c(n2)S(=O)Cc1ncc(c(c1C)OC)C,0
+Sweet_train_1475,Chlorbetamide,OCCN(C(=O)C(Cl)Cl)Cc1ccc(cc1Cl)Cl,0
+Sweet_train_1476,"Santalyl acetate, a- and b-",CC(=O)OCC(=CCCC1(C)C2CC3C1(C)C3C2)C.CC(=O)OCC(=CCCC1(C)C2CCC(C1=C)C2)C,0
+Sweet_train_1477,,OCC1OC(OOC2CC(C)(C)[C@@H]3[C@](C2)(C)[C@@H]2CCC4C[C@@]2(CC3)C(=O)C4=C)C(C(C1O)O)O,0
+Sweet_train_1478,Gamabufotalin,OC1CCC2(C(C1)CCC1C2C(O)CC2(C1(O)CCC2c1ccc(=O)oc1)C)C,0
+Sweet_train_1479,Pantoprazole,COc1c(OC)ccnc1CS(=O)c1nc2c([nH]1)cc(cc2)OC(F)F,0
+Sweet_train_1480,Dibekacin Sulfate,[O-]S(=O)(=O)[O-].NCC1CCC(C(O1)OC1C(N)CC(C(C1O)OC1OC(CO)C(C(C1O)N)O)N)N,0
+Sweet_train_1481,"(-)-Epicatechin, EC, Epicatechin",Oc1cc2O[C@H](c3ccc(c(c3)O)O)[C@@H](Cc2c(c1)O)O,0
+Sweet_train_1482,2-tridecenal,CCCCCCCCCCC=CC=O,0
+Sweet_train_1483,"(-)-Epicatechin gallate, ECg, Epicatechin gallate",Oc1cc(O)c2c(c1)O[C@@H]([C@@H](C2)OC(=O)c1cc(O)c(c(c1)O)O)c1ccc(c(c1)O)O,0
+Sweet_train_1484,,OC[C@@H]1O[C@H](OC[C@@]2(O)C[C@]34C[C@@H]2CC[C@@H]4[C@]2([C@H](CC3)C(C)(C)C(=O)CC2)C)[C@H]([C@@H]([C@H]1O)O)O,0
+Sweet_train_1485,Herbolide D,CC(=O)OC1CC2C(C=C(CCC(C1=C)O)C)OC(=O)C2C,0
+Sweet_train_1486,Orphenadrine,CN(CCOC(c1ccccc1C)c1ccccc1)C,0
+Sweet_train_1487,Ethylpyrazine,CCc1cnccn1,0
+Sweet_train_1488,Bakankosin,C=CC1C(OC=C2C1CCNC2=O)OC1OC(CO)C(C(C1O)O)O,0
+Sweet_train_1489,Butallylonal,CCC(C1(CC(=C)Br)C(=O)NC(=O)NC1=O)C,0
+Sweet_train_1490,Crispolide,OO[C@@H]1CC[C@@]2(CC1=CC[C@@H]1[C@@H]([C@H]2O)OC(=O)C1=C)C,0
+Sweet_train_1491,"Ethylene Thiourea, N,N-ethylene thiourea",S=C1NCCN1,0
+Sweet_train_1492,"Alerlisin, Virlix, Zyrtec",OC(=O)COCCN1CCN(CC1)C(c1ccc(cc1)Cl)c1ccccc1.Cl.Cl,0
+Sweet_train_1493,Chloroquine  phosphate,OP(=O)(O)O.OP(=O)(O)O.CCN(CCCC(Nc1ccnc2c1ccc(c2)Cl)C)CC,0
+Sweet_train_1494,Fencamine Hydrochloride,CN(C(Cc1ccccc1)C)CCNc1nc2c(n1C)c(=O)n(c(=O)n2C)C.Cl,0
+Sweet_train_1495,Phenobarbital,CCC1(C(=O)NC(=NC1=O)[O-])c1ccccc1.[Na+],0
+Sweet_train_1496,Aprobarbital,C=CCC1(C(C)C)C(=O)NC(=O)NC1=O,0
+Sweet_train_1497,"Cycloheximid, Cycloheximide",C[C@H]1C[C@H](C)C(=O)[C@@H](C1)[C@@H](CC1CC(=O)NC(=O)C1)O,0
+Sweet_train_1498,Cephaeline,CCC1CN2CCc3c(C2CC1CC1NCCc2c1cc(OC)c(c2)O)cc(c(c3)OC)OC,0
+Sweet_train_1499,Phloridzin,OCC1OC(Oc2cc(O)cc(c2C(=O)CCc2ccc(cc2)O)O)C(C(C1O)O)O,0
+Sweet_train_1500,Potassium Sulfate,[O-]S(=O)(=O)[O-].[K+].[K+],0
+Sweet_train_1501,Diisobutylamine,CC(CNCC(C)C)C,0
+Sweet_train_1502,Allyl isothiocyanate,C=CCN=C=S,0
+Sweet_train_1503,Epirizole,COc1cc(C)nc(n1)n1nc(cc1OC)C,0
+Sweet_train_1504,Xanthonee,O=c1c2ccccc2oc2c1cccc2,0
+Sweet_train_1505,"1,1-Dimethylbiguanide",OC(=O)C(CC(=O)O)(CC(=O)O)O.CN(C(=N)N=C(N)N)C,0
+Sweet_train_1506,"Hesperetin, hesperitin",COc1ccc(cc1O)[C@@H]1CC(=O)c2c(O1)cc(cc2O)O,0
+Sweet_train_1507,Cis-isohumulone,CC(CC(=O)C1=C(O)[C@@]([C@@H](C1=O)CC=C(C)C)(O)C(=O)CC=C(C)C)C,0
+Sweet_train_1508,Arborescin,CC1=CCC23C1C1OC(=O)C(C1CCC3(O2)C)C,0
+Sweet_train_1509,5 nitrosaccharin,O=C1NS(=O)(=O)c2c1cc(cc2)[N+](=O)[O-],0
+Sweet_train_1510,Dyphylline,OCC(Cn1cnc2c1c(=O)n(C)c(=O)n2C)O,0
+Sweet_train_1511,Morphine Hydrochloride,OC1C=CC2C34C1Oc1c4c(CC2N(CC3)C)ccc1O.Cl,0
+Sweet_train_1512,Piperidione,CCC1(CC)C(=O)CCNC1=O,0
+Sweet_train_1513,Cyclooctanone,O=C1CCCCCCC1,0
+Sweet_train_1514,Glucose pentaacetate,O=CC(C(C(C(OC(=O)C)COC(=O)C)OC(=O)C)OC(=O)C)OC(=O)C,0
+Sweet_train_1515,Falcarindiol,CCCCCCCC=C[C@@H](C#CC#C[C@H](C=C)O)O,0
+Sweet_train_1516,p-Lactophenetide,CCOc1ccc(cc1)NC(=O)C(O)C,0
+Sweet_train_1517,Propyl isovalerate,CCCOC(=O)CC(C)C,0
+Sweet_train_1518,Phenethyl isothiocyanate,S=C=NCCc1ccccc1,0
+Sweet_train_1519,Mefenamic acid,OC(=O)c1ccccc1Nc1cccc(c1C)C,0
+Sweet_train_1520,Pentobarbital Sodium salt,CCCC(C1(CC)C(=O)NC(=NC1=O)[O-])C.[Na+],0
+Sweet_train_1521,Homoeriodictyolc,COc1cc(ccc1O)[C@@H]1CC(=O)c2c(O1)cc(cc2O)O,0
+Sweet_train_1522,2-octanone,CCCCCCC(=O)C,0
+Sweet_train_1523,Trimethoprim,COc1cc(Cc2cnc(nc2N)N)cc(c1OC)OC,0
+Sweet_train_1524,Pipemidic Acid,CCn1cc(C(=O)O)c(=O)c2c1nc(nc2)N1CCNCC1,0
+Sweet_train_1525,Rhodinyl acetate,CC(CCOC(=O)C)CCCC(=C)C,0
+Sweet_train_1526,Chrysamminic Acid,O=C1c2c(cc(c(c2C(=O)c2c1c(cc(c2O)[N+](=O)[O-])[N+](=O)[O-])O)[N+](=O)[O-])[N+](=O)[O-],0
+Sweet_train_1527,Heptabarbital,CCC1(C(=O)NC(=O)NC1=O)C1=CCCCCC1,0
+Sweet_train_1528,Sulfameter,COc1cnc(nc1)NS(=O)(=O)c1ccc(cc1)N,0
+Sweet_train_1529,Sucrose Octaacetate,CC(=O)OCC1(OC2OC(COC(=O)C)C(C(C2OC(=O)C)OC(=O)C)OC(=O)C)OC(C(C1OC(=O)C)OC(=O)C)COC(=O)C,0
+Sweet_train_1530,Helicin,OC[C@H]1O[C@@H](Oc2ccccc2C=O)[C@@H]([C@H]([C@@H]1O)O)O,0
+Sweet_train_1531,Flufenamic Acid,OC(=O)c1ccccc1Nc1cccc(c1)C(F)(F)F,0
+Sweet_train_1532,Meconin,COc1c(OC)ccc2c1C(=O)OC2,0
+Sweet_train_1533,Naphazoline Hydrochloride,C1CN=C(N1)Cc1cccc2c1cccc2.Cl,0
+Sweet_train_1534,Cynaropicrin,OCC(=C)C(=O)OC1CC(=C)C2C(C3C1C(=C)C(=O)O3)C(=C)C(C2)O,0
+Sweet_train_1535,Hydrocortisone,OCC(=O)[C@@]1(O)CC[C@@H]2[C@]1(C)C[C@H](O)[C@H]1[C@H]2CCC2=CC(=O)CC[C@]12C,0
+Sweet_train_1536,Colchicine,COc1c(OC)cc2c(c1OC)c1ccc(c(=O)cc1[C@H](CC2)NC(=O)C)OC,0
+Sweet_train_1537,Colubrines,COc1ccc2c(c1)C13CCN4C1CC1C5C3N2C(=O)CC5OCC=C1C4,0
+Sweet_train_1538,Clarithromycin,CC[C@H]1OC(=O)[C@H](C)[C@@H](O[C@H]2C[C@@](C)(OC)[C@H]([C@@H](O2)C)O)[C@H](C)[C@@H](O[C@@H]2O[C@H](C)C[C@@H]([C@H]2O)N(C)C)[C@](C[C@H](C(=O)[C@@H]([C@H]([C@]1(C)O)O)C)C)(C)OC,0
+Sweet_train_1539,Methacycline Hydrochloride,CN(C1C(=O)C(=C(O)N)C(=O)C2(C1C(O)C1C(=C)c3cccc(c3C(=C1C2=O)O)O)O)C.Cl,0
+Sweet_train_1540,Picoperine Hydrochloride,C1CCN(CC1)CCN(c1ccccc1)Cc1ccccn1.Cl,0
+Sweet_train_1541,Diltiazem Hydrochloride,COc1ccc(cc1)C1Sc2ccccc2N(C(=O)C1OC(=O)C)CCN(C)C.Cl,0
+Sweet_train_1542,Talbutal,CCC(C1(CC=C)C(=O)NC(=O)NC1=O)C,0
+Sweet_train_1543,Trimethaphan Camsylate,O=C1N(Cc2ccccc2)C2C(N1Cc1ccccc1)C[S+]1C2CCC1.O=C1CC2C(C1(CC2)CS(=O)(=O)[O-])(C)C,0
+Sweet_train_1544,4'-hydroxy-7-methoxyflavone,COc1ccc2c(c1)oc(cc2=O)c1ccc(cc1)O,0
+Sweet_train_1545,Butethamine meta-Isomer hydrochloride,CC(CNCCOC(=O)c1cccc(c1)N)C.Cl,0
+Sweet_train_1546,Nitrofurazone,NC(=O)NN=Cc1ccc(o1)[N+](=O)[O-],0
+Sweet_train_1547,Procaine Dihydrate,CCN(CCOC(=O)c1ccc(cc1)N)CC.O.O,0
+Sweet_train_1548,"1,3-butylene glycol",OCCC(O)C,0
+Sweet_train_1549,"3,6,3,4-tetrahydroxyflavone",Oc1ccc2c(c1)c(=O)c(c(o2)c1ccc(c(c1)O)O)O,0
+Sweet_train_1550,Aglycon H.g.-12,C/C=C(/C(=O)OC1CC2C([C@@]3([C@@]1(C)C(CC3)C(=O)C)O)CC=C1[C@]2(C)CCC(C1)O)\C,0
+Sweet_train_1551,N-ethylthiourea,CCNC(=S)N,0
+Sweet_train_1552,"Amygdalin, D",OCC1OC(OCC2OC(OC(c3ccccc3)C#N)C(C(C2O)O)O)C(C(C1O)O)O,0
+Sweet_train_1553,"3,7,4-trihydroxyflavone",Oc1ccc(cc1)c1oc2cc(O)ccc2c(=O)c1O,0
+Sweet_train_1554,Ganoderic Acid A,O=C(CC(C(=O)O)C)CC(C1CC(C2(C1(C)CC(=O)C1=C2C(O)CC2C1(C)CCC(=O)C2(C)C)C)O)C,0
+Sweet_train_1555,Propyphenazone,CC(c1c(C)n(n(c1=O)c1ccccc1)C)C,0
+Sweet_train_1556,Tramadol Hydrochloride,COc1cccc(c1)C1(O)CCCCC1CN(C)C.Cl,0
+Sweet_train_1557,Cinchonine,C=C[C@H]1CN2CC[C@H]1C[C@@H]2[C@H](c1ccnc2c1cccc2)O,0
+Sweet_train_1558,"Leu-leu-leu, Leucyl-leucyl-leucine",CC(CC(C(=O)NC(C(=O)O)CC(C)C)NC(=O)C(CC(C)C)N)C,0
+Sweet_train_1559,Mephenesin,OCC(COc1ccccc1C)O,0
+Sweet_train_1560,,CCN(CCCN1S(=O)(=O)c2c(S1(=O)=O)cccc2)CC,0
+Sweet_train_1561,"5,7,2'-trihydroxyflavone",Oc1cc(O)c2c(c1)oc(cc2=O)c1ccccc1O,0
+Sweet_train_1562,Coumarilic Acid,OC(=O)c1cc2c(o1)cccc2,0
+Sweet_train_1563,Isoliquiritigenin,Oc1ccc(cc1)C=CC(=O)c1ccc(cc1O)O,0
+Sweet_train_1564,Atropine Sulfate monohydrate,OS(=O)(=O)O.OCC(c1ccccc1)C(=O)O[C@@H]1C[C@@H]2CC[C@H](C1)N2C.OCC(c1ccccc1)C(=O)O[C@@H]1C[C@@H]2CC[C@H](C1)N2C.O,0
+Sweet_train_1565,Genistin,OC[C@H]1O[C@@H](Oc2cc(O)c3c(c2)occ(c3=O)c2ccc(cc2)O)[C@@H]([C@H]([C@@H]1O)O)O,0
+Sweet_train_1566,Datiscetinb,Oc1cc(O)c2c(c1)oc(c(c2=O)O)c1ccccc1O,0
+Sweet_train_1567,Dextromoramide Bitartrate,CC(C(C(=O)N1CCCC1)(c1ccccc1)c1ccccc1)CN1CCOCC1.OC(C(C(=O)O)O)C(=O)O,0
+Sweet_train_1568,Edrophonium Bromide,CC[N+](c1cccc(c1)O)(C)C.[Br-],0
+Sweet_train_1569,Vancomycin,CN[C@H](CC(C)C)C(=O)N[C@@H]1[C@H](O)c2ccc(Oc3cc4cc(Oc5ccc(cc5Cl)[C@@H](O)[C@@H]6NC(=O)[C@H](NC(=O)[C@@H]4NC(=O)[C@H](CC(=O)N)NC1=O)c7ccc(O)c(c7)c8c(O)cc(O)cc8[C@H](NC6=O)C(=O)O)c3O[C@@H]9O[C@H](CO)[C@@H](O)[C@H](O)[C@H]9O[C@H]%10C[C@](C)(N)[C@H](O)[C,0
+Sweet_train_1570,Amylocaine Hydrochloride,CCC(OC(=O)c1ccccc1)(CN(C)C)C.Cl,0
+Sweet_train_1571,,CCCCCN1C(=O)c2c(S1(=O)=O)cc(cc2)[N+](=O)[O-],0
+Sweet_train_1572,2-Amino-5-nitrothiazole,[O-][N+](=O)c1cnc(s1)N,0
+Sweet_train_1573,Fustin,Oc1ccc2c(c1)OC(C(C2=O)O)c1ccc(c(c1)O)O,0
+Sweet_train_1574,Trapidil,CCN(c1cc(C)nc2n1ncn2)CC,0
+Sweet_train_1575,"Moveltipril, calcium salt",SCC(C(=O)N1CCCC1(C(=O)O)C(=O)C(NC(=O)C1CCCCC1)C)C.SCC(C(=O)N1CCCC1(C(=O)O)C(=O)C(NC(=O)C1CCCCC1)C)C.[Ca],0
+Sweet_train_1576,Codamine,COc1cc2CCN(C(c2cc1O)Cc1ccc(c(c1)OC)OC)C,0
+Sweet_train_1577,Harman,Cc1nccc2c1[nH]c1c2cccc1,0
+Sweet_train_1578,Sinigrin,C=CCC(=NOS(=O)(=O)[O-])S[C@@H]1O[C@H](CO)[C@H]([C@@H]([C@H]1O)O)O,0
+Sweet_train_1579,,CCN(C1=NS(=O)(=O)c2c1ccc(c2)[N+](=O)[O-])CC,0
+Sweet_train_1580,Chloramphenicol,OC[C@H]([C@@H](c1ccc(cc1)[N+](=O)[O-])O)NC(=O)C(Cl)Cl,0
+Sweet_train_1581,Prunetin,COc1cc(O)c2c(c1)occ(c2=O)c1ccc(cc1)O,0
+Sweet_train_1582,Prednisolone,OCC(=O)[C@@]1(O)CC[C@@H]2[C@]1(C)C[C@H](O)[C@H]1[C@H]2CCC2=CC(=O)C=C[C@]12C,0
+Sweet_train_1583,Doxepin,CN(CCC=C1c2ccccc2OCc2c1cccc2)C,0
+Sweet_train_1584,ZINC01532585,OCC(C(C(Cn1c2cc(C)c(cc2nc2c1nc(=O)[nH]c2=O)C)O)O)O,0
+Sweet_train_1585,Anethole Trithione,COc1ccc(cc1)c1ssc(=S)c1,0
+Sweet_train_1586,Naringenin,Oc1ccc(cc1)C1CC(=O)c2c(O1)cc(cc2O)O,0
+Sweet_train_1587,"Grosheimin , grossheimin",CC1C(=O)CC2C1C1OC(=O)C(=C)C1C(CC2=C)O,0
+Sweet_train_1588,p-Acetanisidine,COc1ccc(cc1)NC(=O)C,0
+Sweet_train_1589,Picrotoxin,CC(=C)C1C2OC(=O)C1C1(C3(C2OC(=O)C23C(C1)O2)C)O.O=C1OC2C(C1C1(O)CC3C4(C1(C2OC4=O)C)O3)C(O)(C)C,0
+Sweet_train_1590,Geranyl acetate,CC(=CCOC(=O)C)CCC=C(C)C,0
+Sweet_train_1591,Isoflavone,O=c1c(coc2c1cccc2)c1ccccc1,0
+Sweet_train_1592,Ethyl Biscoumacetate,CCOC(=O)C(c1c(O)oc2c(c1=O)cccc2)c1c(O)oc2c(c1=O)cccc2,0
+Sweet_train_1593,Divinyl sulfoxide,C=CS(=O)C=C,0
+Sweet_train_1594,Genkwanin,COc1cc(O)c2c(c1)oc(cc2=O)c1ccc(cc1)O,0
+Sweet_train_1595,Phentolamine,Cc1ccc(cc1)N(c1ccc(cc1)O)CC1=NCCN1.Cl,0
+Sweet_train_1596,Limonin,O=C1OC[C@]23[C@H](C1)OC([C@@H]2CC(=O)[C@@]1([C@@H]3CC[C@@]2([C@]31O[C@@H]3C(=O)O[C@H]2c1cocc1)C)C)(C)C,0
+Sweet_train_1597,Caprolactam,O=C1CCCCCN1,0
+Sweet_train_1598,Fraxin,OCC1OC(Oc2c(O)c(OC)cc3c2oc(=O)cc3)C(C(C1O)O)O,0
+Sweet_train_1599,Alpha-tetralone,O=C1CCCc2c1cccc2,0
+Sweet_train_1600,Conessine,CN(C1CCC2(C(=CCC3C2CCC24C3CCC4C(N(C2)C)C)C1)C)C.Br.Br,0
+Sweet_train_1601,Progoitrin,C=C[C@@H](CC(=NOS(=O)(=O)O)SC1O[C@H](CO)[C@H]([C@@H]([C@H]1O)O)O)O,0
+Sweet_train_1602,1-isopropyl-4-methyl,CC1=CC=C(CC1)C(C)C,0
+Sweet_train_1603,Acecarbromal,CCC(C(=O)NC(=O)NC(=O)C)(CC)Br,0
+Sweet_train_1604,Piperonylic acid,OC(=O)c1ccc2c(c1)OCO2,0
+Sweet_train_1605,Calcium Phenolsulfonate,Oc1ccc(cc1)S(=O)(=O)[O-].Oc1ccc(cc1)S(=O)(=O)[O-].[Ca+2],0
+Sweet_train_1606,Butallylonal Sodium salt,CCC(C1(CC(=C)Br)C(=O)NC(=NC1=O)[O-])C.[Na+],0
+Sweet_train_1607,Phenazopyridine Hydrochloride,Nc1ccc(c(n1)N)N=Nc1ccccc1.Cl,0
+Sweet_train_1608,"Humulon, Humulone",CC(=CCC1=C(O)[C@@](C(=O)C(=C1O)C(=O)CC(C)C)(O)CC=C(C)C)C,0
+Sweet_train_1609,Butethal,CCCCC1(CC)C(=O)NC(=O)NC1=O,0
+Sweet_train_1610,"Kaempferol, Kaempherol",Oc1ccc(cc1)c1oc2cc(O)cc(c2c(=O)c1O)O,0
+Sweet_train_1611,"1,8-naphthaladehyde acid",O=Cc1cccc2c1c(ccc2)C(=O)O,0
+Sweet_train_1612,Phenylacetaldehyde dimethyl acetal,COC(Cc1ccccc1)OC,0
+Sweet_train_1613,Trimethadione,O=C1OC(C(=O)N1C)(C)C,0
+Sweet_train_1614,,O=C1c2ccc(cc2S(=O)(=O)N1SC(Cl)(Cl)Cl)[N+](=O)[O-],0
+Sweet_train_1615,Miconazole,Clc1ccc(c(c1)Cl)COC(c1ccc(cc1Cl)Cl)Cn1cncc1,0
+Sweet_train_1616,Theophylline,Cn1c(=O)n(C)c2c(c1=O)[nH]cn2,0
+Sweet_train_1617,"7,4-dimethoxyisoflavone",COc1ccc(cc1)c1coc2c(c1=O)ccc(c2)OC,0
+Sweet_train_1618,"Gly-leu, Glycyl-l-leucine, Glycylleucine",NCC(=O)N[C@H](C(=O)O)CC(C)C,0
+Sweet_train_1619,Quinine,C=C[C@H]1C[NH+]2CC[C@@H]1C[C@H]2[C@@H](c1ccnc2c1cc(OC)cc2)O,0
+Sweet_train_1620,Neoquassin,COC1=CC(C)C2C(C1=O)(C)C1C(=O)C(=C(C3C1(C(C2)OC(C3)O)C)C)OC,0
+Sweet_train_1621,Ginkgolide B,O=C1OC2C(C1C)(O)C13C4(C2O)C(OC3=O)CC(C24C(O1)OC(=O)C2O)C(C)(C)C,0
+Sweet_train_1622,Azintamide,CCN(C(=O)CSc1ccc(nn1)Cl)CC,0
+Sweet_train_1623,"6,7,4-trihydroxyisoflavone",Oc1ccc(cc1)c1coc2c(c1=O)cc(c(c2)O)O,0
+Sweet_train_1624,L-leucine,N[C@H](C(=O)O)CC(C)C,0
+Sweet_train_1625,"5,2'-dihydroxyflavone",Oc1ccccc1c1cc(=O)c2c(o1)cccc2O,0
+Sweet_train_1626,Carbimazole,CCOC(=O)n1ccn(c1=S)C,0
+Sweet_train_1627,"1,10-phenanthroline",c1ccc2c(n1)c1ncccc1cc2.c1ccc2c(n1)c1ncccc1cc2.c1ccc2c(n1)c1ncccc1cc2.[O-]S(=O)(=O)[O-].[Fe+2],0
+Sweet_train_1628,Methadone Hydrochloride,CCC(=O)C(c1ccccc1)(c1ccccc1)CC(N(C)C)C.Cl,0
+Sweet_train_1629,Psychotrine Tetrahydrate,CCC1CN2CCc3c(C2CC1CC1=C2C=C(OC)C(=O)C=C2CCN1)cc(c(c3)OC)OC,0
+Sweet_train_1630,Camphotamide,O=C1C(C2C(C1(C)CC2)(C)C)S(=O)(=O)[O-].CCN(C(=O)c1ccc[n+](c1)C)CC,0
+Sweet_train_1631,8-prenylnaringenin,CC(=CCc1c(O)cc(c2c1OC(CC2=O)c1ccc(cc1)O)O)C,0
+Sweet_train_1632,Morin,Oc1ccc(c(c1)O)c1oc2cc(O)cc(c2c(=O)c1O)O,0
+Sweet_train_1633,Labetalol-HCl,CC(CCc1ccccc1)NCC(c1ccc(c(c1)C(=O)N)O)O.Cl,0
+Sweet_train_1634,Quercetagetin,Oc1ccc(cc1O)c1oc2cc(O)c(c(c2c(=O)c1O)O)O,0
+Sweet_train_1635,Barbital Sodium salt,CCC1(CC)C(=O)NC(=NC1=O)[O-].[Na+],0
+Sweet_train_1636,Thiosinamine,NC(=S)NCC=C,0
+Sweet_train_1637,Methadone,CCC(=O)C(c1ccccc1)(c1ccccc1)CC(N(C)C)C,0
+Sweet_train_1638,Pinocembrin,Oc1cc2O[C@@H](CC(=O)c2c(c1)O)c1ccccc1,0
+Sweet_train_1639,Tolazoline Hydrochloride,c1ccc(cc1)CC1=NCCN1.Cl,0
+Sweet_train_1640,N-methylthiourea,CNC(=S)N,0
+Sweet_train_1641,1-nitronaphthalene,[O-][N+](=O)c1cccc2c1cccc2,0
+Sweet_train_1642,Neryl isovalerate,CC(CC(=O)OCC=C(CCC=C(C)C)C)C,0
+Sweet_train_1643,Salsalate,Oc1ccccc1C(=O)Oc1ccccc1C(=O)O,0
+Sweet_train_1644,Hydroxyzine Dihydrochloride,OCCOCCN1CCN(CC1)C(c1ccc(cc1)Cl)c1ccccc1.Cl.Cl,0
+Sweet_train_1645,Verbenalin,OCC1OC(OC2OC=C(C3C2C(C)CC3=O)C(=O)OC)C(C(C1O)O)O,0
+Sweet_train_1646,D-fenchone,O=C1C2(C)CCC(C1(C)C)C2,0
+Sweet_train_1647,α-Santonin (-)-Form,CC1C(=O)OC2C1CCC1(C2=C(C)C(=O)C=C1)C,0
+Sweet_train_1648,Ethylhydrocupreine,CCOc1ccc2c(c1)c(ccn2)C(C1CC2CCN1CC2CC)O,0
+Sweet_train_1649,Phenyl Biguanide,NC(=Nc1ccccc1)N=C(N)N,0
+Sweet_train_1650,Chlorhexidine,NC(=NCCCCCC/N=C(/N=C(Nc1ccc(cc1)Cl)N)\N)N=C(Nc1ccc(cc1)Cl)N,0
+Sweet_train_1651,Amobarbital,CCC1(CCC(C)C)C(=O)NC(=O)NC1=O,0
+Sweet_train_1652,Formomonetin,COc1ccc(cc1)c1coc2c(c1=O)ccc(c2)O,0
+Sweet_train_1653,Diperodon Hydrochloride,O=C(Nc1ccccc1)OCC(OC(=O)Nc1ccccc1)CN1CCCCC1.Cl,0
+Sweet_train_1654,Tatridin B,CC1=C[C@@H](O)[C@H]2[C@H](CC(=C)[C@H](CC1)O)OC(=O)C2=C,0
+Sweet_train_1655,Lincomycin Hydrochloride monohydrate,CCCC1CN(C(C1)C(=O)NC(C1OC(SC)C(C(C1O)O)O)C(O)C)C.O.Cl,0
+Sweet_train_1656,Luteolin,Oc1cc(O)c2c(c1)oc(cc2=O)c1ccc(c(c1)O)O,0
+Sweet_train_1657,Thiacetazone,CC(=O)Nc1ccc(cc1)C=NNC(=S)N,0
+Sweet_train_1658,Glyceryl caprate,CCCCCCCCCC(=O)OCC(CO)O,0
+Sweet_train_1659,Nomilin,CC(=O)O[C@H]1CC(=O)OC([C@H]2[C@@]1(C)[C@H]1CC[C@@]3([C@]4([C@@]1(C(=O)C2)C)O[C@@H]4C(=O)O[C@H]3c1ccoc1)C)(C)C,0
+Sweet_train_1660,Quebrachamine,CCC12CCCN(C2)CCc2c(CC1)[nH]c1c2cccc1,0
+Sweet_train_1661,Meranzin,COc1ccc2c(c1CC1OC1(C)C)oc(=O)cc2,0
+Sweet_train_1662,"5,5' Methylenedisalicylic Acid",OC(=O)c1cc(ccc1O)Cc1ccc(c(c1)C(=O)O)O,0
+Sweet_train_1663,Glimepiride,CCC1=C(C)CN(C1=O)C(=O)NCCc1ccc(cc1)S(=O)(=O)NC(=O)NC1CCC(CC1)C,0
+Sweet_train_1664,Spartein Sulfate Pentahydrate,C1CC[C@@H]2N(C1)C[C@H]1C[C@@H]2CN2[C@@H]1CCCC2.OS(=O)(=O)O.O.O.O.O.O,0
+Sweet_train_1665,"Phe-leu, Phenylalanylleucine",N[C@H](C(=O)N[C@H](C(=O)O)CC(C)C)Cc1ccccc1,0
+Sweet_train_1666,Lycoctonine,COC1CC2(O)C3C(C1CC3C13C4C2(O)C(OC)C1C(CN4CC)(CO)CCC3OC)OC,0
+Sweet_train_1667,Chalcone,O=C(c1ccccc1)C=Cc1ccccc1,0
+Sweet_train_1668,Yohimbine,COC(=O)[C@H]1[C@@H](O)CC[C@@H]2[C@@H]1C[C@@H]1N(C2)CCc2c1[nH]c1c2cccc1,0
+Sweet_train_1669,Succinylcholine Chloride,O=C(OCC[N+](C)(C)C)CCC(=O)OCC[N+](C)(C)C.[Cl-].[Cl-],0
+Sweet_train_1670,Cocaine Hydrochloride,COC(=O)C1C(CC2N(C1CC2)C)OC(=O)c1ccccc1,0
+Sweet_train_1671,"2,6-Dimethylpiperidine",CC1CCCC(N1)C,0
+Sweet_train_1672,"gly-phe,  glycyl-l-phenylalanine, Glycylphenylalanine",NCC(=O)N[C@H](C(=O)O)Cc1ccccc1,0
+Sweet_train_1673,Phenytoin,O=C1[N-]C(=O)NC1(c1ccccc1)c1ccccc1.[Na+],0
+Sweet_train_1674,Phloretinb,Oc1ccc(cc1)CCC(=O)c1c(O)cc(cc1O)O,0
+Sweet_train_1675,4-hydroxyanisol,COc1ccc(cc1)O,0
+Sweet_train_1676,Cinnamyl alcohol,OCC=Cc1ccccc1,0
+Sweet_train_1677,Sulfonethylmethane,CCC(S(=O)(=O)CC)(S(=O)(=O)CC)C,0
+Sweet_train_1678,Clonixin,OC(=O)c1cccnc1Nc1cccc(c1C)Cl,0
+Sweet_train_1679,"Diethyl phthalate, Phthalic Acid Ethyl ester",CCOC(=O)c1ccccc1C(=O)OCC,0
+Sweet_train_1680,Tiaramide Hydrochloride,OCCN1CCN(CC1)C(=O)Cn1c(=O)sc2c1cc(Cl)cc2.Cl,0
+Sweet_train_1681,Meperidine Hydrochloride,CCOC(=O)C1(CCN(CC1)C)c1ccccc1.Cl,0
+Sweet_train_1682,Pelargoninidin chloride,Oc1ccc(cc1)C1=[O]c2cc(O)cc(c2C=C1O)O,0
+Sweet_train_1683,Phenylmethylbarbituric Acid,O=C1NC(=O)NC(=O)C1(C)c1ccccc1,0
+Sweet_train_1684,Myricetind,Oc1cc(O)c2c(c1)oc(c(c2=O)O)c1cc(O)c(c(c1)O)O,0
+Sweet_train_1685,6-nitrosaccharin,[O-][N+](=O)c1ccc2c(c1)S(=O)(=O)NC2=O,0
+Sweet_train_1686,,CCN(CCCN1C(=O)c2c(S1(=O)=O)cccc2)CC,0
+Sweet_train_1687,Chlormetacrine Dihydrochloride,CCN(CC(CNc1c2cc(OC)ccc2nc2c1ccc(c2)Cl)O)CC.Cl.Cl,0
+Sweet_train_1688,"5,7',4'-trimethoxyflavone",COc1ccc(cc1)c1cc(=O)c2c(o1)cc(cc2OC)OC,0
+Sweet_train_1689,Vinbarbital Sodium,CCC=C(C1(CC)C(=O)NC(=O)NC1=O)C.[Na],0
+Sweet_train_1690,,CCCCN1C(=O)c2c(S1(=O)=O)cc(cc2)[N+](=O)[O-],0
+Sweet_train_1691,Sulfamerazine Monosodium salt,Nc1ccc(cc1)S(=O)(=O)Nc1nccc(n1)C.[Na],0
+Sweet_train_1692,Propamidine Isethionate,NC(=N)c1ccc(cc1)OCCCOc1ccc(cc1)C(=N)N.OCCS(=O)(=O)O.OCCS(=O)(=O)O,0
+Sweet_train_1693,Salicylamide,NC(=O)c1ccccc1O,0
+Sweet_train_1694,Barium Chloride Dihydrate,O.O.[Cl-].[Cl-].[Ba+2],0
+Sweet_train_1695,Artemorin,CC1=C[C@H]2OC(=O)C(=C)[C@@H]2CCC(=C)[C@@H](CC1)O,0
+Sweet_train_1696,Eriodictyolb,Oc1cc2OC(CC(=O)c2c(c1)O)c1ccc(c(c1)O)O,0
+Sweet_train_1697,Prunin,OCC1OC(Oc2cc3OC(CC(=O)c3c(c2)O)c2ccc(cc2)O)C(C(C1O)O)O,0
+Sweet_train_1698,Narcobarbital,BrC(=C)CC1(C(C)C)C(=O)NC(=O)N(C1=O)C,0
+Sweet_train_1699,Geranyl propionate,CCC(=O)OCC=C(CCC=C(C)C)C,0
+Sweet_train_1700,Tetracaine Hydrochloride,CCCCNc1ccc(cc1)C(=O)OCCN(C)C.Cl,0
+Sweet_train_1701,Flavone,O=c1cc(oc2c1cccc2)c1ccccc1,0
+Sweet_train_1702,Cyclobarbital,CCC1(C(=O)NC(=NC1=O)[O-])c1ccccc1.CCC1(C(=O)NC(=NC1=O)[O-])c1ccccc1.[Ca+2],0
+Sweet_train_1703,"3,4-Dinitrobenzoic Acid",[O-][N+](=O)c1cc(ccc1[N+](=O)[O-])C(=O)O,0
+Sweet_train_1704,Tiliacorine,COc1cc2CCN(C3c2c2c1Oc1cc4CCN(C(c4cc1O2)Cc1cc(c2cc(C3)ccc2OC)c(O)cc1)C)C,0
+Sweet_train_1705,Sulfamethoxypyridazine,COc1ccc(nn1)NS(=O)(=O)c1ccc(cc1)N,0
+Sweet_train_1706,Ursodiol,O[C@@H]1CC[C@]2([C@@H](C1)C[C@@H]([C@@H]1[C@@H]2CC[C@]2([C@H]1CC[C@@H]2[C@@H](CCC(=O)O)C)C)O)C,0
+Sweet_train_1707,Pemirolast,Cc1cccn2c1ncc(c2=O)c1n[nH]nn1,0
+Sweet_train_1708,Nobiletin,COc1cc(ccc1OC)c1cc(=O)c2c(o1)c(OC)c(c(c2OC)OC)OC,0
+Sweet_train_1709,Eriodictyolchalconec,Oc1cc(O)c(c(c1)O)C(=O)C=Cc1ccc(c(c1)O)O,0
+Sweet_train_1710,Bufotoxin,O=C(NC(C(=O)O)CCCN=C(N)N)CCCCCCC(=O)O[C@H]1CC[C@]2([C@@H](C1)CCC1C2CC[C@]2([C@]1(O)C[C@@H]([C@@H]2c1ccoc(=O)c1)OC(=O)C)C)C,0
+Sweet_train_1711,Arglabin,CC1=CC[C@]23[C@@H]1[C@H]1OC(=O)C(=C)[C@@H]1CC[C@@]3(O2)C,0
+Sweet_train_1712,Chrysin,Oc1cc(O)c2c(c1)oc(cc2=O)c1ccccc1,0
+Sweet_train_1713,Etilefrin Hydrochloride,CCNCC(c1cccc(c1)O)O.Cl,0
+Sweet_train_1714,Sinigrin,C=CCC(=NOS(=O)(=O)[O-])S[C@@H]1O[C@H](CO)[C@H]([C@@H]([C@H]1O)O)O.[K+],0
+Sweet_train_1715,Propallylonal,CC(C1(CC(=C)Br)C(=O)NC(=O)NC1=O)C,0
+Sweet_train_1716,Quinacrine Dihydrochloride dihydrate,CC[NH+](CCCC([NH2+]c1c2cc(OC)ccc2nc2c1ccc(c2)Cl)C)CC.[Cl-].[Cl-],0
+Sweet_train_1717,Guaifenesin,OCC(COc1ccccc1OC)O,0
+Sweet_train_1718,Phenylephrine,CNCC(c1cccc(c1)O)O.Cl,0
+Sweet_train_1719,Cinnamedrine,CN(C(C(c1ccccc1)O)C)CC=Cc1ccccc1,0
+Sweet_train_1720,Galegine,CC(=CCN=C(N)N)C,0
+Sweet_train_1721,Acetylpyrazine,CC(=O)c1cnccn1,0
+Sweet_train_1722,Cis-isocohumulone,CC(=CCC(=O)[C@]1(O)C(=C(C(=O)[C@H]1CC=C(C)C)C(=O)C(C)C)O)C,0
+Sweet_train_1723,Acetylthiourea,CC(=O)NC(=S)N,0
+Sweet_train_1724,Diphenhydramine,CN(CCOC(c1ccccc1)c1ccccc1)C,0
+Sweet_train_1725,Ipodate Sodium salt,[O-]C(=O)CCc1c(I)cc(c(c1I)N=CN(C)C)I.[Na+],0
+Sweet_train_1726,Hydrogen cyanide,C#N,0
+Sweet_train_1727,Dextromethorphan,COc1ccc2c(c1)[C@]13CCCC[C@@H]3[C@@H](C2)N(CC1)C,0
+Sweet_train_1728,Valpromide,CCCC(C(=O)N)CCC,0
+Sweet_train_1729,,CC(c1ccc(cc1)C=NO)C,0
+Sweet_train_1730,Iodinated Glycerol,OCC1COC(O1)C(I)C,0
+Sweet_train_1731,5-hydroxyflavone,Oc1cccc2c1c(=O)cc(o2)c1ccccc1,0
+Sweet_train_1732,Potassium chloride,[Cl-].[K+],0
+Sweet_train_1733,β-Glucogallin,OCC1OC(OC(=O)c2cc(O)c(c(c2)O)O)C(C(C1O)O)O,0
+Sweet_train_1734,Viquidil Hydrochloride,C=CC1CNCCC1CCC(=O)c1ccnc2c1cc(OC)cc2.Cl,0
+Sweet_train_1735,Alverine,OC(=O)C(CC(=O)O)(CC(=O)O)O.CCN(CCCc1ccccc1)CCCc1ccccc1,0
+Sweet_train_1736,Glyciting,OC[C@H]1O[C@@H](Oc2cc3occ(c(=O)c3cc2OC)c2ccc(cc2)O)[C@@H]([C@H]([C@@H]1O)O)O,0
+Sweet_train_1737,6-methoxyluteolinb,COc1c(O)cc2c(c1O)c(=O)cc(o2)c1ccc(c(c1)O)O,0
+Sweet_train_1738,Biochanin Ag,COc1ccc(cc1)c1coc2c(c1=O)c(O)cc(c2)O,0
+Sweet_train_1739,(+/-) Equol,Oc1ccc(cc1)C1COc2c(C1)ccc(c2)O,0
+Sweet_train_1740,Propafenone Hydrochloride,CCCNCC(COc1ccccc1C(=O)CCc1ccccc1)O.Cl,0
+Sweet_train_1741,Topiramate,NS(=O)(=O)OCC12OCC3C(C2OC(O1)(C)C)OC(O3)(C)C,0
+Sweet_train_1742,Magnesium Bromide,[Mg+2].[Br-].[Br-],0
+Sweet_train_1743,Drotebanol,COc1c(OC)ccc2c1C13CCN(C(C2)C3(O)CCC(C1)O)C,0
+Sweet_train_1744,Herbacetin,Oc1ccc(cc1)c1oc2c(O)c(O)cc(c2c(=O)c1O)O,0
+Sweet_train_1745,"Quinine , Quinine hydrochloride",C=C[C@H]1CN2CC[C@H]1C[C@H]2[C@@H](c1ccnc2c1cc(OC)cc2)O.Cl,0
+Sweet_train_1746,Sulfamethoxazole,Nc1ccc(cc1)S(=O)(=O)Nc1noc(c1)C,0
+Sweet_train_1747,Senecionine,CC=C1CC(C)C(C)(O)C(=O)OCC2=CCN3C2C(OC1=O)CC3,0
+Sweet_train_1748,Mibefradil Dihydrochloride,COCC(=O)OC1(CCN(CCCc2nc3c([nH]2)cccc3)C)CCc2c(C1C(C)C)ccc(c2)F.Cl.Cl,0
+Sweet_train_1749,Noscapine,COc1ccc2c(c1OC)C(=O)O[C@@H]2[C@@H]1N(C)CCc2c1c(OC)c1c(c2)OCO1,0
+Sweet_train_1750,Coriamyrtin,O=C1O[C@H]2C([C@@H]1[C@@]1(O)[C@@H]3O[C@@H]3[C@]3([C@]1(C2)C)CO3)C(=C)C,0
+Sweet_train_1751,"Picromycin, pikromycin, albomycetin, amaromycin",CCC1OC(=O)C(C)C(=O)C(C)C(OC2OC(C)CC(C2O)N(C)C)C(CC(C(=O)C=CC1(C)O)C)C,0
+Sweet_train_1752,Amodiaquin Dihydrochloride dihydrate,CCN(Cc1cc(ccc1O)Nc1ccnc2c1ccc(c2)Cl)CC.O.O.Cl.Cl,0
+Sweet_train_1753,Cefazolin Sodium salt,O=C(NC1C(=O)N2C1SCC(=C2C(=O)[O-])CSc1nnc(s1)C)Cn1cnnn1.[Na+],0
+Sweet_train_1754,Dicyclomine Hydrochloride,CCN(CCOC(=O)C1(CCCCC1)C1CCCCC1)CC.Cl,0
+Sweet_train_1755,Pantothenic Acid Calcium salt,OCC(C(C(=O)NCCC(=O)[O-])O)(C)C.OCC(C(C(=O)NCCC(=O)[O-])O)(C)C.[Ca+2],0
+Sweet_train_1756,Acetylgenistin,CC(=O)OC[C@H]1O[C@@H](Oc2cc(O)c3c(c2)occ(c3=O)c2ccc(cc2)O)[C@@H]([C@H]([C@@H]1O)O)O,0
+Sweet_train_1757,,OCC1OC(Oc2ccccc2)C([C@H]([C@@H]1O)O)O,0
+Sweet_train_1758,"3,2-dihydroxychalcone",Oc1cccc(c1)C=CC(=O)c1ccccc1O,0
+Sweet_train_1759,Sulfuretinc,Oc1ccc2c(c1)OC(=Cc1ccc(c(c1)O)O)C2=O,0
+Sweet_train_1760,"Thiamine Hydrochloride, Vitamin b1",OCCc1sc[n+](c1C)Cc1cnc(nc1N)C.Cl.[Cl-],0
+Sweet_train_1761,Sulfisoxazole,Nc1ccc(cc1)S(=O)(=O)Nc1onc(c1C)C,0
+Sweet_train_1762,Pentylenetetrazole,C1CCn2c(CC1)nnn2,0
+Sweet_train_1763,"Terpin cis-Form hydrate, Terpin hydrate, terpinol",CC1(O)CCC(CC1)C(O)(C)C.O,0
+Sweet_train_1764,3-methyl-2-phenylbutyraldehyde,O=CC(c1ccccc1)C(C)C,0
+Sweet_train_1765,4'-hydroxy-6-methoxyflavone,COc1ccc2c(c1)c(=O)cc(o2)c1ccc(cc1)O,0
+Sweet_train_1766,Chloroquine,CCN(CCCC(Nc1ccnc2c1ccc(c2)Cl)C)CC,0
+Sweet_train_1767,Streptomycin,OCC1OC(OC2C(OC3C(O)C(O)C(C(C3N=C(N)N)O)N=C(N)N)OC(C2(O)C=O)C)C(C(C1O)O)NC,0
+Sweet_train_1768,Methylbenzethonium Chloride Monohydrate,Cc1cc(OCCOCC[N+](Cc2ccccc2)(C)C)ccc1C(CC(C)(C)C)(C)C.[Cl-],0
+Sweet_train_1769,"7,8,4-trihydroxyisoflavone",Oc1ccc(cc1)c1coc2c(c1=O)ccc(c2O)O,0
+Sweet_train_1770,Eprazinone Dihydrochloride,CCOC(c1ccccc1)CN1CCN(CC1)CC(C(=O)c1ccccc1)C.Cl.Cl,0
+Sweet_train_1771,,CCCCN(CCN1C(=O)c2c(S1(=O)=O)cccc2)CCCC,0
+Sweet_train_1772,4'-hydroxyflavone,Oc1ccc(cc1)c1cc(=O)c2c(o1)cccc2,0
+Sweet_train_1773,Fentanyl Citrate,OC(=O)C(CC(=O)O)(CC(=O)O)O.CCC(=O)N(c1ccccc1)C1CCN(CC1)CCc1ccccc1,0
+Sweet_train_1774,Methylergonovine Maleate,OC(=O)C=CC(=O)O.CCC(NC(=O)C1CN(C)C2C(=C1)c1cccc3c1c(C2)c[nH]3)CO,0
+Sweet_train_1775,Thiamine,OCCc1sc[n+](c1C)Cc1cnc(nc1N)C,0
+Sweet_train_1776,"2,2,4-trihydroxychalcone",Oc1ccc(c(c1)O)C(=O)C=Cc1ccccc1O,0
+Sweet_train_1777,"γ,γ' -Dipyridyl Dihydrate, gamma,gamma'-Dipyridyl",n1ccc(cc1)c1ccncc1,0
+Sweet_train_1778,Periplocymarin,COC1CC(OC2CCC3(C(C2)(O)CCC2C3CCC3(C2(O)CCC3C2=CC(=O)OC2)C)C)OC(C1O)C,0
+Sweet_train_1779,Coumestrol,Oc1ccc2c(c1)oc(=O)c1c2oc2c1ccc(c2)O,0
+Sweet_train_1780,Dipyridamole,OCCN(c1nc(N2CCCCC2)c2c(n1)c(nc(n2)N(CCO)CCO)N1CCCCC1)CCO,0
+Sweet_train_1781,Retamine,OC1CCCN2C1C1CC(C2)C2N(C1)CCCC2,0
+Sweet_train_1782,Papaverine,COc1ccc(cc1OC)Cc1nccc2c1cc(OC)c(c2)OC,0
+Sweet_train_1783,Melilotoside,OCC1OC(Oc2ccccc2C=CC(=O)O)C(C(C1O)O)O,0
+Sweet_train_1784,Daidzein,Oc1ccc(cc1)c1coc2c(c1=O)ccc(c2)O,0
+Sweet_train_1785,Picric Acid,[O-][N+](=O)c1cc([N+](=O)[O-])c(c(c1)[N+](=O)[O-])O,0
+Sweet_train_1786,Cohumulone,CC(=CCC1=C(O)C(C(=O)C(=C1O)C(=O)C(C)C)(O)CC=C(C)C)C,0
+Sweet_train_1787,"Lupulon, Lupulone",CC(=CCC1=C(O)C(C(=O)C(=C1O)C(=O)CC(C)C)(CC=C(C)C)CC=C(C)C)C,0
+Sweet_train_1788,Nicotine,CN1CCCC1c1cccnc1,0
+Sweet_train_1789,Secobarbital Sodium,CCCC(C1(CC=C)C(=O)[N-]C(=O)NC1=O)C.[Na+],0
+Sweet_train_1790,Fisetin,Oc1ccc2c(c1)oc(c(c2=O)O)c1ccc(c(c1)O)O,0
+Sweet_train_1791,Hexethal Sodium,CCCCCCC1(CC)C(=O)NC(=NC1=O)[O-].[Na+],0
+Sweet_train_1792,Bretylium Tosylate,Cc1ccc(cc1)S(=O)(=O)[O-].CC[N+](Cc1ccccc1Br)(C)C,0
+Sweet_train_1793,,CCCCN(CCN1S(=O)(=O)c2c(S1(=O)=O)cccc2)CCCC,0
+Sweet_train_1794,4-hydroxychalcone,Oc1ccc(cc1)C(=O)C=Cc1ccccc1,0
+Sweet_train_1795,Scillaren,OCC1OC(OC2C(O)C(OC3CCC4(C(=C3)CCC3C4CCC4(C3(O)CCC4c3ccc(=O)oc3)C)C)OC(C2O)C)C(C(C1O)O)O,0
+Sweet_train_1796,Malathion,CCOC(=O)CC(C(=O)OCC)SP(=S)(OC)OC,0
+Sweet_train_1797,Xanthohumol,COc1cc(O)c(c(c1C(=O)C=Cc1ccc(cc1)O)O)CC=C(C)C,0
+Sweet_train_1798,Swertiamarin,C=C[C@H]1[C@@H](OC=C2C1(O)CCOC2=O)O[C@@H]1O[C@H](CO)[C@H]([C@@H]([C@H]1O)O)O,0
+Sweet_train_1799,Pseudoephedrine,OS(=O)(=O)O.CNC(C(c1ccccc1)O)C,0
+Sweet_train_1800,Dimethylthioformamide,S=CN(C)C,0
+Sweet_train_1801,Methimazole,Cn1cc[nH]c1=S,0
+Sweet_train_1802,Isoxsuprine,CC(NC(C(c1ccc(cc1)O)O)C)COc1ccccc1.Cl,0
+Sweet_train_1803,1-Naphthoic acid,OC(=O)c1cccc2c1cccc2,0
+Sweet_train_1804,"4,4'-Oxydi-2-butanol",CC(CCOCCC(O)C)O,0
+Sweet_train_1805,Scutellarein,Oc1ccc(cc1)c1cc(=O)c2c(o1)cc(c(c2O)O)O,0
+Sweet_train_1806,Goitrin,C=CC1CNC(=S)O1,0
+Sweet_train_1807,Homocamfin,CC1=CC(=O)CC(C1)C(C)C,0
+Sweet_train_1808,Strychnine,O=C1C[C@@H]2OCC=C3[C@H]4[C@@H]2[C@@H]2N1c1ccccc1[C@]12CCN([C@H]1C4)C3,0
+Sweet_train_1809,Nialamide,O=C(NCc1ccccc1)CCNNC(=O)c1ccncc1,0
+Sweet_train_1810,Cyclexedrine Hydrochloride,CNCC(C1CCCCC1)C.Cl,0
+Sweet_train_1811,Isoeugenyl methyl ether,CC=Cc1ccc(c(c1)OC)OC,0
+Sweet_train_1812,Aconine,COCC12CN(CC)[C@@H]3C4([C@@H]2C(OC)C3[C@@]2([C@@H]3[C@H]4C[C@@](C3O)(C(C2O)OC)O)O)C(CC1O)OC,0
+Sweet_train_1813,Aristolochic acid,COc1cccc2c1cc([N+](=O)[O-])c1c2c2OCOc2cc1C(=O)O,0
+Sweet_train_1814,Dicumarol,Oc1oc2ccccc2c(=O)c1Cc1c(O)oc2c(c1=O)cccc2,0
+Sweet_train_1815,Norleucine D(-)-Form,CCCCC(C(=O)O)N,0
+Sweet_train_1816,D-camphor,O=C1C[C@@H]2C([C@@]1(C)CC2)(C)C,0
+Sweet_train_1817,Sodium_thiocyanate,[S-][11C]#N.[Na+],0
+Sweet_train_1818,"3,5-Diiodosalicylic Acid",Ic1cc(I)c(c(c1)C(=O)O)O,0
+Sweet_train_1819,Azathioprine,Cn1cnc(c1Sc1ncnc2c1[nH]cn2)[N+](=O)[O-],0
+Sweet_train_1820,Trp-leu,CC(C[C@@H](C(=O)O)NC(=O)[C@@H](Cc1c[nH]c2c1cccc2)N)C,0
+Sweet_train_1821,Colupulone,CC(=CCC1=C(O)C(C(=O)C(=C1O)C(=O)C(C)C)(CC=C(C)C)CC=C(C)C)C,0
+Sweet_train_1822,Pipradrol Hydrochloride,OC(c1ccccc1)(c1ccccc1)C1CCCCN1.Cl,0
+Sweet_train_1823,"6,4'-dihydroxyflavone",Oc1ccc(cc1)c1cc(=O)c2c(o1)ccc(c2)O,0
+Sweet_train_1824,Mersalyl,COC(CNC(=O)c1ccccc1OCC(=O)[O-])C[Hg].O.[Na+],0
+Sweet_train_1825,Glucovanillin,OCC1OC(Oc2ccc(cc2OC)C=O)C(C(C1O)O)O,0
+Sweet_train_1826,Amprotropine Phosphate,OP(=O)(O)O.OCC(c1ccccc1)C(=O)OCC(CN(CC)CC)(C)C,0
+Sweet_train_1827,Arecoline Hydrobromide,COC(=O)C1=CCCN(C1)C.Br,0
+Sweet_train_1828,(-)-alpha Thujone,O=C1C[C@]2([C@@H]([C@@H]1C)C2)C(C)C,0
+Sweet_train_1829,"5,7'-dimethoxyflavonee",COc1cc(OC)c2c(c1)oc(cc2=O)c1ccccc1,0
+Sweet_train_1830,Hg-12,COC1CC(OC2CC[C@]3(C(=CCC4C3CC(OC(=O)/C(=C/C)/C)[C@]3([C@]4(O)CCC3C(=O)C)C)C2)C)OC(C1OC1CC(OC)C(C(O1)C)OC1OC(C)C(C(C1O)OC)O)C,0
+Sweet_train_1831,Magnesium Sulfate Heptahydrate,[O-]S(=O)(=O)[O-].O.O.O.O.O.O.O.[Mg+2],0
+Sweet_train_1832,Pholcodine,CN1CCC23C4C1Cc1c3c(OC2C(C=C4)O)c(cc1)OCCN1CCOCC1,0
+Sweet_train_1833,Plaunotol,OCC=C(CCC=C(CCC=C(CCC=C(C)C)C)CO)C,0
+Sweet_train_1834,Trans-isoadhumulone,CC[C@@H](C(=O)C1=C(O)[C@]([C@@H](C1=O)CC=C(C)C)(O)C(=O)CC=C(C)C)C,0
+Sweet_train_1835,"7,3',4'-trihydroxyflavone",Oc1ccc2c(c1)oc(cc2=O)c1ccc(c(c1)O)O,0
+Sweet_train_1836,Butalbital,C=CCC1(CC(C)C)C(=O)NC(=O)NC1=O,0
+Sweet_train_1837,Warfarin Sodium salt,CC(=O)CC(c1c(=O)oc2c(c1[O-])cccc2)c1ccccc1.[Na+],0
+Sweet_train_1838,Prednisone,OCC(=O)[C@@]1(O)CC[C@@H]2[C@]1(C)CC(=O)[C@H]1[C@H]2CCC2=CC(=O)C=C[C@]12C,0
+Sweet_train_1839,Veatchine,C=C1C2CCC3C(C1O)(C2)CCC1C23CCCC1(C)CN1C2OCC1,0
+Sweet_train_1840,Ginkgolide A,O=C1OC2C(C1C)(O)C13C4(C2)C(OC3=O)CC(C24C(O1)OC(=O)C2O)C(C)(C)C,0
+Sweet_train_1841,"Phe-phe-phe, Phenylalanyl-phenylalanyl-phenylalanine",NC(C(=O)NC(C(=O)NC(C(=O)O)Cc1ccccc1)Cc1ccccc1)Cc1ccccc1,0
+Sweet_train_1842,Tricetin,Oc1cc(O)c2c(c1)oc(cc2=O)c1cc(O)c(c(c1)O)O,0
+Sweet_train_1843,Methamphetamine Hydrochloride,CNC(Cc1ccccc1)C.Cl,0
+Sweet_train_1844,Pentamidine Isethionate,NC(=N)c1ccc(cc1)OCCCCCOc1ccc(cc1)C(=N)N.OCCS(=O)(=O)O.OCCS(=O)(=O)O,0
+Sweet_train_1845,Trp-trp,O=C([C@@H](Cc1c[nH]c2c1cccc2)N)N[C@@H](C(=O)O)Cc1c[nH]c2c1cccc2,0
+Sweet_train_1846,,C=CCN1C(=O)c2c(S1(=O)=O)cc(cc2)[N+](=O)[O-],0
+Sweet_train_1847,Apigenin,Oc1ccc(cc1)c1cc(=O)c2c(o1)cc(cc2O)O,0
+Sweet_train_1848,"4,2,5-trihydroxychalconee",Oc1ccc(cc1)C=CC(=O)c1cc(O)ccc1O,0
+Sweet_train_1849,Nikethamide,CCN(C(=O)c1cccnc1)CC,0
+Sweet_train_1850,Lomefloxacin,CCn1cc(C(=O)O)c(=O)c2c1c(F)c(N1CCNC(C1)C)c(c2)F,0
+Sweet_train_1851,Fennel oil,O=C1C2(C)CCC(C1(C)C)C2.COc1ccc(cc1)CC=C.CC=Cc1ccc(cc1)OC,0
+Sweet_train_1852,Alpha-Linolenic Acid,CCC=CCC=CCC=CCCCCCCCC(=O)O,0
+Sweet_train_1853,Phenyl beta-D-glucopyranoside,OC[C@H]1O[C@@H](Oc2ccccc2)[C@@H]([C@H]([C@@H]1O)O)O,0
+Sweet_train_1854,6-Methyl-2-thiouracil,Cc1cc(O)nc(n1)S,0
+Sweet_train_1855,Quinazoline,c1ccc2c(c1)ncnc2,0
+Sweet_train_1856,Chloral Hydrate,OC(C(Cl)(Cl)Cl)O,0
+Sweet_train_1857,Magnesium Lactate Trihydrate,[O-]C(=O)C(C)[O-].[O-]C(=O)C(C)[O-].[Mg+2],0
+Sweet_train_1858,Procainamid,CCN(CCNC(=O)c1ccc(cc1)N)CC,0
+Sweet_train_1859,"(-)-epigallocatechin (EGC), epigallocatechin, Gallocatechol",Oc1cc2O[C@H](c3cc(O)c(c(c3)O)O)[C@@H](Cc2c(c1)O)O,0
+Sweet_train_1860,Liquiritigenin,Oc1ccc(cc1)C1CC(=O)c2c(O1)cc(cc2)O,0
+Sweet_train_1861,Atranorin,COC(=O)c1c(C)cc(c(c1O)C)OC(=O)c1c(C)cc(c(c1O)C=O)O,0
+Sweet_train_1862,Berberine,COc1c(OC)ccc2c1c[n+]1CCc3c(c1c2)cc1c(c3)OCO1,0
+Sweet_train_1863,Sodium Bromide,[Na+].[Br-],0
+Sweet_train_1864,Dodecarbonium Chloride,CCCCCCCCCCCCNC(=O)C[N+](Cc1ccccc1)(C)C.[Cl-],0
+Sweet_train_1865,Columbin,O=C1OC(CC2(C1CCC1(C2C2C=CC1(O)C(=O)O2)C)C)c1cocc1,0
+Sweet_train_1866,Sulfur dioxide,O=S=O,0
+Sweet_train_1867,Citral (neral),O=CC=C(CCC=C(C)C)C,0
+Sweet_train_1868,,CCN(CCN1C(=O)c2c(S1(=O)=O)cccc2)CC,0
+Sweet_train_1869,Amphetamine Sulfate,OS(=O)(=O)O.CC(Cc1ccccc1)N.CC(Cc1ccccc1)N,0
+Sweet_train_1870,Artemisin,OC1CC2(C)C=CC(=O)C(=C2C2C1C(C)C(=O)O2)C,0
+Sweet_train_1871,Glaucarubin,CCC(C(=O)OC1C(=O)OC2C34C1C(C)C(O)C(C4C1(C(C2)C(=CC(C1O)O)C)C)(OC3)O)(O)C,0
+Sweet_train_1872,Enalapril,CCOC(=O)[C@@H](N[C@H](C(=O)N1CCC[C@H]1C(=O)O)C)CCc1ccccc1,0
+Sweet_train_1873,Glucobrassicin,OCC1OC(SC(=NOS(=O)(=O)O)Cc2c[nH]c3c2cccc3)C(C(C1O)O)O,0
+Sweet_train_1874,"Quinine , Quinine bimuriate, Quinine dihydrochloride",C=C[C@H]1CN2CC[C@H]1C[C@H]2[C@@H](c1ccnc2c1cc(OC)cc2)O.Cl.Cl,0
+Sweet_train_1875,Sulfobromophthalein Sodium,Brc1c(Br)c(Br)c2c(c1Br)C(=O)OC2(c1ccc(c(c1)S(=O)(=O)[O-])O)c1ccc(c(c1)S(=O)(=O)[O-])O.[Na+].[Na+],0
+Sweet_train_1876,Erythromycin,CC[C@H]1OC(=O)[C@H](C)[C@@H](O[C@@H]2O[C@@H](C)[C@@H]([C@](C2)(C)OC)O)[C@H](C)[C@@H](O[C@@H]2O[C@H](C)C[C@@H]([C@H]2O)N(C)C)[C@](C[C@H](C(=O)[C@@H]([C@H]([C@]1(C)O)O)C)C)(C)O,0
+Sweet_train_1877,Retigabine,CCOC(=O)Nc1ccc(cc1N)NCc1ccc(cc1)F,0
+Sweet_train_1878,niclosamide,Clc1ccc(c(c1)C(=O)Nc1ccc(cc1Cl)[N+](=O)[O-])O,0
+Sweet_train_1879,fluoxymesterone,O=C1CC[C@]2(C(=C1)CC[C@@H]1[C@]2(F)[C@@H](O)C[C@]2([C@H]1CC[C@]2(C)O)C)C,0
+Sweet_train_1880,MERCUROUS ION DIIODIDE,[I-].[I-].[Hg+].[Hg+],0
+Sweet_train_1881,CHLORPHENESIN CARBAMATE,OC(COC(=O)N)COc1ccc(cc1)Cl,0
+Sweet_train_1882,BITOSCANATE,S=C=Nc1ccc(cc1)N=C=S,0
+Sweet_train_1883,PYRANTEL,CN1CCCN=C1/C=C/c1cccs1,0
+Sweet_train_1884,COUMATETRALYL,O=c1oc2ccccc2c(c1C1CCCc2c1cccc2)O,0
+Sweet_train_1885,TRIMAGNESIUM PHOSPHATE,[O-]P(=O)([O-])[O-].[O-]P(=O)([O-])[O-].[Mg+2].[Mg+2].[Mg+2],0
+Sweet_train_1886,benzoic acid,OC(=O)c1ccccc1,0
+Sweet_train_1887,zonisamide,NS(=O)(=O)Cc1noc2c1cccc2,0
+Sweet_train_1888,thiabendazole,c1scc(n1)c1nc2c([nH]1)cccc2,0
+Sweet_train_1889,sorbic acid,C/C=C/C=C/C(=O)O,0
+Sweet_train_1890,Oxygen,O=O,0
+Sweet_train_1891,MERCUROUS ION DIBROMIDE,[Br-].[Br-].[Hg+].[Hg+],0
+Sweet_train_1892,PINDONE,O=C(C(C)(C)C)C1C(=O)c2c(C1=O)cccc2,0
+Sweet_train_1893,IOPANOIC ACID,CCC(C(=O)O)Cc1c(I)cc(c(c1I)N)I,0
+Sweet_train_1894,methane,C,0
+Sweet_train_1895,AgI,[Ag+].[I-],0
+Sweet_train_1896,carbon monoxide,[C-]#[O+],0
+Sweet_train_1897,BARIUM SULFATE,[O-]S(=O)(=O)[O-].[Ba+2],0
+Sweet_train_1898,SARIN,CC(OP(=O)(F)C)C,0
+Sweet_train_1899,TITANIUM DIOXIDE,O=[Ti]=O,0
+Sweet_train_1900,zinc(II)cyanide,[C-]#N.[C-]#N.[Zn+2],0
+Sweet_train_1901,ribavirin,OC[C@H]1O[C@H]([C@@H]([C@@H]1O)O)n1cnc(n1)C(=O)N,0
+Sweet_train_1902,Tocodilydrin,CC([NH2+]C(C(c1ccc(cc1)O)O)C)CCc1ccccc1.[Cl-],0
+Sweet_train_1903,Helium,[He],0
+Sweet_train_1904,Bi(NO3)3,[O-][N+](=O)O[Bi](O[N+](=O)[O-])O[N+](=O)[O-],0
+Sweet_train_1905,methyclothiazide,ClCC1Nc2cc(Cl)c(cc2S(=O)(=O)N1C)S(=O)(=O)N,0
+Sweet_train_1906,ACENOCOUMAROL,CC(=O)CC(c1c(=O)oc2c(c1O)cccc2)c1ccc(cc1)[N+](=O)[O-],0
+Sweet_train_1907,POTASSIUM BROMATE,[O-][Br](=O)=O.[K+],0
+Sweet_train_1908,primidone,CCC1(C(=O)NCNC1=O)c1ccccc1,0
+Sweet_train_1909,STRONTIUM CARBONATE,[O-]C(=O)[O-].[Sr+2],0
+Sweet_train_1910,Radon,[Rn],0
+Sweet_train_1911,4-Chlorophenyl phenyl sulfone,Clc1ccc(cc1)S(=O)(=O)c1ccccc1,0
+Sweet_train_1912,MAGNESIUM STEARATE,CCCCCCCCCCCCCCCCCC(=O)[O-].CCCCCCCCCCCCCCCCCC(=O)[O-].[Mg+2],0
+Sweet_train_1913,BARIUM CARBONATE,[O-]C(=O)[O-].[Ba+2],0
+Sweet_train_1914,bisacodyl,CC(=O)Oc1ccc(cc1)C(c1ccccn1)c1ccc(cc1)OC(=O)C,0
+Sweet_train_1915,Trisenox,[O-2].[O-2].[O-2].[AsH3+3].[AsH3+3],0
+Sweet_train_1916,phenacemide,O=C(Cc1ccccc1)NC(=O)N,0
+Sweet_train_1917,Sodium hexafluorosilicate,F[Si-2](F)(F)(F)(F)F.[Na+].[Na+],0
+Sweet_train_1918,Hydrogen,[H][H],0
+Sweet_train_1919,Butyl phthalyl butyl glycolate,CCCCOC(=O)COC(=O)c1ccccc1C(=O)OCCCC,0
+Sweet_train_1920,VINYL ALCOHOL,OC=C,0
+Sweet_train_1921,furosemide,OC(=O)c1cc(c(cc1NCc1ccco1)Cl)S(=O)(=O)N,0
+Sweet_train_1922,metolazone,CC1Nc2cc(Cl)c(cc2C(=O)N1c1ccccc1C)S(=O)(=O)N,0
+Sweet_train_1923,Triolein,CCCCCCCC/C=C\CCCCCCCC(=O)OC(COC(=O)CCCCCCC/C=C\CCCCCCCC)COC(=O)CCCCCCC/C=C\CCCCCCCC,0
+Sweet_train_1924,"2,6-Di-tert-butyl-4-methylphenol",Cc1cc(c(c(c1)C(C)(C)C)O)C(C)(C)C,0
+Sweet_train_1925,allantoin,NC(=O)NC1NC(=O)NC1=O,0
+Sweet_train_1926,hydrogen sulfide,S,0
+Sweet_train_1927,Argentous cyanide,[C-]#N.[Ag+],0
+Sweet_train_1928,ethylestrenol,CC[C@]1(O)CC[C@@H]2[C@]1(C)CC[C@H]1[C@H]2CCC2=CCCC[C@H]12,0
+Sweet_train_1929,Lauroyl peroxide,CCCCCCCCCCCC(=O)OOC(=O)CCCCCCCCCCC,0
+Sweet_train_1930,SULFUR HEXAFLUORIDE,FS(F)(F)(F)(F)F,0
+Sweet_train_1931,Argon,[Ar],0
+Sweet_train_1932,6-aminohexanoic acid,NCCCCCC(=O)O,0
+Sweet_train_1933,droperidol,Fc1ccc(cc1)C(=O)CCCN1CCC(=CC1)n1c(=O)[nH]c2c1cccc2,0
+Sweet_train_1934,sulfasalazine,OC(=O)C1=C/C(=N/Nc2ccc(cc2)S(=O)(=O)Nc2ccccn2)/C=CC1=O,0
+Sweet_train_1935,Neon,[Ne],0
+Sweet_train_1936,BENZOYL PEROXIDE,O=C(c1ccccc1)OOC(=O)c1ccccc1,0
+Sweet_train_1937,Nitrogen,N#N,0
+Sweet_train_1938,DL-DOPA,OC(=O)C(Cc1ccc(c(c1)O)O)N,0
+Sweet_train_1939,CALCIUM GLUCONATE,OC[C@H]([C@H]([C@@H]([C@H](C(=O)[O-])O)O)O)O.OC[C@H]([C@H]([C@@H]([C@H](C(=O)[O-])O)O)O)O.[Ca+2],0
+Sweet_train_1940,Mephobarbital,CCC1(C(=O)NC(=O)N(C1=O)C)c1ccccc1,0
+Sweet_train_1941,CALUSTERONE,O=C1CC[C@]2(C(=C1)C[C@@H]([C@@H]1[C@@H]2CC[C@]2([C@H]1CC[C@]2(C)O)C)C)C,0
+Sweet_train_1942,Mercury(+2) Cation Diiodide,[I-].[I-].[Hg+2],0
+Sweet_train_1943,TRISTEARIN,CCCCCCCCCCCCCCCCCC(=O)OC(COC(=O)CCCCCCCCCCCCCCCCC)COC(=O)CCCCCCCCCCCCCCCCC,0
+Sweet_train_1944,CARBROMAL,CCC(C(=O)NC(=O)N)(CC)Br,0
+Sweet_train_1945,Lysergide,CCN(C(=O)[C@H]1CN(C)[C@H]2C(=C1)c1cccc3c1c(C2)c[nH]3)CC,0
+Sweet_train_1946,water,O,0
+Sweet_train_1947,hexachlorophene,Clc1cc(Cl)c(c(c1O)Cc1c(O)c(Cl)cc(c1Cl)Cl)Cl,0
+Sweet_train_1948,PHENOTHIAZINE,c1ccc2c(c1)Sc1c(N2)cccc1,0
+Sweet_train_1949,bergapten,COc1c2ccc(=O)oc2cc2c1cco2,0
+Sweet_train_1950,isopimpinellin,COc1c2ccc(=O)oc2c(c2c1cco2)OC,0
+Sweet_train_1951,skimmianine,COc1ccc2c(c1OC)nc1c(c2OC)cco1,0
+Sweet_train_1952,skimmianine,COc1ccc2c(c1OC)[nH+]c1c(c2OC)cco1,0
+Sweet_train_1953,Allyl hexanoate,CCCCCC(=O)OCC=C,1
+Sweet_train_1954,DIMETHYL SUCCINATE,COC(=O)CCC(=O)OC,1
+Sweet_train_1955,S-Ethyl thioacetate,CCSC(=O)C,1
+Sweet_train_1956,Citronellyl butyrate,CCCC(=O)OCCC(CCC=C(C)C)C,1
+Sweet_train_1957,3658-77-3,CC1OC(=C(C1=O)O)C,1
+Sweet_train_1958,Butyl acetate,CCCCOC(=O)C,1
+Sweet_train_1959,104-09-6,O=CCc1ccc(cc1)C,1
+Sweet_train_1960,Butyl isobutyrate,CCCCOC(=O)C(C)C,1
+Sweet_train_1961,alpha-Angelica lactone,O=C1CC=C(O1)C,1
+Sweet_train_1962,Maltol propionate,CCC(=O)Oc1c(C)occc1=O,1
+Sweet_train_1963,PENTYL BUTYRATE,CCCCCOC(=O)CCC,1
+Sweet_train_1964,2-METHYLBUTYL 2-METHYLBUTYRATE,CCC(COC(=O)C(CC)C)C,1
+Sweet_train_1965,5-METHYLFURFURAL,Cc1ccc(o1)C=O,1
+Sweet_train_1966,4-Methoxybenzyl formate,COc1ccc(cc1)COC=O,1
+Sweet_train_1967,CYCLOHEXYL PROPIONATE,CCC(=O)OC1CCCCC1,1
+Sweet_train_1968,3-Methyl-2-butenal,O=CC=C(C)C,1
+Sweet_train_1969,4-Ethyl-2-methoxyphenol,CCc1ccc(c(c1)OC)O,1
+Sweet_train_1970,Methyl 2-furoate,COC(=O)c1ccco1,1
+Sweet_train_1971,ETHYL PROPIONATE,CCOC(=O)CC,1
+Sweet_train_1972,ETHYL DECANOATE,CCCCCCCCCC(=O)OCC,1
+Sweet_train_1973,Prenyl acetate,CC(=O)OCC=C(C)C,1
+Sweet_train_1974,ALLYL ISOVALERATE,C=CCOC(=O)CC(C)C,1
+Sweet_train_1975,Linalyl isobutyrate,C=CC(OC(=O)C(C)C)(CCC=C(C)C)C,1
+Sweet_train_1976,Hexyl isobutyrate,CCCCCCOC(=O)C(C)C,1
+Sweet_train_1977,Propyl heptanoate,CCCCCCC(=O)OCCC,1
+Sweet_train_1978,Hedione,CCCCCC1C(CCC1=O)CC(=O)OC,1
+Sweet_train_1979,PROPYL ISOBUTYRATE,CCCOC(=O)C(C)C,1
+Sweet_train_1980,"2,3-butanedione",CC(=O)C(=O)C,1
+Sweet_train_1981,gamma-Heptalactone,CCCC1CCC(=O)O1,1
+Sweet_train_1982,"D,D-Neotame",COC(=O)[C@@H](Cc1ccccc1)NC(=O)[C@@H](CC(=O)O)NCCC(C)(C)C,1
+Sweet_train_1983,ETHYL LACTATE,CCOC(=O)C(O)C,1
+Sweet_train_1984,METHYL 4-METHYLPENTANOATE,COC(=O)CCC(C)C,1
+Sweet_train_1985,Geranyl isobutyrate,C/C(=C\COC(=O)C(C)C)/CCC=C(C)C,1
+Sweet_train_1986,Phenethyl acetate,CC(=O)OCCc1ccccc1,1
+Sweet_train_1987,Ethyl pentanoate,CCCCC(=O)OCC,1
+Sweet_train_1988,gamma-Caprolactone,CCC1CCC(=O)O1,1
+Sweet_train_1989,Ethyl 4-methoxybenzoate,CCOC(=O)c1ccc(cc1)OC,1
+Sweet_train_1990,28664-35-9,CC1OC(=O)C(=C1C)O,1
+Sweet_train_1991,2-(4-methylphenyl)propan-2-ol,Cc1ccc(cc1)C(O)(C)C,1
+Sweet_train_1992,METHYL ISOBUTYRATE,COC(=O)C(C)C,1
+Sweet_train_1993,PROPYL HEXANOATE,CCCCCC(=O)OCCC,1
+Sweet_train_1994,21835-01-8,CCC1=C(O)C(=O)CC1,1
+Sweet_train_1995,6-Pentyl-2H-pyran-2-one,CCCCCc1cccc(=O)o1,1
+Sweet_train_1996,Vanillyl alcohol,COc1cc(CO)ccc1O,1
+Sweet_train_1997,ISOBUTYL ISOVALERATE,CC(COC(=O)CC(C)C)C,1
+Sweet_train_1998,Estragole,COc1ccc(cc1)CC=C,1
+Sweet_train_1999,2-Ethylbutanal,CCC(C=O)CC,1
+Sweet_train_2000,Ethyl methyl-p-tolylglycidate,CCOC(=O)C1OC1(C)c1ccc(cc1)C,1
+Sweet_train_2001,Isoamyl butyrate,CCCC(=O)OCCC(C)C,1
+Sweet_train_2002,Isobutyl phenylacetate,CC(COC(=O)Cc1ccccc1)C,1
+Sweet_train_2003,"3,4-Dimethoxybenzaldehyde",COc1cc(C=O)ccc1OC,1
+Sweet_train_2004,Allyl alpha-ionone,C=CCCC(=O)/C=C/C1C(=CCCC1(C)C)C,1
+Sweet_train_2005,ETHYL SORBATE,CCOC(=O)/C=C/C=C/C,1
+Sweet_train_2006,Dihydrojasmone,CCCCCC1=C(C)CCC1=O,1
+Sweet_train_2007,4-Formyl-2-methoxyphenyl acetate,COc1cc(C=O)ccc1OC(=O)C,1
+Sweet_train_2008,ISOBUTYL FORMATE,O=COCC(C)C,1
+Sweet_train_2009,Hydroxycitronellal,O=CCC(CCCC(O)(C)C)C,1
+Sweet_train_2010,PERILLALDEHYDE,O=CC1=CCC(CC1)C(=C)C,1
+Sweet_train_2011,Cinnamyl isobutyrate,CC(C(=O)OC/C=C/c1ccccc1)C,1
+Sweet_train_2012,Ethyl 3-(2-furyl)propionate,CCOC(=O)CCc1ccco1,1
+Sweet_train_2013,2705-87-5,C=CCOC(=O)CCC1CCCCC1,1
+Sweet_train_2014,L-glutamine,NC(=O)CC[C@@H](C(=O)O)N,1
+Sweet_train_2015,methylglyoxal,O=CC(=O)C,1
+Sweet_train_2016,1-HEPTEN-3-OL,CCCCC(C=C)O,1
+Sweet_train_2017,Benzyl butyrate,CCCC(=O)OCc1ccccc1,1
+Sweet_train_2018,Methyl trans-2-octenoate,CCCCC/C=C/C(=O)OC,1
+Sweet_train_2019,Butyl butyrate,CCCCOC(=O)CCC,1
+Sweet_train_2020,2-Ethyl-4-hydroxy-5-methyl-3(2H)-furanone,CCC1OC(=C(C1=O)O)C,1
+Sweet_train_2021,Guaiacyl phenylacetate,COc1ccccc1OC(=O)Cc1ccccc1,1
+Sweet_train_2022,PHENYLACETIC ACID,OC(=O)Cc1ccccc1,1
+Sweet_train_2023,Benzyl isobutyrate,CC(C(=O)OCc1ccccc1)C,1
+Sweet_train_2024,3-Methylbutyl 2-methylbutanoate,CCC(C(=O)OCCC(C)C)C,1
+Sweet_train_2025,Ethyl methyl sulfide,CSCC,1
+Sweet_train_2026,PENTYL HEXANOATE,CCCCCOC(=O)CCCCC,1
+Sweet_train_2027,3-Ethoxy-4-hydroxybenzaldehyde,CCOc1cc(C=O)ccc1O,1
+Sweet_train_2028,DIETHYL MALONATE,CCOC(=O)CC(=O)OCC,1
+Sweet_train_2029,2-METHYLBUTYL ACETATE,CCC(COC(=O)C)C,1
+Sweet_train_2030,Ethyl 3-oxohexanoate,CCCC(=O)CC(=O)OCC,1
+Sweet_train_2031,Isobutyl hexanoate,CCCCCC(=O)OCC(C)C,1
+Sweet_train_2032,Hexyl phenylacetate,CCCCCCOC(=O)Cc1ccccc1,1
+Sweet_train_2033,2-Phenylethyl hexanoate,CCCCCC(=O)OCCc1ccccc1,1
+Sweet_train_2034,METHYL PHENYLACETATE,COC(=O)Cc1ccccc1,1
+Sweet_train_2035,Ethyl hex-2-enoate,CCC/C=C/C(=O)OCC,1
+Sweet_train_2036,beta-alanine,NCCC(=O)O,1
+Sweet_train_2037,MALTOL,O=c1ccoc(c1O)C,1
+Sweet_train_2038,ISOBUTYL ANTHRANILATE,CC(COC(=O)c1ccccc1N)C,1
+Sweet_train_2039,Isopentyl octanoate,CCCCCCCC(=O)OCCC(C)C,1
+Sweet_train_2040,4-Methoxyphenylacetone,COc1ccc(cc1)CC(=O)C,1
+Sweet_train_2041,4-Propylanisole,CCCc1ccc(cc1)OC,1
+Sweet_train_2042,ETHYL PYRUVATE,CCOC(=O)C(=O)C,1
+Sweet_train_2043,Geranyl butyrate,CCCC(=O)OC/C=C(/CCC=C(C)C)\C,1
+Sweet_train_2044,vanillin,COc1cc(C=O)ccc1O,1
+Sweet_train_2045,Maltol isobutyrate,O=C(C(C)C)Oc1c(C)occc1=O,1
+Sweet_train_2046,Buxinol,CCCCC/C(=C\c1ccccc1)/CO,1
+Sweet_train_2047,LEVULINIC ACID,CC(=O)CCC(=O)O,1
+Sweet_train_2048,D-Limonene,CC1=CC[C@@H](CC1)C(=C)C,1
+Sweet_train_2049,Isobutyl butyrate,CCCC(=O)OCC(C)C,1
+Sweet_train_2050,2-Phenylethyl octanoate,CCCCCCCC(=O)OCCc1ccccc1,1
+Sweet_train_2051,"3-Methylcyclopentane-1,2-dione",CC1CCC(=O)C1=O,1
+Sweet_train_2052,cis-3-Hexenyl isobutyrate,CC/C=C\CCOC(=O)C(C)C,1
+Sweet_train_2053,acetoin,CC(=O)C(O)C,1
+Sweet_train_2054,Benzyl isovalerate,CC(CC(=O)OCc1ccccc1)C,1
+Sweet_train_2055,Neryl isobutyrate,C/C(=C/COC(=O)C(C)C)/CCC=C(C)C,1
+Sweet_train_2056,Octyl propionate,CCCCCCCCOC(=O)CC,1
+Sweet_train_2057,Isopropyl butyrate,CCCC(=O)OC(C)C,1
+Sweet_train_2058,Butyl pentanoate,CCCCOC(=O)CCCC,1
+Sweet_train_2059,4-Methoxybenzyl acetate,COc1ccc(cc1)COC(=O)C,1
+Sweet_train_2060,2-Pentanone,CCCC(=O)C,1
+Sweet_train_2061,Ethyl tetradecanoate,CCCCCCCCCCCCCC(=O)OCC,1
+Sweet_train_2062,68527-76-4,CCOc1cc(ccc1O)C1OCC(O1)C,1
+Sweet_train_2063,Propyl butyrate,CCCOC(=O)CCC,1
+Sweet_train_2064,NONANOIC ACID,CCCCCCCCC(=O)O,1
+Sweet_train_2065,Isopropyl 2-methylbutyrate,CCC(C(=O)OC(C)C)C,1
+Sweet_train_2066,ETHYL ACETATE,CCOC(=O)C,1
+Sweet_train_2067,Propyl 2-furanacrylate,CCCOC(=O)/C=C\c1ccco1,1
+Sweet_train_2068,698-10-2,CCC1OC(=O)C(=C1C)O,1
+Sweet_train_2069,ISOPROPYL FORMATE,O=COC(C)C,1
+Sweet_train_2070,4-Methylphenyl dodecanoate,CCCCCCCCCCCC(=O)Oc1ccc(cc1)C,1
+Sweet_train_2071,"2,4-HEXADIENAL",C/C=C/C=C/C=O,1
+Sweet_train_2072,METHYL VALERATE,CCCCC(=O)OC,1
+Sweet_train_2073,delta-Tetradecalactone,CCCCCCCCCC1CCCC(=O)O1,1
+Sweet_train_2074,Dihydrocarveol,CC(=C)C1CCC(C(C1)O)C,1
+Sweet_train_2075,4'-Methylacetophenone,Cc1ccc(cc1)C(=O)C,1
+Sweet_train_2076,BUTYL ANTHRANILATE,CCCCOC(=O)c1ccccc1N,1
+Sweet_train_2077,CYCLOHEXYL ACETATE,CC(=O)OC1CCCCC1,1
+Sweet_train_2078,methyl salicylate,COC(=O)c1ccccc1O,1
+Sweet_train_2079,TIGLIC ACID,C/C(=C\C)/C(=O)O,1
+Sweet_train_2080,Allyl butyrate,CCCC(=O)OCC=C,1
+Sweet_train_2081,Isopentyl benzoate,CC(CCOC(=O)c1ccccc1)C,1
+Sweet_train_2082,3-PROPYLIDENEPHTHALIDE,CC/C=C/1\OC(=O)c2c1cccc2,1
+Sweet_train_2083,2-oxobutanoic acid,CCC(=O)C(=O)O,1
+Sweet_train_2084,Furfuryl pentanoate,CCCCC(=O)OCc1ccco1,1
+Sweet_train_2085,Ethylene brassylate,O=C1CCCCCCCCCCCC(=O)OCCO1,1
+Sweet_train_2086,ETHYL BUTYRATE,CCCC(=O)OCC,1
+Sweet_train_2087,"3,5-Dimethyl-1,2-cyclopentanedione",CC1CC(C(=O)C1=O)C,1
+Sweet_train_2088,"4-Methyl-2-pentyl-1,3-dioxolane",CCCCCC1OCC(O1)C,1
+Sweet_train_2089,Ethyl 3-hydroxyhexanoate,CCCC(CC(=O)OCC)O,1
+Sweet_train_2090,Acetyl isobutyryl,CC(C(=O)C(=O)C)C,1
+Sweet_train_2091,Isoamyl isobutyrate,CC(CCOC(=O)C(C)C)C,1
+Sweet_train_2092,ETHYL ISOVALERATE,CCOC(=O)CC(C)C,1
+Sweet_train_2093,Dihydrojasmone lactone,CCCCCCC1(C)CCC(=O)O1,1
+Sweet_train_2094,Dehydrozingerone,COc1cc(/C=C/C(=O)C)ccc1O,1
+Sweet_train_2095,FURFURAL,O=Cc1ccco1,1
+Sweet_train_2096,Ethyl salicylate,CCOC(=O)c1ccccc1O,1
+Sweet_train_2097,ISOPHORONE,CC1=CC(=O)CC(C1)(C)C,1
+Sweet_train_2098,77-83-8,CCOC(=O)C1OC1(C)c1ccccc1,1
+Sweet_train_2099,3-Heptyldihydro-5-methyl-2(3H)-furanone,CCCCCCCC1CC(OC1=O)C,1
+Sweet_train_2100,"2,6-DIMETHOXYPHENOL",COc1cccc(c1O)OC,1
+Sweet_train_2101,PHTHALIDE,O=C1OCc2c1cccc2,1
+Sweet_train_2102,Vanillic acid,COc1cc(ccc1O)C(=O)O,1
+Sweet_train_2103,Octyl butyrate,CCCCCCCCOC(=O)CCC,1
+Sweet_train_2104,HEXYL HEXANOATE,CCCCCCOC(=O)CCCCC,1
+Sweet_train_2105,delta-Octanolactone,CCCC1CCCC(=O)O1,1
+Sweet_train_2106,3-HEXANONE,CCCC(=O)CC,1
+Sweet_train_2107,(E)-Hept-2-enal,CCCC/C=C/C=O,1
+Sweet_train_2108,Ethyl caproate,CCCCCC(=O)OCC,1
+Sweet_train_2109,Butyl phenylacetate,CCCCOC(=O)Cc1ccccc1,1
+Sweet_train_2110,BENZYL PROPIONATE,CCC(=O)OCc1ccccc1,1
+Sweet_train_2111,Methyl cyclohexanecarboxylate,COC(=O)C1CCCCC1,1
+Sweet_train_2112,TETRAHYDROFURFURYL ACETATE,CC(=O)OCC1CCCO1,1
+Sweet_train_2113,tyramine,NCCc1ccc(cc1)O,1
+Sweet_train_2114,2-Hexanoylfuran,CCCCCC(=O)c1ccco1,1
+Sweet_train_2115,Phenylacetaldehyde diisobutyl acetal,CC(COC(Cc1ccccc1)OCC(C)C)C,1
+Sweet_train_2116,BUTYL ISOVALERATE,CCCCOC(=O)CC(C)C,1
+Sweet_train_2117,Piperonylacetone,CC(=O)CCc1ccc2c(c1)OCO2,1
+Sweet_train_2118,METHYL HEPTANOATE,CCCCCCC(=O)OC,1
+Sweet_train_2119,Tween 20,OCCOC(C1OCC(C1OCCO)OCCO)COCCOC(=O)CCCCCCCCCCC,0
+Sweet_train_2120,TRIPROPIONIN,CCC(=O)OC(COC(=O)CC)COC(=O)CC,0
+Sweet_train_2121,cis-Jasmone,CC/C=C\CC1=C(C)CCC1=O,0
+Sweet_train_2122,NONYL ACETATE,CCCCCCCCCOC(=O)C,0
+Sweet_train_2123,TRIBUTYRIN,CCCC(=O)OC(COC(=O)CCC)COC(=O)CCC,0
+Sweet_train_2124,"3,7-Dimethyl-1-octanol",OCCC(CCCC(C)C)C,0
+Sweet_train_2125,TRIETHYL CITRATE,CCOC(=O)C(CC(=O)OCC)(CC(=O)OCC)O,0
+Sweet_train_2126,2-Methyl-1-phenyl-2-propanol,CC(Cc1ccccc1)(O)C,0
+Sweet_train_2127,Butyl levulinate,CCCCOC(=O)CCC(=O)C,0
+Sweet_train_2128,3-HEPTANOL,CCCCC(CC)O,0
+Sweet_train_2129,3891-59-6,O=C[C@@H]([C@H]([C@@H]([C@H](OC(=O)C)COC(=O)C)OC(=O)C)OC(=O)C)OC(=O)C,0
+Sweet_train_2130,taurine,NCCS(=O)(=O)O,0
+Sweet_train_2131,Terpinyl formate,O=COC(C1CCC(=CC1)C)(C)C,0
+Sweet_train_2132,DL-HISTIDINE,NC(C(=O)O)Cc1cnc[nH]1,0
+Sweet_train_2133,"1,3-Diphenylacetone",O=C(Cc1ccccc1)Cc1ccccc1,0
+Sweet_train_2134,QUININE ACID SULFATE,OS(=O)(=O)O.C=CC1CN2CCC1CC2C(c1ccnc2c1cc(OC)cc2)O,0
+Sweet_train_2135,propyl gallate,CCCOC(=O)c1cc(O)c(c(c1)O)O,0
+Sweet_train_2136,2-HEPTANOL,CCCCCC(O)C,0
+Sweet_train_2137,Citronellyloxyacetaldehyde,O=CCOCCC(CCC=C(C)C)C,0
+Sweet_train_2138,alpha-Terpinyl anthranilate,CC1=CCC(CC1)C(OC(=O)c1ccccc1N)(C)C,0
+Sweet_train_2139,"1,4-Dimethoxybenzene",COc1ccc(cc1)OC,0
+Sweet_train_2140,Calcium phosphate,[O-]P(=O)([O-])[O-].[O-]P(=O)([O-])[O-].[Ca+2].[Ca+2].[Ca+2],0
+Sweet_train_2141,Carnosifloside III,OC[C@H]1O[C@@H](OC[C@H]2O[C@@H](OC/C(=C/CC[C@H]([C@H]3CC[C@@]4([C@]3(C)CC(=O)[C@@]3([C@H]4CC=C4[C@H]3CC[C@@H](C4(C)C)O[C@@H]3O[C@H](CO)[C@H]([C@@H]([C@H]3O)O)O)C)C)C)/C)[C@@H]([C@H]([C@@H]2O)O)O)[C@@H]([C@H]([C@@H]1O)O)O,0
+Sweet_train_2142,Catalpol,OC[C@H]1O[C@@H](O[C@@H]2OC=C[C@@H]3[C@H]2[C@@]2(CO)O[C@H]2[C@H]3O)[C@@H]([C@H]([C@@H]1O)O)O,0
+Sweet_train_2143,Volemitol,OC[C@H]([C@H](C([C@@H]([C@@H](CO)O)O)O)O)O,1
+Sweet_train_2144,30950-27-7,O/N=C/C1=CCC(CC1)C(=C)C,1
+Sweet_train_2145,neohesperidin dihydrochalcone,OC[C@H]1O[C@@H](Oc2cc(O)c(c(c2)O)C(=O)CCc2ccc(c(c2)O)OC)[C@@H]([C@H]([C@@H]1O)O)O[C@@H]1O[C@@H](C)[C@@H]([C@H]([C@H]1O)O)O,1
+Sweet_train_2146,INVERT SUGAR,OCC(C(C(C(=O)CO)O)O)O.OCC(C(C(C(C=O)O)O)O)O,1
+Sweet_train_2147,Calcium saccharin hydrate,[O-]C1=NS(=O)(=O)c2c1cccc2.[O-]C1=NS(=O)(=O)c2c1cccc2.O.[Ca+2],1
+Sweet_train_2148,Lactitol monohydrate,OC[C@H]([C@H]([C@@H]([C@H](CO)O)O)O[C@@H]1O[C@H](CO)[C@@H]([C@@H]([C@H]1O)O)O)O.O,1
+Sweet_train_2149,"D,D-Aspartame",COC(=O)[C@H](NC(=O)[C@@H](CC(=O)O)N)Cc1ccccc1,1
+Sweet_train_2150,Sucralose,ClC[C@H]1O[C@@]([C@H]([C@@H]1O)O)(CCl)O[C@H]1O[C@H](CO)[C@@H]([C@@H]([C@H]1O)O)Cl,1
+Sweet_train_2151,Lactitolum [INN-Latin],OC[C@H]([C@H]([C@@H]([C@H](CO)O)O)O[C@@H]1O[C@H](CO)[C@@H](C([C@H]1O)O)O)O,1
+Sweet_train_2152,D-Sorbitol,OC[C@H]([C@H]([C@@H]([C@H](CO)O)O)O)O,1
+Sweet_train_2153,D-(-)-Fructose,OC[C@H]([C@H]([C@@H](C(=O)CO)O)O)O,1
+Sweet_train_2154,sucrose,OC[C@H]1O[C@@]([C@H]([C@@H]1O)O)(CO)O[C@H]1O[C@H](CO)[C@H]([C@@H]([C@H]1O)O)O,1
+Sweet_train_2155,D-mannitol,OC[C@H]([C@H]([C@@H]([C@@H](CO)O)O)O)O,1
+Sweet_train_2156,maltose,OC[C@H]1O[C@@H](O)[C@@H]([C@H]([C@@H]1O[C@H]1O[C@H](CO)[C@H]([C@@H]([C@H]1O)O)O)O)O,1
+Sweet_train_2157,alpha-lactose,OC[C@H]1O[C@H](O)[C@@H]([C@H]([C@@H]1O[C@@H]1O[C@H](CO)[C@@H]([C@@H]([C@H]1O)O)O)O)O,1
+Sweet_train_2158,Glycyrrhizic acid,O[C@@H]1[C@@H](O[C@@H]2O[C@H](C(=O)O)[C@H]([C@@H]([C@H]2O)O)O)[C@H](O[C@@H]([C@H]1O)C(=O)O)O[C@H]1CC[C@]2([C@H](C1(C)C)CC[C@@]1([C@@H]2C(=O)C=C2[C@@]1(C)CC[C@@]1([C@H]2C[C@](C)(CC1)C(=O)O)C)C)C,1
+Sweet_train_2159,Hernandulcin,CC(=CCC[C@@]([C@@H]1CCC(=CC1=O)C)(O)C)C,1
+Sweet_train_2160,Phyllodulcin,COc1ccc(cc1O)[C@@H]1OC(=O)c2c(C1)cccc2O,1
+Sweet_train_2161,alpha-D-glucose,OC[C@H]1O[C@H](O)[C@@H]([C@H]([C@@H]1O)O)O,1
+Sweet_train_2162,18031-40-8,O=CC1=CC[C@H](CC1)C(=C)C,1
+Sweet_train_2163,3-PYRIDINEMETHANOL,OCc1cccnc1,0
+Sweet_train_2164,2-(Ethylthio)pyridine,CCSc1ccccn1,0
+Sweet_train_2165,2-Methyl-6-vinylpyridine,C=Cc1cccc(n1)C,0
+Sweet_train_2166,Terpinyl iso-valerate,CC(CC(=O)OC(C1CCC(=CC1)C)(C)C)C,0
+Sweet_train_2167,Glycol stearate,CCCCCCCCCCCCCCCCCC(=O)OCCO,0
+Sweet_train_2168,2-METHYLTHIOPHENE,Cc1cccs1,0
+Sweet_train_2169,6982-72-5,CC(=O)c1ccc([nH]1)C,0
+Sweet_train_2170,7-METHYL-2-BENZOFURANCARBOXALDEHYDE,O=Cc1cc2c(o1)c(C)ccc2,0
+Sweet_train_2171,35250-69-2,CC(=O)c1ccc(n1C)C,0
+Sweet_train_2172,DL-ISOLEUCINE,CCC(C(C(=O)O)N)C,0
+Sweet_train_2173,3-Pyridinecarboxaldehyde,O=Cc1cccnc1,0
+Sweet_train_2174,AC1OE4KS,C[C@H]1[NH+]=C([C@@H](O1)C)C,0
+Sweet_train_2175,Thymohydroquinone,CC(c1cc(O)c(cc1O)C)C,0
+Sweet_train_2176,"3,4-Dihydroxybenzaldehyde",O=Cc1ccc(c(c1)O)O,0
+Sweet_train_2177,2-[2-(methylsulfanyl)ethyl]pyridine,CSCCc1ccccn1,0
+Sweet_train_2178,TERPIN,CC1(O)CCC(CC1)C(O)(C)C,0
+Sweet_train_2179,MAGNESIUM SULFATE,[O-]S(=O)(=O)[O-].[Mg+2],0
+Sweet_train_2180,Quinine,C=C[C@H]1CN2CC[C@H]1C[C@H]2[C@@H](c1ccnc2c1cc(OC)cc2)O,0
+Sweet_train_2181,2-Benzoylpyridine,O=C(c1ccccn1)c1ccccc1,0
+Sweet_train_2182,2-(2-Ethoxyethyl)pyridine,CCOCCc1ccccn1,0
+Sweet_train_2183,4-BENZYLPYRIDINE,c1ccc(cc1)Cc1ccncc1,0
+Sweet_train_2184,TRIDECANAL,CCCCCCCCCCCCC=O,0
+Sweet_train_2185,L-phenylalanine,N[C@H](C(=O)O)Cc1ccccc1,0
+Sweet_train_2186,"1,3-Octanediol",CCCCCC(CCO)O,0
+Sweet_train_2187,HELENALIN,C=C1C(=O)O[C@H]2[C@@H]1[C@H](O)[C@]1(C)C(=O)C=C[C@H]1[C@@H](C2)C,0
+Sweet_train_2188,".alpha.-D-Glucopyranose, pentaacetate",CC(=O)OCC1OC(OC(=O)C)C(C(C1OC(=O)C)OC(=O)C)OC(=O)C,0
+Sweet_train_2189,2-methyl-3-propylquinoxaline,CCCc1nc2ccccc2nc1C,0
+Sweet_train_2190,2-methyl-3-pentylquinoxaline,CCCCCc1nc2ccccc2nc1C,0
+Sweet_train_2191,Dibenzyl sulfide,S(Cc1ccccc1)Cc1ccccc1,0
+Sweet_train_2192,4-PHENYLPYRIDINE,c1ccc(cc1)c1ccncc1,0
+Sweet_train_2193,NOOTKATONE,O=C1C[C@@H](C)[C@]2(C(=C1)CC[C@H](C2)C(=C)C)C,0
+Sweet_train_2194,5-Methyl-2-phenyl-2-hexenal,O=C/C(=C\CC(C)C)/c1ccccc1,0
+Sweet_train_2195,4265-16-1,O=Cc1cc2c(o1)cccc2,0
+Sweet_train_2196,"2,6-Diacetylpyridine",CC(=O)c1cccc(n1)C(=O)C,0
+Sweet_train_2197,2-Acetylbenzofuran,CC(=O)c1cc2c(o1)cccc2,0
+Sweet_train_2198,Isocyclogeraniol,OCC1C(C)CC(=CC1C)C,0
+Sweet_train_2199,Trimethyl citrate,COC(=O)C(CC(=O)OC)(CC(=O)OC)O,0
+Sweet_train_2200,2-Ethyl-3-methylquinoxaline,CCc1nc2ccccc2nc1C,0
+Sweet_train_2201,6-Methyl-2-pyridinemethanol,OCc1cccc(n1)C,0
+Sweet_train_2202,4-hydroxybenzyl alcohol,OCc1ccc(cc1)O,0
+Sweet_train_2203,4-Benzoylpyridine,O=C(c1ccncc1)c1ccccc1,0
+Sweet_train_2204,4-(5-Methyl-2-furyl)-2-butanone,CC(=O)CCc1ccc(o1)C,0
+Sweet_train_2205,CALCIUM HYDROXIDE,[Ca+2].[OH-].[OH-],0

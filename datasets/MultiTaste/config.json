@@ -1,0 +1,17 @@
+{
+  "source": "https://github.com/lorenzopallante/VirtuousMultiTaste.git",
+  "commit": "2c1a30ecd1196b627edcbb6f13ac19a7c0d3e6e8",
+  "task": "multiclass",
+  "num_classes": 4,
+  "label_map": {
+    "0": "Bitter",
+    "1": "Sweet",
+    "2": "Tasteless",
+    "3": "Umami"
+  },
+  "original_split": [
+    1307,
+    3410
+  ],
+  "ft_split_seed": 42
+}

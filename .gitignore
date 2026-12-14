@@ -1,0 +1,51 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+06_GitHub.ipynb
+
+# Cache
+cache/
+.cache/
+
+# Pre-trained models and checkpoints
+pretrained/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.pkl
+*.joblib
+
+# Experimental outputs
+logs/
+results/
+
+# Original repositories
+original/
+
+# Virtual environments
+.venv/
+venv/
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+~$*
+~WRL*
+*.tmp

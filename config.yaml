@@ -1,0 +1,69 @@
+seed: 42
+datasets:
+  ODT:
+    task: regression
+    selection_metric: RMSE
+    num_classes: 1
+  MultiTaste:
+    task: multiclass
+    selection_metric: F1
+    num_classes: 4
+  Sweet:
+    task: binary
+    selection_metric: F1
+    num_classes: 2
+models:
+  chemberta_mlm:
+    checkpoint: DeepChem/ChemBERTa-77M-MLM
+    environment: food_chemberta
+  chemberta_mtr:
+    checkpoint: DeepChem/ChemBERTa-77M-MTR
+    environment: food_chemberta
+  molformer:
+    checkpoint: ibm-research/MoLFormer-XL-both-10pct
+    environment: food_molformer
+  unimol:
+    checkpoint: unimolv2
+    model_size: 84m
+    environment: food_unimol
+  tabpfn:
+    version: 6.3.2
+    environment: food_tabpfn
+  tabpfn_ft:
+    version: 6.3.2
+    environment: food_tabpfn
+training:
+  learning_rates:
+  - 1.0e-05
+  - 3.0e-05
+  - 5.0e-05
+  batch_size: 32
+  max_epochs: 500
+  patience: 20
+  weight_decay: 0.01
+  dropout:
+  - 0.1
+  - 0.2
+  max_length: 512
+  optimizer: AdamW
+heads:
+  H1: []
+  H2:
+  - 32
+  H3:
+  - 64
+  - 32
+  H4:
+  - 128
+  - 64
+  - 32
+tabpfn_ft:
+  learning_rates:
+  - 1.0e-05
+  - 3.0e-05
+  - 5.0e-05
+  weight_decays:
+  - 0.0
+  - 0.01
+  max_epochs: 500
+  patience: 20
